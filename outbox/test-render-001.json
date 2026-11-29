@@ -1,0 +1,8 @@
+{
+  "job_id": "test-render-001",
+  "updated_at": "2026-11-29T10:24:48+0000",
+  "status": "queued",
+  "render_job_id": "wg_20261129_102448_1f103e",
+  "queue_size": 1,
+  "ack_seconds": 0.62
+}
