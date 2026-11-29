@@ -1,0 +1,1017 @@
+{
+  "v": 1,
+  "id": "task-20261129-medialist-001",
+  "replyTo": "task-20261129-medialist-001",
+  "cmd": "media.list",
+  "ok": true,
+  "at": "2026-11-29T11:18:14.699724+00:00",
+  "result": {
+    "ok": true,
+    "folder": "C:\\Jinus-Media",
+    "count": 100,
+    "files": [
+      {
+        "name": "mona_bazino_finale.mp4",
+        "path": "C:\\Jinus-Media\\mona_bazino_finale.mp4",
+        "sizeBytes": 31141455,
+        "modifiedUtc": "2026-11-29T08:50:28.991904+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_dojo_viggle_swap.mp4",
+        "path": "C:\\Jinus-Media\\mona_dojo_viggle_swap.mp4",
+        "sizeBytes": 24031348,
+        "modifiedUtc": "2026-11-29T08:44:04.635614+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "wangp_ltx25_mona_bazino.mp4",
+        "path": "C:\\Jinus-Media\\wangp_ltx25_mona_bazino.mp4",
+        "sizeBytes": 26058942,
+        "modifiedUtc": "2026-11-29T05:22:58.998370+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "wangp_ltx25_scene1_test.mp4",
+        "path": "C:\\Jinus-Media\\wangp_ltx25_scene1_test.mp4",
+        "sizeBytes": 13268120,
+        "modifiedUtc": "2026-11-28T16:05:07.812254+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "wangp_mona_bfs_8step.mp4",
+        "path": "C:\\Jinus-Media\\wangp_mona_bfs_8step.mp4",
+        "sizeBytes": 22902801,
+        "modifiedUtc": "2026-11-28T15:22:24.736550+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "wangp_mona_dojo_test.mp4",
+        "path": "C:\\Jinus-Media\\wangp_mona_dojo_test.mp4",
+        "sizeBytes": 25988523,
+        "modifiedUtc": "2026-11-28T14:27:20.218277+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "wangp_scene1_test.mp4",
+        "path": "C:\\Jinus-Media\\wangp_scene1_test.mp4",
+        "sizeBytes": 26842910,
+        "modifiedUtc": "2026-11-28T14:05:31.785042+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "oj_endpoint_test_1080p.mp4",
+        "path": "C:\\Jinus-Media\\oj_endpoint_test_1080p.mp4",
+        "sizeBytes": 10803492,
+        "modifiedUtc": "2026-11-28T09:09:29.255269+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_dojo_hq_upscaled_1080p.mp4",
+        "path": "C:\\Jinus-Media\\mona_dojo_hq_upscaled_1080p.mp4",
+        "sizeBytes": 10757514,
+        "modifiedUtc": "2026-11-28T08:41:56.093815+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_dojo_20steps_nolora_raw.mp4",
+        "path": "C:\\Jinus-Media\\mona_dojo_20steps_nolora_raw.mp4",
+        "sizeBytes": 9312280,
+        "modifiedUtc": "2026-11-28T08:14:02.227105+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_dojo_fire_bazino_1080p.mp4",
+        "path": "C:\\Jinus-Media\\mona_dojo_fire_bazino_1080p.mp4",
+        "sizeBytes": 14591622,
+        "modifiedUtc": "2026-11-28T07:12:04.573886+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "reel_gta6_nov18_disappearance_1080p.mp4",
+        "path": "C:\\Jinus-Media\\reel_gta6_nov18_disappearance_1080p.mp4",
+        "sizeBytes": 32392103,
+        "modifiedUtc": "2026-11-28T06:03:44.253016+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "flow_scene2_1080p.mp4",
+        "path": "C:\\Jinus-Media\\flow_scene2_1080p.mp4",
+        "sizeBytes": 10428376,
+        "modifiedUtc": "2026-11-21T08:25:06.623461+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "flow_scene1_1080p.mp4",
+        "path": "C:\\Jinus-Media\\flow_scene1_1080p.mp4",
+        "sizeBytes": 14635988,
+        "modifiedUtc": "2026-11-21T08:24:50.555327+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "flow_scene3_1080p.mp4",
+        "path": "C:\\Jinus-Media\\flow_scene3_1080p.mp4",
+        "sizeBytes": 6558923,
+        "modifiedUtc": "2026-11-20T13:11:39.073724+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "flow_scene2_1080p_clean.mp4",
+        "path": "C:\\Jinus-Media\\flow_scene2_1080p_clean.mp4",
+        "sizeBytes": 8190161,
+        "modifiedUtc": "2026-11-20T13:06:00.557501+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "flow_scene1_1080p_clean.mp4",
+        "path": "C:\\Jinus-Media\\flow_scene1_1080p_clean.mp4",
+        "sizeBytes": 12763860,
+        "modifiedUtc": "2026-11-20T12:55:34.978089+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "flow_scene3_1080p_raw_audio.mp4",
+        "path": "C:\\Jinus-Media\\flow_scene3_1080p_raw_audio.mp4",
+        "sizeBytes": 6639830,
+        "modifiedUtc": "2026-11-20T12:35:27.675319+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "bazino_gta6_disappearance_35s.mp4",
+        "path": "C:\\Jinus-Media\\bazino_gta6_disappearance_35s.mp4",
+        "sizeBytes": 15355535,
+        "modifiedUtc": "2026-11-20T09:04:31.481175+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "new_reel_scene3.mp4",
+        "path": "C:\\Jinus-Media\\new_reel_scene3.mp4",
+        "sizeBytes": 2725231,
+        "modifiedUtc": "2026-11-20T09:03:50.626657+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "new_reel_scene2.mp4",
+        "path": "C:\\Jinus-Media\\new_reel_scene2.mp4",
+        "sizeBytes": 3273179,
+        "modifiedUtc": "2026-11-20T08:28:23.414941+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "new_reel_scene1.mp4",
+        "path": "C:\\Jinus-Media\\new_reel_scene1.mp4",
+        "sizeBytes": 5004126,
+        "modifiedUtc": "2026-11-20T08:11:46.721480+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_underwater_dance_10s.mp4",
+        "path": "C:\\Jinus-Media\\mona_underwater_dance_10s.mp4",
+        "sizeBytes": 4189412,
+        "modifiedUtc": "2026-11-20T06:29:13.830353+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "vistamare-heist-5scenes-raw.mp4",
+        "path": "C:\\Jinus-Media\\vistamare-heist-5scenes-raw.mp4",
+        "sizeBytes": 27864599,
+        "modifiedUtc": "2026-11-19T08:42:37.402941+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "reel-gta-vistamare-heist.mp4",
+        "path": "C:\\Jinus-Media\\reel-gta-vistamare-heist.mp4",
+        "sizeBytes": 19759340,
+        "modifiedUtc": "2026-11-18T10:37:57.150020+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "vistamare-heist-raw.mp4",
+        "path": "C:\\Jinus-Media\\vistamare-heist-raw.mp4",
+        "sizeBytes": 7047193,
+        "modifiedUtc": "2026-11-18T10:32:17.429485+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_helicopter_jump_complete.mp4",
+        "path": "C:\\Jinus-Media\\mona_helicopter_jump_complete.mp4",
+        "sizeBytes": 23520562,
+        "modifiedUtc": "2026-11-17T06:35:47.278861+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_helicopter_jump_15s_v2.mp4",
+        "path": "C:\\Jinus-Media\\mona_helicopter_jump_15s_v2.mp4",
+        "sizeBytes": 13355105,
+        "modifiedUtc": "2026-11-17T05:46:56.283276+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "Mona_jumping_into_sea_2d03cec0.mp4",
+        "path": "C:\\Jinus-Media\\Mona_jumping_into_sea_2d03cec0.mp4",
+        "sizeBytes": 13355105,
+        "modifiedUtc": "2026-11-17T05:46:56.283276+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_helicopter_jump_15s.mp4",
+        "path": "C:\\Jinus-Media\\mona_helicopter_jump_15s.mp4",
+        "sizeBytes": 11166936,
+        "modifiedUtc": "2026-11-17T05:34:30.406089+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "Woman_jumps_from_helicopter_into…_a3a8a3e0.mp4",
+        "path": "C:\\Jinus-Media\\Woman_jumps_from_helicopter_into…_a3a8a3e0.mp4",
+        "sizeBytes": 11166936,
+        "modifiedUtc": "2026-11-17T05:34:30.406089+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_boards_helicopter_clean.mp4",
+        "path": "C:\\Jinus-Media\\mona_boards_helicopter_clean.mp4",
+        "sizeBytes": 15039644,
+        "modifiedUtc": "2026-11-16T13:55:30.831276+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "strip4.jpg",
+        "path": "C:\\Jinus-Media\\strip4.jpg",
+        "sizeBytes": 10353,
+        "modifiedUtc": "2026-11-02T05:29:02.559744+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "strip3.jpg",
+        "path": "C:\\Jinus-Media\\strip3.jpg",
+        "sizeBytes": 15596,
+        "modifiedUtc": "2026-11-02T05:27:16.756292+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "strip2.jpg",
+        "path": "C:\\Jinus-Media\\strip2.jpg",
+        "sizeBytes": 14249,
+        "modifiedUtc": "2026-11-02T05:26:11.318606+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "strip.jpg",
+        "path": "C:\\Jinus-Media\\strip.jpg",
+        "sizeBytes": 22018,
+        "modifiedUtc": "2026-11-02T05:24:25.929895+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "instagram_Deguqs0OGnt-caption.txt",
+        "path": "C:\\Jinus-Media\\instagram_Deguqs0OGnt-caption.txt",
+        "sizeBytes": 238,
+        "modifiedUtc": "2026-11-02T05:14:49.972876+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Deguqs0OGnt.srt",
+        "path": "C:\\Jinus-Media\\instagram_Deguqs0OGnt.srt",
+        "sizeBytes": 114,
+        "modifiedUtc": "2026-11-02T05:14:49.971867+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Deguqs0OGnt.mp3",
+        "path": "C:\\Jinus-Media\\instagram_Deguqs0OGnt.mp3",
+        "sizeBytes": 83663,
+        "modifiedUtc": "2026-11-02T05:14:47.861228+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Deguqs0OGnt-cover.jpg",
+        "path": "C:\\Jinus-Media\\instagram_Deguqs0OGnt-cover.jpg",
+        "sizeBytes": 81774,
+        "modifiedUtc": "2026-11-02T05:14:47.671230+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "instagram_Deguqs0OGnt.mp4",
+        "path": "C:\\Jinus-Media\\instagram_Deguqs0OGnt.mp4",
+        "sizeBytes": 2952847,
+        "modifiedUtc": "2026-11-02T05:14:46.140924+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DavHxsBNDzp-caption.txt",
+        "path": "C:\\Jinus-Media\\instagram_DavHxsBNDzp-caption.txt",
+        "sizeBytes": 339,
+        "modifiedUtc": "2026-11-02T05:14:37.247039+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DavHxsBNDzp.srt",
+        "path": "C:\\Jinus-Media\\instagram_DavHxsBNDzp.srt",
+        "sizeBytes": 330,
+        "modifiedUtc": "2026-11-02T05:14:37.247039+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DavHxsBNDzp.mp3",
+        "path": "C:\\Jinus-Media\\instagram_DavHxsBNDzp.mp3",
+        "sizeBytes": 111599,
+        "modifiedUtc": "2026-11-02T05:14:35.349709+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DavHxsBNDzp-cover.jpg",
+        "path": "C:\\Jinus-Media\\instagram_DavHxsBNDzp-cover.jpg",
+        "sizeBytes": 140713,
+        "modifiedUtc": "2026-11-02T05:14:35.148941+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "instagram_DavHxsBNDzp.mp4",
+        "path": "C:\\Jinus-Media\\instagram_DavHxsBNDzp.mp4",
+        "sizeBytes": 3108473,
+        "modifiedUtc": "2026-11-02T05:14:33.773941+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Dehecygxsaz-caption.txt",
+        "path": "C:\\Jinus-Media\\instagram_Dehecygxsaz-caption.txt",
+        "sizeBytes": 597,
+        "modifiedUtc": "2026-11-02T05:14:26.776869+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Dehecygxsaz.srt",
+        "path": "C:\\Jinus-Media\\instagram_Dehecygxsaz.srt",
+        "sizeBytes": 592,
+        "modifiedUtc": "2026-11-02T05:14:26.776869+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Dehecygxsaz.mp3",
+        "path": "C:\\Jinus-Media\\instagram_Dehecygxsaz.mp3",
+        "sizeBytes": 161423,
+        "modifiedUtc": "2026-11-02T05:14:24.304471+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "instagram_Dehecygxsaz-cover.jpg",
+        "path": "C:\\Jinus-Media\\instagram_Dehecygxsaz-cover.jpg",
+        "sizeBytes": 81573,
+        "modifiedUtc": "2026-11-02T05:14:24.113338+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "instagram_Dehecygxsaz.mp4",
+        "path": "C:\\Jinus-Media\\instagram_Dehecygxsaz.mp4",
+        "sizeBytes": 5073493,
+        "modifiedUtc": "2026-11-02T05:14:22.803362+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m-caption.txt",
+        "path": "C:\\Jinus-Media\\instagram_DeZ64sWBD2m-caption.txt",
+        "sizeBytes": 619,
+        "modifiedUtc": "2026-11-01T12:27:29.508948+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m.srt",
+        "path": "C:\\Jinus-Media\\instagram_DeZ64sWBD2m.srt",
+        "sizeBytes": 1258,
+        "modifiedUtc": "2026-11-01T12:27:29.507956+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m.mp3",
+        "path": "C:\\Jinus-Media\\instagram_DeZ64sWBD2m.mp3",
+        "sizeBytes": 199727,
+        "modifiedUtc": "2026-11-01T12:27:20.902937+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m-cover.jpg",
+        "path": "C:\\Jinus-Media\\instagram_DeZ64sWBD2m-cover.jpg",
+        "sizeBytes": 78407,
+        "modifiedUtc": "2026-11-01T12:27:20.295593+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "viral01_paralysis_reel_final.mp4",
+        "path": "C:\\Jinus-Media\\viral01_paralysis_reel_final.mp4",
+        "sizeBytes": 11002030,
+        "modifiedUtc": "2026-10-30T13:28:02.078790+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "raw_flow_audio.wav",
+        "path": "C:\\Jinus-Media\\raw_flow_audio.wav",
+        "sizeBytes": 1925198,
+        "modifiedUtc": "2026-10-30T09:48:20.939698+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "viral01_paralysis_scene2.mp4",
+        "path": "C:\\Jinus-Media\\viral01_paralysis_scene2.mp4",
+        "sizeBytes": 3196696,
+        "modifiedUtc": "2026-10-30T09:23:56.244822+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "viral01_paralysis_flow_raw.mp4",
+        "path": "C:\\Jinus-Media\\viral01_paralysis_flow_raw.mp4",
+        "sizeBytes": 4340914,
+        "modifiedUtc": "2026-10-30T09:23:26.926399+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "viral01_mona_voiceover_final.mp3",
+        "path": "C:\\Jinus-Media\\viral01_mona_voiceover_final.mp3",
+        "sizeBytes": 340364,
+        "modifiedUtc": "2026-10-30T07:57:13.805249+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "viral01_mona_speech_14s.mp3",
+        "path": "C:\\Jinus-Media\\viral01_mona_speech_14s.mp3",
+        "sizeBytes": 414764,
+        "modifiedUtc": "2026-10-30T07:57:07.646612+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "viral01_mona_speech.mp3",
+        "path": "C:\\Jinus-Media\\viral01_mona_speech.mp3",
+        "sizeBytes": 778124,
+        "modifiedUtc": "2026-10-30T07:56:47.048761+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "bazino_mona_reel_02_audio.wav",
+        "path": "C:\\Jinus-Media\\bazino_mona_reel_02_audio.wav",
+        "sizeBytes": 320238,
+        "modifiedUtc": "2026-10-26T13:41:49.631378+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "bazino_mona_reel_02.mp4",
+        "path": "C:\\Jinus-Media\\bazino_mona_reel_02.mp4",
+        "sizeBytes": 3196696,
+        "modifiedUtc": "2026-10-26T13:41:33.833360+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "temp_audio.wav",
+        "path": "C:\\Jinus-Media\\temp_audio.wav",
+        "sizeBytes": 320078,
+        "modifiedUtc": "2026-10-26T10:53:34.617747+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "qc_frame_01.jpg",
+        "path": "C:\\Jinus-Media\\qc_frame_01.jpg",
+        "sizeBytes": 100974,
+        "modifiedUtc": "2026-10-26T10:46:46.497795+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "qc_frame_02.jpg",
+        "path": "C:\\Jinus-Media\\qc_frame_02.jpg",
+        "sizeBytes": 100974,
+        "modifiedUtc": "2026-10-26T10:46:46.497795+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "bazino_mona_reel_01_final.mp4",
+        "path": "C:\\Jinus-Media\\bazino_mona_reel_01_final.mp4",
+        "sizeBytes": 7862346,
+        "modifiedUtc": "2026-10-26T10:46:12.874867+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "bazino_mona_reel_01.mp4",
+        "path": "C:\\Jinus-Media\\bazino_mona_reel_01.mp4",
+        "sizeBytes": 6497973,
+        "modifiedUtc": "2026-10-26T10:41:08.248489+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "bazino_mona_reel_01.srt",
+        "path": "C:\\Jinus-Media\\bazino_mona_reel_01.srt",
+        "sizeBytes": 182,
+        "modifiedUtc": "2026-10-26T10:33:29.494448+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "fc27_frame_end.jpg",
+        "path": "C:\\Jinus-Media\\fc27_frame_end.jpg",
+        "sizeBytes": 152751,
+        "modifiedUtc": "2026-10-24T14:06:21.921943+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "fc27_frame_mid.jpg",
+        "path": "C:\\Jinus-Media\\fc27_frame_mid.jpg",
+        "sizeBytes": 128704,
+        "modifiedUtc": "2026-10-24T14:06:20.236388+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "fc27_frame_start.jpg",
+        "path": "C:\\Jinus-Media\\fc27_frame_start.jpg",
+        "sizeBytes": 111000,
+        "modifiedUtc": "2026-10-24T14:06:18.973845+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "Mona_FC27_Tournament_1080p_00001.mp4",
+        "path": "C:\\Jinus-Media\\Mona_FC27_Tournament_1080p_00001.mp4",
+        "sizeBytes": 37044861,
+        "modifiedUtc": "2026-10-24T14:05:51.351138+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_2k_frame_mid.jpg",
+        "path": "C:\\Jinus-Media\\mona_2k_frame_mid.jpg",
+        "sizeBytes": 157029,
+        "modifiedUtc": "2026-10-24T13:14:43.762079+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "Mona_Bazino_2K_QHD_UltraSharp_00001.mp4",
+        "path": "C:\\Jinus-Media\\Mona_Bazino_2K_QHD_UltraSharp_00001.mp4",
+        "sizeBytes": 42778245,
+        "modifiedUtc": "2026-10-24T13:13:01.127739+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_frame_end.jpg",
+        "path": "C:\\Jinus-Media\\mona_frame_end.jpg",
+        "sizeBytes": 43447,
+        "modifiedUtc": "2026-10-24T12:54:03.354524+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "mona_frame_mid.jpg",
+        "path": "C:\\Jinus-Media\\mona_frame_mid.jpg",
+        "sizeBytes": 37188,
+        "modifiedUtc": "2026-10-24T12:54:02.891123+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "mona_frame_04.jpg",
+        "path": "C:\\Jinus-Media\\mona_frame_04.jpg",
+        "sizeBytes": 32341,
+        "modifiedUtc": "2026-10-24T12:53:31.989273+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "mona_frame_01.jpg",
+        "path": "C:\\Jinus-Media\\mona_frame_01.jpg",
+        "sizeBytes": 32341,
+        "modifiedUtc": "2026-10-24T12:53:31.988682+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "mona_frame_07.jpg",
+        "path": "C:\\Jinus-Media\\mona_frame_07.jpg",
+        "sizeBytes": 32341,
+        "modifiedUtc": "2026-10-24T12:53:31.988682+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "Mona_Ultra_Bazino_Gamenet_10s_00001.mp4",
+        "path": "C:\\Jinus-Media\\Mona_Ultra_Bazino_Gamenet_10s_00001.mp4",
+        "sizeBytes": 3033639,
+        "modifiedUtc": "2026-10-24T12:53:10.258068+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_ultra_charactersheet.jpg",
+        "path": "C:\\Jinus-Media\\mona_ultra_charactersheet.jpg",
+        "sizeBytes": 784296,
+        "modifiedUtc": "2026-10-24T11:48:49.406876+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "mona_gamenet_preview.jpg",
+        "path": "C:\\Jinus-Media\\mona_gamenet_preview.jpg",
+        "sizeBytes": 45095,
+        "modifiedUtc": "2026-10-24T09:40:20.386047+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": true
+      },
+      {
+        "name": "Mona_Bazino_Gamenet_10s_00001.mp4",
+        "path": "C:\\Jinus-Media\\Mona_Bazino_Gamenet_10s_00001.mp4",
+        "sizeBytes": 3073159,
+        "modifiedUtc": "2026-10-24T09:39:57.296700+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "master-check.txt",
+        "path": "C:\\Jinus-Media\\master-check.txt",
+        "sizeBytes": 29,
+        "modifiedUtc": "2026-10-20T16:21:46.014193+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "phase7-ab.txt",
+        "path": "C:\\Jinus-Media\\phase7-ab.txt",
+        "sizeBytes": 0,
+        "modifiedUtc": "2026-10-20T14:36:12.362179+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "phase6-test.txt",
+        "path": "C:\\Jinus-Media\\phase6-test.txt",
+        "sizeBytes": 13,
+        "modifiedUtc": "2026-10-20T14:28:43.240480+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m_karaoke.mp4",
+        "path": "C:\\Jinus-Media\\instagram_DeZ64sWBD2m_karaoke.mp4",
+        "sizeBytes": 13267749,
+        "modifiedUtc": "2026-10-20T12:22:42.244946+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m.mp4",
+        "path": "C:\\Jinus-Media\\instagram_DeZ64sWBD2m.mp4",
+        "sizeBytes": 4486684,
+        "modifiedUtc": "2026-10-20T12:18:04.071733+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "kling_AQ2s1L5AeiDLUlM_58jljBySiHkFHrqhzOUPG-JWuGdRbDDJsfAImp1QHs-3-Fmr4YNrVlxe_20261020_133740_karaoke.mp4",
+        "path": "C:\\Jinus-Media\\kling_AQ2s1L5AeiDLUlM_58jljBySiHkFHrqhzOUPG-JWuGdRbDDJsfAImp1QHs-3-Fmr4YNrVlxe_20261020_133740_karaoke.mp4",
+        "sizeBytes": 5077712,
+        "modifiedUtc": "2026-10-20T11:24:20.317955+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "retest8b.srt",
+        "path": "C:\\Jinus-Media\\retest8b.srt",
+        "sizeBytes": 41,
+        "modifiedUtc": "2026-10-20T11:24:09.389634+00:00",
+        "isMedia": false,
+        "isVideo": false,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "kling_AQ2s1L5AeiDLUlM_58jljBySiHkFHrqhzOUPG-JWuGdRbDDJsfAImp1QHs-3-Fmr4YNrVlxe_20261020_133740.mp4",
+        "path": "C:\\Jinus-Media\\kling_AQ2s1L5AeiDLUlM_58jljBySiHkFHrqhzOUPG-JWuGdRbDDJsfAImp1QHs-3-Fmr4YNrVlxe_20261020_133740.mp4",
+        "sizeBytes": 9885940,
+        "modifiedUtc": "2026-10-20T10:08:26.824208+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "kling_AYcpSBB4QRzRvY3dGiAY5OmoxiKoJP8HVnijl9HuCupRRuZrD507V6771iYchODFrFnqCXm-_20261020_125618.mp4",
+        "path": "C:\\Jinus-Media\\kling_AYcpSBB4QRzRvY3dGiAY5OmoxiKoJP8HVnijl9HuCupRRuZrD507V6771iYchODFrFnqCXm-_20261020_125618.mp4",
+        "sizeBytes": 4739666,
+        "modifiedUtc": "2026-10-20T09:26:24.820332+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "voice_1792443447162.mp3",
+        "path": "C:\\Jinus-Media\\voice_1792443447162.mp3",
+        "sizeBytes": 0,
+        "modifiedUtc": "2026-10-19T20:57:27.163273+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "voice_1792443432421.mp3",
+        "path": "C:\\Jinus-Media\\voice_1792443432421.mp3",
+        "sizeBytes": 0,
+        "modifiedUtc": "2026-10-19T20:57:12.422871+00:00",
+        "isMedia": true,
+        "isVideo": false,
+        "isAudio": true,
+        "isImage": false
+      },
+      {
+        "name": "Hunyuan13B_Realistic_Mona_1080p.mp4",
+        "path": "C:\\Jinus-Media\\Hunyuan13B_Realistic_Mona_1080p.mp4",
+        "sizeBytes": 1723817,
+        "modifiedUtc": "2026-10-18T15:48:09.794653+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "Mona_Viral_MotionControl_1080p.mp4",
+        "path": "C:\\Jinus-Media\\Mona_Viral_MotionControl_1080p.mp4",
+        "sizeBytes": 3375319,
+        "modifiedUtc": "2026-10-18T15:46:47.717863+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "mona_5090_official_reel.mp4",
+        "path": "C:\\Jinus-Media\\mona_5090_official_reel.mp4",
+        "sizeBytes": 868432,
+        "modifiedUtc": "2026-10-18T11:51:39.907518+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      },
+      {
+        "name": "gpu5090_task_1792322111_5d3e5bb6_20261018_144510.mp4",
+        "path": "C:\\Jinus-Media\\gpu5090_task_1792322111_5d3e5bb6_20261018_144510.mp4",
+        "sizeBytes": 62086,
+        "modifiedUtc": "2026-10-18T11:15:11.752672+00:00",
+        "isMedia": true,
+        "isVideo": true,
+        "isAudio": false,
+        "isImage": false
+      }
+    ],
+    "duration_ms": 1251,
+    "success": true
+  }
+}
