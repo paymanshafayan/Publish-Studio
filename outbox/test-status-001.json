@@ -1,0 +1,19 @@
+{
+  "job_id": "test-status-001",
+  "updated_at": "2026-11-29T10:24:20+0000",
+  "status": "completed",
+  "services": {
+    "wangp": "active",
+    "freevideo-api": "active",
+    "cloudflared-wangp-web": "active",
+    "cloudflared-wangp-mcp": "active",
+    "cloudflared-tunnel": "active",
+    "repo-bridge": "active"
+  },
+  "tunnels": {
+    "cloudflared-wangp-web": "https://discover-describing-donald-advance.trycloudflare.com",
+    "cloudflared-wangp-mcp": "https://looks-circuit-unlimited-cycle.trycloudflare.com",
+    "cloudflared-tunnel": "https://convergence-entered-installations-hear.trycloudflare.com"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090, 516 MiB, 32607 MiB, 0 %"
+}
