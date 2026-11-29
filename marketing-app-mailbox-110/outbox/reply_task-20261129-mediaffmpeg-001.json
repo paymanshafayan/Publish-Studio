@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "task-20261129-mediaffmpeg-001",
+  "replyTo": "task-20261129-mediaffmpeg-001",
+  "cmd": "media.ffmpeg",
+  "ok": true,
+  "at": "2026-11-29T11:18:45.670269+00:00",
+  "result": {
+    "ok": true,
+    "operation": "",
+    "file": "",
+    "status": "executed",
+    "duration_ms": 14,
+    "success": true
+  }
+}
