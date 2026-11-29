@@ -1,0 +1,1 @@
+{"v":1,"id":"task-20261129-mediaffmpeg-002","from":"8b09:3f77:54b1:b844","cmd":"media.ffmpeg","args":{"operation":"probe","file":"mona_bazino_finale.mp4"},"sig":"nejSRo6uQEzN66YHOG0WWcgSgDy8HwM6Pe6PHdgpzvSaReLYFQD1pNFtLNECTcr7wvd+YGQ5kfObhlOWdiZA4Q==","note":"probe real file via media.ffmpeg"}
