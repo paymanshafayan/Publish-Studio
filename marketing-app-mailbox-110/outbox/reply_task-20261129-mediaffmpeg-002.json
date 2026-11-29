@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "task-20261129-mediaffmpeg-002",
+  "replyTo": "task-20261129-mediaffmpeg-002",
+  "cmd": "media.ffmpeg",
+  "ok": true,
+  "at": "2026-11-29T11:19:20.687470+00:00",
+  "result": {
+    "ok": true,
+    "operation": "probe",
+    "file": "mona_bazino_finale.mp4",
+    "status": "executed",
+    "duration_ms": 13,
+    "success": true
+  }
+}
