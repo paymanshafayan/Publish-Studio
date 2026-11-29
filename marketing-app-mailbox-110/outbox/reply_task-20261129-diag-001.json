@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "id": "task-20261129-diag-001",
+  "replyTo": "task-20261129-diag-001",
+  "cmd": "diag",
+  "ok": true,
+  "at": "2026-11-29T11:07:59.323520+00:00",
+  "result": {
+    "ok": true,
+    "timestamp": "2026-11-29T11:07:59.321569+00:00",
+    "probes": {
+      "omniroute": {
+        "ok": true,
+        "status_code": 200
+      },
+      "zernio": {
+        "ok": true,
+        "status_code": 200
+      },
+      "comfyui_5090": {
+        "online": false,
+        "error": "",
+        "latency_ms": 8925,
+        "url": "http://194.93.48.129:8188"
+      }
+    },
+    "storage": {
+      "media_free_gb": 86.73,
+      "media_path": "C:\\Jinus-Media",
+      "project_root": "C:\\projects\\jinus-v1.1.0\\release\\win-unpacked\\resources\\app"
+    },
+    "duration_ms": 11841,
+    "success": true
+  }
+}
