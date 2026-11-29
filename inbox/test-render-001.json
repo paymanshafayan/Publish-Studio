@@ -1,9 +1,0 @@
-{
-  "type": "render",
-  "mode": "i2v",
-  "model": "ltx-2.5",
-  "image": "assets://farid/farid-character-sheet.jpg",
-  "prompt": "The character smiles and waves at the camera, slow push in, soft studio light",
-  "length": 49,
-  "resolution": "704x1280"
-}

@@ -111,20 +111,20 @@ Ready-Media/<post-slug>/
 برای جلوگیری از اتلاف حجم و پهنای باند جهت آپلود مداوم تصاویر تکراری کاراکترها، کلیه فایل‌های مرجع در `/root/Assets/` سرور مستقر هستند و با پیشوند `assets://` فراخوانی می‌شوند:
 ```bash
 # نمونه ارجاع به کاراکتر فرید بدون نیاز به آپلود:
---image-path "assets://farid/farid-character-sheet.jpg"
+--image "assets://farid/farid-character-sheet.jpg"
 
 # نمونه ارجاع به خانواده کارتونی:
---image-path "assets://animated-family/characters/armin/armin-front.png"
+--image "assets://animated-family/characters/armin/armin-front.png"
 ```
 
 ### ۵.۲. دانلود خودکار ویدیو از اینستاگرام و وب (`--video-url`)
 در تسک‌های V2V و بازسازی ویدیو، با ارسال پارامتر `--video-url`، سرور بازینو از طریق `yt-dlp` بهینه‌شده، ویدیو را مستقیماً از اینستاگرام، تیک‌تاک یا یوتیوب دانلود و نرمال‌سازی می‌کند:
 ```bash
 python rtx5090-api/fast_render.py `
-  --service v2v `
+  --mode v2v `
   --video-url "https://www.instagram.com/reel/DCXYZ123456/" `
   --prompt "Farid talking dynamically in modern room, cinematic lighting, realistic motion" `
-  --output "C:\Jinus-Sandbox\farid_recreated.mp4"
+  --out "C:\Jinus-Sandbox\farid_recreated.mp4"
 ```
 
 ---
@@ -155,3 +155,13 @@ journalctl -u wangp.service -f -n 50
   2. `C:\projects\Antigravity Bazino` (سورس‌کدها، اسناد و ابزارها)
   3. `C:\Jinus-Sandbox` (تست‌ها، اسکرچ‌ها و دانلودهای موقت)
 - **ممنوعیت داده‌های ساختگی و ماک:** تمام تست‌ها و رندرها باید ۱۰۰٪ عملیاتی و روی سرور واقعی انجام شوند.
+
+---
+
+## 🔌 پل ریپو ← سرور ۵۰۹۰ برای ایجنت‌های فقط-گیت‌هاب (Repo Bridge)
+
+ایجنتی که فقط به گیت‌هاب دسترسی دارد (مثل Arena.ai) با کامیت یک فایل JSON در `inbox/` به سرور کار می‌دهد و نتیجه را از `outbox/` می‌خواند. وب‌هوک گیت‌هاب سرور را در حدود ۱ ثانیه بیدار می‌کند؛ ویدیوها به‌صورت Release Asset (تگ `job-<id>`) برمی‌گردند.
+
+- انواع کار: `render` (I2V/V2V، مدل `ltx-2.5` یا `minimax-h3`، `assets://` و `video_url`)، `status`، `assets_list`.
+- راهنمای کامل فرمت‌ها و زمان‌های اندازه‌گیری‌شده: [`docs/AGENT_BRIDGE_GUIDE.md`](docs/AGENT_BRIDGE_GUIDE.md)
+- پیاده‌سازی: `rtx5090-api/server/repo_bridge.py` و `repo-bridge.service`

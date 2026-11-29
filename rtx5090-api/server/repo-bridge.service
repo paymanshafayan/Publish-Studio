@@ -1,0 +1,15 @@
+[Unit]
+Description=GitHub repo <-> RTX 5090 job bridge
+After=network-online.target wangp.service freevideo-api.service
+
+[Service]
+Type=simple
+WorkingDirectory=/root/repo-bridge
+EnvironmentFile=/root/rtx5090-api/.api_env
+EnvironmentFile=/root/repo-bridge/.env
+ExecStart=/usr/bin/python3 -u /root/repo-bridge/repo_bridge.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

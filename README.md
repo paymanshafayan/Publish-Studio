@@ -76,19 +76,19 @@ Publish-Studio/
 ```powershell
 # رندر تصویر به ویدیو (I2V) با استفاده از دارایی‌های موجود روی سرور:
 python rtx5090-api/fast_render.py `
-  --service i2v `
+  --mode i2v `
   --model minimax-h3 `
-  --image-path "assets://farid/farid-character-sheet.jpg" `
+  --image "assets://farid/farid-character-sheet.jpg" `
   --prompt "Farid talking enthusiastically, cinematic lighting, realistic fluid motion" `
-  --output "C:\Jinus-Sandbox\output.mp4"
+  --out "C:\Jinus-Sandbox\output.mp4"
 
 # رندر ویدیو به ویدیو (V2V) مستقیم از لینک اینستاگرام:
 python rtx5090-api/fast_render.py `
-  --service v2v `
+  --mode v2v `
   --model minimax-h3 `
   --video-url "https://www.instagram.com/reel/EXAMPLE_LINK/" `
   --prompt "Farid dynamic motion, cinematic lighting" `
-  --output "C:\Jinus-Sandbox\recreated_reel.mp4"
+  --out "C:\Jinus-Sandbox\recreated_reel.mp4"
 ```
 
 ---
@@ -98,3 +98,13 @@ python rtx5090-api/fast_render.py `
 2. **ابعاد و خروجی:** منحصراً عمودی **9:16 (1080x1920)** با کیفیت بالا.
 3. **زیرنویس:** کارائوکه با فونت **Anton (76-80px)** هماهنگ با Whisper.
 4. **انتشار:** چندکاناله از طریق Zernio API به ۶ پلتفرم فعال با افق زمانی فاماگوستا (`+03:00`).
+
+---
+
+## 🔌 پل ریپو ← سرور ۵۰۹۰ برای ایجنت‌های فقط-گیت‌هاب (Repo Bridge)
+
+ایجنتی که فقط به گیت‌هاب دسترسی دارد (مثل Arena.ai) با کامیت یک فایل JSON در `inbox/` به سرور کار می‌دهد و نتیجه را از `outbox/` می‌خواند. وب‌هوک گیت‌هاب سرور را در حدود ۱ ثانیه بیدار می‌کند؛ ویدیوها به‌صورت Release Asset (تگ `job-<id>`) برمی‌گردند.
+
+- انواع کار: `render` (I2V/V2V، مدل `ltx-2.5` یا `minimax-h3`، `assets://` و `video_url`)، `status`، `assets_list`.
+- راهنمای کامل فرمت‌ها و زمان‌های اندازه‌گیری‌شده: [`docs/AGENT_BRIDGE_GUIDE.md`](docs/AGENT_BRIDGE_GUIDE.md)
+- پیاده‌سازی: `rtx5090-api/server/repo_bridge.py` و `repo-bridge.service`
