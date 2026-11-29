@@ -4,3 +4,8 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# Jinus mailbox private identity — NEVER commit (JINUS-PLAYBOOK §2/§3)
+.arena-mailbox/
+*.recovery.json
+.recovery-tmp.json
