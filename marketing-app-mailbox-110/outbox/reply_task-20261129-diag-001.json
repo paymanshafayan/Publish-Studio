@@ -4,10 +4,10 @@
   "replyTo": "task-20261129-diag-001",
   "cmd": "diag",
   "ok": true,
-  "at": "2026-11-29T11:07:59.323520+00:00",
+  "at": "2026-11-29T11:09:27.737933+00:00",
   "result": {
     "ok": true,
-    "timestamp": "2026-11-29T11:07:59.321569+00:00",
+    "timestamp": "2026-11-29T11:09:27.735991+00:00",
     "probes": {
       "omniroute": {
         "ok": true,
@@ -20,7 +20,7 @@
       "comfyui_5090": {
         "online": false,
         "error": "",
-        "latency_ms": 8925,
+        "latency_ms": 8881,
         "url": "http://194.93.48.129:8188"
       }
     },
@@ -29,7 +29,7 @@
       "media_path": "C:\\Jinus-Media",
       "project_root": "C:\\projects\\jinus-v1.1.0\\release\\win-unpacked\\resources\\app"
     },
-    "duration_ms": 11841,
+    "duration_ms": 11745,
     "success": true
   }
 }
