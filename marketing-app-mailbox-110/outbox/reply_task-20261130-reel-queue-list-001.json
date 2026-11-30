@@ -1,0 +1,164 @@
+{
+  "v": 1,
+  "id": "task-20261130-reel-queue-list-001",
+  "replyTo": "task-20261130-reel-queue-list-001",
+  "cmd": "queue.list",
+  "ok": true,
+  "at": "2026-11-30T10:46:35.269795+00:00",
+  "result": {
+    "items": [
+      {
+        "id": "bazino-reel-viral01-paralysis-tr",
+        "PostId": "bazino-reel-viral01-paralysis-tr",
+        "title": "Konsol Oyunla Dolu Ama Oynayamıyor Musun? (Seçim Felci)",
+        "Caption": "Onlarca oyun var ama oynayacak hiçbir şey yok! 🎮🤦‍♀️\nGamer dünyasında buna \"Seçim Felci\" deniyor. Bu döngüye kapılan kaç kişiyiz?\n\n👇 Yorumlarda yaz: Şu an kütüphanende kaç oyun var ve en son hangisini bitirdin?\n✨ KKTC'nin 1 numaralı espor ve konsol dünyasını kaçırmamak için @bazinopro hesabını takip etmeyi unutma!\n📌 Bu derdi yaşayan o kankana videoyu hemen gönder ve kaydet!",
+        "Hashtags": "#kktcoyun #gazimagusa #ps5turkiye #oyuntavsiyesi #bazinopro #gamerturkiye",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "Topic": "daily-reels",
+        "Language": "tr",
+        "TargetAccount": "@bazinopro",
+        "Location": "Gazimağusa / KKTC",
+        "Status": "Ready",
+        "state": "ready",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "CoverImage": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_cover.jpg",
+        "VideoUrl": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_reel.mp4",
+        "Transcript": "Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?",
+        "media": [
+          {
+            "path": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_reel.mp4",
+            "previewPath": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_cover.jpg",
+            "type": "video",
+            "transcript": "Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?"
+          }
+        ],
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-reel-viral01-paralysis-tr.json",
+          "sha": "29c7bfec6a0e743adca2196ee19e4b8239c0b70f",
+          "syncedAt": "2026-11-29T11:25:31.108610+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\ready\\bazino-reel-viral01-paralysis-tr.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/viral01_paralysis_reel.mp4",
+            "previewUrl": "/queue-media/viral01_paralysis_cover.jpg",
+            "type": "video",
+            "transcript": "Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?"
+          }
+        ],
+        "isCarousel": false
+      }
+    ],
+    "counts": {
+      "ready": 1,
+      "approved": 0,
+      "feedback": 0,
+      "published": 0,
+      "failed": 0,
+      "attempted": 0
+    },
+    "total": 1,
+    "media_files": [
+      {
+        "name": "instagram_DavHxsBNDzp-cover.jpg",
+        "url": "/queue-media/instagram_DavHxsBNDzp-cover.jpg",
+        "size": 140713,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DavHxsBNDzp.mp4",
+        "url": "/queue-media/instagram_DavHxsBNDzp.mp4",
+        "size": 3108473,
+        "type": "video"
+      },
+      {
+        "name": "instagram_Deguqs0OGnt-cover.jpg",
+        "url": "/queue-media/instagram_Deguqs0OGnt-cover.jpg",
+        "size": 81774,
+        "type": "image"
+      },
+      {
+        "name": "instagram_Deguqs0OGnt.mp4",
+        "url": "/queue-media/instagram_Deguqs0OGnt.mp4",
+        "size": 2952847,
+        "type": "video"
+      },
+      {
+        "name": "instagram_Dehecygxsaz-cover.jpg",
+        "url": "/queue-media/instagram_Dehecygxsaz-cover.jpg",
+        "size": 81573,
+        "type": "image"
+      },
+      {
+        "name": "instagram_Dehecygxsaz.mp4",
+        "url": "/queue-media/instagram_Dehecygxsaz.mp4",
+        "size": 5073493,
+        "type": "video"
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m-cover.jpg",
+        "url": "/queue-media/instagram_DeZ64sWBD2m-cover.jpg",
+        "size": 78407,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m.mp4",
+        "url": "/queue-media/instagram_DeZ64sWBD2m.mp4",
+        "size": 4486684,
+        "type": "video"
+      },
+      {
+        "name": "kling_AYcpSBB4QRzRvY3dGiAY5OmoxiKoJP8HVnijl9HuCupRRuZrD507V6771iYchODFrFnqCXm-_20261020_125618.mp4",
+        "url": "/queue-media/kling_AYcpSBB4QRzRvY3dGiAY5OmoxiKoJP8HVnijl9HuCupRRuZrD507V6771iYchODFrFnqCXm-_20261020_125618.mp4",
+        "size": 4739666,
+        "type": "video"
+      },
+      {
+        "name": "studio_reel_20261129_150223.mp4",
+        "url": "/queue-media/studio_reel_20261129_150223.mp4",
+        "size": 1090636,
+        "type": "video"
+      },
+      {
+        "name": "studio_reel_20261129_150223_cover.jpg",
+        "url": "/queue-media/studio_reel_20261129_150223_cover.jpg",
+        "size": 46863,
+        "type": "image"
+      },
+      {
+        "name": "viral01_paralysis_cover.jpg",
+        "url": "/queue-media/viral01_paralysis_cover.jpg",
+        "size": 499534,
+        "type": "image"
+      },
+      {
+        "name": "viral01_paralysis_reel.mp4",
+        "url": "/queue-media/viral01_paralysis_reel.mp4",
+        "size": 11002030,
+        "type": "video"
+      }
+    ],
+    "state_info": {
+      "v": 1,
+      "listening": true,
+      "status": "active",
+      "session": "6ad6147a",
+      "agent": "4323:8fc6:8c68:d05c",
+      "agentLabel": "Antigravity & Jinus Swarm Agent",
+      "appFingerprint": "56cf:8ce5:270d:9498",
+      "from": "56cf:8ce5:270d:9498",
+      "app": "1.1.0",
+      "updatedAt": "2026-11-30T10:36:54.993546+00:00",
+      "mailboxPath": "C:\\projects\\jinus-v1.1.0\\mailbox110",
+      "sig": "ullTzFESpwTxgYXTT67Nfmcr/134x+HPDFXbM0W0ituak6NFwgafXlpelkqYW4/XvvuoU+6ig4X9JFd6uh1fLg=="
+    },
+    "duration_ms": 8,
+    "ok": true,
+    "success": true
+  }
+}
