@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-jinus-repo-info-001",
+  "replyTo": "task-20261130-jinus-repo-info-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T11:14:57.150850+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3Msb3MKcD1yJ0M6XHByb2plY3RzXGppbnVzLXYxLjEuMCcKZm9yIGFyZ3MgaW4gW1snZ2l0Jywnc3RhdHVzJywnLS1zaG9ydCddLFsnZ2l0JywnYnJhbmNoJywnLS1zaG93LWN1cnJlbnQnXSxbJ2dpdCcsJ3JlbW90ZSddLFsnZ2l0JywnbG9nJywnLTEnLCctLWZvcm1hdD0laCAlcyddXToKIHRyeToKICByPXN1YnByb2Nlc3MucnVuKGFyZ3MsY3dkPXAsY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0xMCk7cHJpbnQoJ0NNRCcsYXJnc1sxOl0sJ0VYSVQnLHIucmV0dXJuY29kZSwnT1VUJyxyLnN0ZG91dFs6NDAwMF0sJ0VSUicsci5zdGRlcnJbOjUwMF0pCiBleGNlcHQgRXhjZXB0aW9uIGFzIGU6cHJpbnQodHlwZShlKS5fX25hbWVfXyxzdHIoZSkp').decode())\nCMD ['status', '--short'] EXIT 128 OUT  ERR fatal: not a git repository (or any of the parent directories): .git\n\nCMD ['branch', '--show-current'] EXIT 128 OUT  ERR fatal: not a git repository (or any of the parent directories): .git\n\nCMD ['remote'] EXIT 128 OUT  ERR fatal: not a git repository (or any of the parent directories): .git\n\nCMD ['log', '-1', '--format=%h %s'] EXIT 128 OUT  ERR fatal: not a git repository (or any of the parent directories): .git\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-144457.log",
+    "duration_ms": 2853,
+    "success": true
+  }
+}
