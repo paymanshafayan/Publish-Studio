@@ -1,0 +1,1 @@
+{"v":1,"id":"task-20261130-flow-monitor-002","from":"8b09:3f77:54b1:b844","cmd":"browser.read","args":{"targetId":"07C2EC102CDF47B2956249566D0D60C3","maxChars":12000},"sig":"BYNnPziseSbuc7c1BEqXtoMw/Fc/MeGYDLTkpmix3OcNdnUu8oqlim4SWTgsNHleBi9oNVz4+10KDyy2ir4P0A==","note":"Check Flow generation progress"}
