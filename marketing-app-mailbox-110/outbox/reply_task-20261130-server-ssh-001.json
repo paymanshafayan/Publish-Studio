@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-server-ssh-001",
+  "replyTo": "task-20261130-server-ssh-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T07:26:39.672666+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKYXJncz1bJ3NzaCcsJy1vJywnQmF0Y2hNb2RlPXllcycsJy1vJywnQ29ubmVjdFRpbWVvdXQ9MTInLCctbycsJ1N0cmljdEhvc3RLZXlDaGVja2luZz1hY2NlcHQtbmV3Jywncm9vdEAxOTQuOTMuNDguMTI1Jywnc3lzdGVtY3RsIGlzLWFjdGl2ZSByZXBvLWJyaWRnZSB3YW5ncCBmcmVldmlkZW8tYXBpOyBnaXQgLUMgL3Jvb3QvcmVwby1icmlkZ2UvcmVwbyBzdGF0dXMgLS1zaG9ydDsgbHMgL3Jvb3QvcmVwby1icmlkZ2UnXQpwPXN1YnByb2Nlc3MucnVuKGFyZ3MsY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0zMCkKcHJpbnQoJ3NzaF9leGl0OicscC5yZXR1cm5jb2RlKTtwcmludCgnc3Rkb3V0OicscC5zdGRvdXQpO3ByaW50KCdzdGRlcnI6JyxwLnN0ZGVycik=').decode())\nssh_exit: 0\nstdout: active\nactive\nactive\napp.pem\nrepo\nrepo_bridge.py\n\nstderr: \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-105639.log",
+    "duration_ms": 4536,
+    "success": true
+  }
+}
