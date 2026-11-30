@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-detail-read-001",
+  "replyTo": "task-20261130-flow-detail-read-001",
+  "cmd": "browser.read",
+  "ok": true,
+  "at": "2026-11-30T08:52:02.415622+00:00",
+  "result": {
+    "ok": true,
+    "title": "Google Flow - Oct 26 - 12:35",
+    "url": "https://flow.google.com/project/5afedb73-697f-45bb-9b00-67961ad40402",
+    "text": "Skip to main content\nhome\nOct 26 - 12:35\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\nPRO\ndashboard\nAll media\nimage\nImages\nvideocam\nVideos\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\nCreate tool\ndelete\nTrash\nleft_panel_close\nCollapse\nplay_circle\nfavorite\nredo\nmore_vert\nplay_circle\nWoman talking on phone\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nstacks\nplay_circle\nplay_circle\nstacks\nplay_circle\nstacks\nplay_circle\nplay_circle\nplay_circle\nspark\nMona's Deadpan Phone Call\nforum\nsettings_2\nright_panel_close\nCreate a single continuous shot using the attached image as the exact visual reference. Preserve Mona's identity, the framing and all scene details. Mona talks on the phone with a calm, matter-of-fact, deadpan comedic delivery, making natural small gestures and subtle expressions. She speaks fluent Istanbul Turkish with accurate lip synchronization, saying: \"Evet, erkek arkadaşım kalp krizi geçirdi. Ne ambulansı? Lucia gelsin, kurtarsın. Nefes alıyor mu? Bilmiyorum. Lucia gelsin, bakalım nefes alıyor mu?\" Generate her voice naturally in the scene, with subtle room reflections and quiet indoor ambience. Keep the camera steady and her speech clear.\nShow thinking\narrow_forward_ios\n\nUsing your default video model Omni 1.2 Flash, I'll generate a video animating the attached image as the starting frame where Mona speaks her lines on the phone.\n\nplay_circle\n\nYour video generation has started and is currently processing. Feel free to check back with me in a moment for the status!\n\nthumb_up\nthumb_down\ncontent_copy\nflag\nWhat do you want to create?\n\n\n\n\nadd\narrow_forward\n\nGoogle Flow can make mistakes, so double check it\n\nWoman talking on phone\nPreserve Mona's identity, the framing and all scene details. Mona talks on the phone with a calm, matter-of-fact, deadpan comedic delivery, making natural small gestures and subtle expressions. She speaks fluent Istanbul Turkish with accurate lip synchronization, saying: \"Evet, erkek arkadaşım kalp krizi geçirdi. Ne ambulansı? Lucia gelsin, kurtarsın. Nefes alıyor mu? Bilmiyorum. Lucia gelsin, bakalım nefes alıyor mu?\" Generate her voice naturally in the scene, with subtle room reflections and quiet indoor ambience. Keep the camera steady and her speech clear.\nkeyboard_return\nkeyboard_arrow_up\nadd\nCreated Nov 30, 2026\nOmni 1.2 Flash\ncrop_9_16\n9:16\n4s\nResolution: 720p",
+    "duration_ms": 418,
+    "success": true
+  }
+}
