@@ -1,0 +1,10 @@
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "ltx-2.5",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-phone-reference-e84d42e4.png",
+  "prompt": "A single continuous 11-second shot. Use the reference image as the starting frame; preserve Mona's identity, exact framing and scene details. Mona talks on the phone with a calm, matter-of-fact, deadpan comedic delivery, never worried. Natural small gestures and subtle expressions, steady camera. She speaks fluent Istanbul Turkish with accurate synchronized lip movements, saying all of the following dialogue without omitting any words: \"Evet, erkek arkadaşım kalp krizi geçirdi. Ne ambulansı? Lucia gelsin, kurtarsın. Nefes alıyor mu? Bilmiyorum. Lucia gelsin, bakalım nefes alıyor mu?\" Natural native Turkish speech, clear voice, subtle room reflections and quiet indoor ambience. No music. Pace the full dialogue across the entire shot.",
+  "resolution": "576x1024",
+  "length": 265,
+  "audio": true
+}
