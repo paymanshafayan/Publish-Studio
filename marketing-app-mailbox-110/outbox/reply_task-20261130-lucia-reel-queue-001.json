@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-lucia-reel-queue-001",
+  "replyTo": "task-20261130-lucia-reel-queue-001",
+  "cmd": "media.pack_queue",
+  "ok": true,
+  "at": "2026-11-30T10:57:29.176322+00:00",
+  "result": {
+    "success": true,
+    "card_id": "bazino-edited-arena-mona-bazino-brand-final-6248",
+    "card_file": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\ready\\bazino-edited-arena-mona-bazino-brand-final-6248.json",
+    "video": "arena-mona-bazino-brand-final.mp4",
+    "cover": "arena-mona-bazino-brand-final_cover.jpg",
+    "duration_ms": 256,
+    "ok": true
+  }
+}
