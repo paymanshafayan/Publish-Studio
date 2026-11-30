@@ -30,9 +30,31 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 BASE = Path(os.environ.get("BRIDGE_HOME", "/root/repo-bridge"))
-REPO_DIR = BASE / "repo"
 REPO = os.environ.get("BRIDGE_REPO", "paymanshafayan/Publish-Studio")
-BRANCH = os.environ.get("BRIDGE_BRANCH", "main")
+# Explicit allowlist: never execute jobs from arbitrary branches.
+BRANCHES = tuple(dict.fromkeys(b.strip() for b in os.environ.get(
+    "BRIDGE_BRANCHES", os.environ.get("BRIDGE_BRANCH", "main")
+).split(",") if b.strip()))
+if not BRANCHES:
+    raise ValueError("at least one bridge branch is required")
+_context = threading.local()
+
+
+def set_branch(branch: str) -> None:
+    if branch not in BRANCHES:
+        raise ValueError("branch not allowed")
+    _context.branch = branch
+
+
+def branch() -> str:
+    return _context.branch
+
+
+def repo_dir() -> Path:
+    # Preserve the existing clone for the legacy main-only installation.
+    if branch() == "main":
+        return BASE / "repo"
+    return BASE / ("repo-" + hashlib.sha256(branch().encode()).hexdigest()[:24])
 APP_ID = os.environ["BRIDGE_APP_ID"]
 PEM = os.environ.get("BRIDGE_PEM", str(BASE / "app.pem"))
 SECRET = os.environ["BRIDGE_WEBHOOK_SECRET"].encode()
@@ -47,10 +69,10 @@ INSECURE.check_hostname = False
 INSECURE.verify_mode = ssl.CERT_NONE
 
 git_lock = threading.Lock()
-seen: set[str] = set()
+seen: set[tuple[str, str]] = set()
 seen_lock = threading.Lock()
 _token = {"value": "", "exp": 0.0}
-_last_head = {"sha": ""}
+_last_head: dict[str, str] = {}
 
 
 def log(msg: str) -> None:
@@ -97,7 +119,7 @@ def get_token() -> str:
 
 # --------------------------------------------------------------------- git ops
 def git(*args: str, check: bool = True) -> str:
-    r = subprocess.run(["git", "-C", str(REPO_DIR), *args], capture_output=True, text=True, timeout=120)
+    r = subprocess.run(["git", "-C", str(repo_dir()), *args], capture_output=True, text=True, timeout=120)
     if check and r.returncode != 0:
         raise RuntimeError(f"git {' '.join(args[:2])} failed: {r.stderr.strip()[:300]}")
     return r.stdout.strip()
@@ -110,17 +132,17 @@ def _set_remote() -> None:
 
 def ensure_clone() -> None:
     BASE.mkdir(parents=True, exist_ok=True)
-    if not (REPO_DIR / ".git").exists():
+    if not (repo_dir() / ".git").exists():
         url = f"https://x-access-token:{get_token()}@github.com/{REPO}.git"
-        subprocess.run(["git", "clone", "--depth", "50", "-b", BRANCH, url, str(REPO_DIR)], check=True, timeout=300)
+        subprocess.run(["git", "clone", "--depth", "50", "-b", branch(), url, str(repo_dir())], check=True, timeout=300)
     git("config", "user.name", "rtx5090-bridge")
     git("config", "user.email", "rtx5090-bridge@users.noreply.github.com")
 
 
 def pull() -> None:
     _set_remote()
-    git("fetch", "--depth", "50", "origin", BRANCH)
-    git("reset", "--hard", f"origin/{BRANCH}")
+    git("fetch", "--depth", "50", "origin", branch())
+    git("reset", "--hard", f"origin/{branch()}")
 
 
 def commit_push(paths: list[str], message: str) -> None:
@@ -131,20 +153,20 @@ def commit_push(paths: list[str], message: str) -> None:
         git("commit", "-m", message)
         try:
             _set_remote()
-            git("push", "origin", f"HEAD:{BRANCH}")
+            git("push", "origin", f"HEAD:{branch()}")
             return
         except RuntimeError as exc:
             log(f"push retry {attempt + 1}: {exc}")
             _set_remote()
-            git("fetch", "--depth", "50", "origin", BRANCH)
-            git("rebase", f"origin/{BRANCH}", check=False)
+            git("fetch", "--depth", "50", "origin", branch())
+            git("rebase", f"origin/{branch()}", check=False)
     raise RuntimeError("push failed after retries")
 
 
 def write_outbox(job_id: str, payload: dict) -> None:
     payload = {"job_id": job_id, "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), **payload}
     with git_lock:
-        out = REPO_DIR / "outbox"
+        out = repo_dir() / "outbox"
         out.mkdir(exist_ok=True)
         (out / f"{job_id}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
         commit_push([f"outbox/{job_id}.json"], f"bridge: {job_id} -> {payload.get('status')}")
@@ -182,7 +204,7 @@ def upload_release(job_id: str, file_path: str) -> dict:
         "POST",
         f"https://api.github.com/repos/{REPO}/releases",
         token,
-        json.dumps({"tag_name": tag, "name": tag, "target_commitish": BRANCH, "body": "rtx5090-bridge render output"}).encode(),
+        json.dumps({"tag_name": tag, "name": tag, "target_commitish": branch(), "body": "rtx5090-bridge render output"}).encode(),
     )
     name = f"{job_id}.mp4"
     up = subprocess.run(
@@ -279,9 +301,10 @@ def run_assets_list(job_id: str, job: dict) -> None:
     write_outbox(job_id, {"status": "completed", "count": len(entries), "files": entries})
 
 
-def handle_job(job_id: str, path: Path, t0: float) -> None:
+def handle_job(job_id: str, job_text: str, t0: float, job_branch: str) -> None:
+    set_branch(job_branch)
     try:
-        job = json.loads(path.read_text(encoding="utf-8"))
+        job = json.loads(job_text)
         kind = job.get("type")
         if kind == "render":
             run_render(job_id, job, t0)
@@ -303,42 +326,50 @@ def sync() -> None:
     t0 = time.time()
     with git_lock:
         pull()
-        inbox = REPO_DIR / "inbox"
+        inbox = repo_dir() / "inbox"
         pending = []
         if inbox.exists():
             for f in sorted(inbox.glob("*.json")):
                 jid = f.stem
-                if not JOB_ID_RE.match(jid) or (REPO_DIR / "outbox" / f"{jid}.json").exists():
+                if not JOB_ID_RE.match(jid) or (repo_dir() / "outbox" / f"{jid}.json").exists():
                     continue
                 with seen_lock:
-                    if jid in seen:
+                    if (branch(), jid) in seen:
                         continue
-                    seen.add(jid)
-                pending.append((jid, f))
-    for jid, f in pending:
+                    seen.add((branch(), jid))
+                pending.append((jid, f.read_text(encoding="utf-8")))
+    for jid, job_text in pending:
         log(f"job {jid} picked up ({time.time() - t0:.2f}s after sync start)")
-        threading.Thread(target=handle_job, args=(jid, f, t0), daemon=True).start()
+        threading.Thread(target=handle_job, args=(jid, job_text, t0, branch()), daemon=True).start()
 
 
-def safe_sync() -> None:
+def safe_sync(job_branch: str) -> bool:
+    set_branch(job_branch)
     try:
         sync()
+        return True
     except Exception as exc:
         log(f"sync error: {exc}")
+        return False
 
 
 def poll_loop() -> None:
     while True:
         time.sleep(POLL_SECONDS)
-        try:
-            with git_lock:
-                _set_remote()
-                head = git("ls-remote", "origin", f"refs/heads/{BRANCH}").split()[0]
-            if head != _last_head["sha"]:
-                _last_head["sha"] = head
-                safe_sync()
-        except Exception as exc:
-            log(f"poll error: {exc}")
+        for job_branch in BRANCHES:
+            set_branch(job_branch)
+            try:
+                with git_lock:
+                    _set_remote()
+                    refs = git("ls-remote", "origin", f"refs/heads/{job_branch}").split()
+                    if not refs:
+                        raise RuntimeError(f"branch not found: {job_branch}")
+                    head = refs[0]
+                if head != _last_head.get(job_branch):
+                    if safe_sync(job_branch):
+                        _last_head[job_branch] = head
+            except Exception as exc:
+                log(f"poll error for {job_branch}: {exc}")
 
 
 # ------------------------------------------------------------------ webhook srv
@@ -365,16 +396,23 @@ class Hook(BaseHTTPRequestHandler):
         event = self.headers.get("X-GitHub-Event")
         if event == "push":
             payload = json.loads(body)
-            if payload.get("ref") == f"refs/heads/{BRANCH}":
-                threading.Thread(target=safe_sync, daemon=True).start()
+            if payload.get("repository", {}).get("full_name") != REPO:
+                return self._reply(200)
+            ref = payload.get("ref", "")
+            for job_branch in BRANCHES:
+                if ref == f"refs/heads/{job_branch}":
+                    threading.Thread(target=safe_sync, args=(job_branch,), daemon=True).start()
+                    break
         self._reply(200)
 
 
 def main() -> None:
-    ensure_clone()
-    safe_sync()
+    for job_branch in BRANCHES:
+        set_branch(job_branch)
+        ensure_clone()
+        safe_sync(job_branch)
     threading.Thread(target=poll_loop, daemon=True).start()
-    log(f"repo-bridge listening on :{PORT} for {REPO}@{BRANCH}")
+    log(f"repo-bridge listening on :{PORT} for {REPO}@{','.join(BRANCHES)}")
     ThreadingHTTPServer(("0.0.0.0", PORT), Hook).serve_forever()
 
 

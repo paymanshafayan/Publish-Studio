@@ -5,6 +5,8 @@ After=network-online.target wangp.service freevideo-api.service
 [Service]
 Type=simple
 WorkingDirectory=/root/repo-bridge
+# Explicit allowlist; BRIDGE_BRANCHES in .env overrides this default.
+Environment="BRIDGE_BRANCHES=main,arena/e84d42e4-publish-studio"
 EnvironmentFile=/root/rtx5090-api/.api_env
 EnvironmentFile=/root/repo-bridge/.env
 ExecStart=/usr/bin/python3 -u /root/repo-bridge/repo_bridge.py
