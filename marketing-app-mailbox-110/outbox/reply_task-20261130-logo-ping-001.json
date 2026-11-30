@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "id": "task-20261130-logo-ping-001",
+  "replyTo": "task-20261130-logo-ping-001",
+  "cmd": "ping",
+  "ok": true,
+  "at": "2026-11-30T10:32:28.739914+00:00",
+  "result": {
+    "pong": true,
+    "version": "1.1.0",
+    "time": "2026-11-30T10:32:28.739793+00:00",
+    "os": "Windows 10 (10.0.19045)",
+    "runtime": "Python 3.14.5",
+    "dataFolder": "C:\\projects\\jinus-v1.1.0\\release\\win-unpacked\\resources\\app\\jinus-v1-desktop\\server\\data",
+    "mediaFolder": "C:\\Jinus-Media",
+    "sandboxFolder": "C:\\Jinus-Sandbox",
+    "duration_ms": 0,
+    "ok": true,
+    "success": true
+  }
+}
