@@ -1,0 +1,234 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-dom-001",
+  "replyTo": "task-20261130-flow-dom-001",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-11-30T08:35:48.733361+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "editors": [
+        {
+          "text": "\n",
+          "html": "<div role=\"textbox\" aria-multiline=\"true\" aria-label=\"What do you want to create?\" contenteditable=\"true\" translate=\"no\" class=\"ProseMirror\"><p><br class=\"ProseMirror-trailingBreak\"></p></div>"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "add",
+          "aria": "Add media menu",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-menu-trigger mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-large flow-icon-button-no-touch-target",
+          "disabled": false
+        },
+        {
+          "text": "settings_2",
+          "aria": "Settings",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-menu-trigger mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-large flow-icon-button-no-touch-target",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Reuse prompt",
+          "cls": "mat-mdc-tooltip-trigger",
+          "disabled": false
+        },
+        {
+          "text": "settings_2",
+          "aria": "Agent settings",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target",
+          "disabled": false
+        },
+        {
+          "text": "add",
+          "aria": "Add ingredients to the prompt box",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger add-menu-trigger mat-unthemed",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Settings trigger",
+          "cls": "mdc-button mat-mdc-button-base settings-trigger-button mdc-button--unelevated mat-mdc-unelevated-button mat-unthemed flow-button-primary flow-button-small flow-button-no-touch-target",
+          "disabled": false
+        },
+        {
+          "text": "arrow_forward",
+          "aria": "Start generation",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base generate-icon-button mat-mdc-button-disabled mat-unthemed flow-icon-button-secondary flow-button-small flow-icon-button-no-touch-target",
+          "disabled": true
+        }
+      ]
+    },
+    "type": "object",
+    "duration_ms": 451,
+    "ok": true
+  }
+}
