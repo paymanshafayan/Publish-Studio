@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-monitor-002",
+  "replyTo": "task-20261130-flow-monitor-002",
+  "cmd": "browser.read",
+  "ok": true,
+  "at": "2026-11-30T08:48:52.408788+00:00",
+  "result": {
+    "ok": true,
+    "title": "Google Flow - Oct 26 - 12:35",
+    "url": "https://flow.google.com/project/5afedb73-697f-45bb-9b00-67961ad40402",
+    "text": "Skip to main content\nhome\nOct 26 - 12:35\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\nPRO\ndashboard\nAll media\nimage\nImages\nvideocam\nVideos\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\nCreate tool\ndelete\nTrash\nleft_panel_close\nCollapse\nplay_circle\nfavorite\nmore_vert\nimage\n1796027951185-567a5dfb-235b-45ce-ba50-01f2a0bfb2f0-01a22b9b-2599-773b-b128-2c5eb3614ff8.png\nplay_circle\nplay_circle\nimage\nimage\nkeyboard_return\nimage\nimage\nkeyboard_return\nplay_circle\nplay_circle\nkeyboard_return\nplay_circle\nstacks\nplay_circle\nkeyboard_return\nplay_circle\nplay_circle\nkeyboard_return\nplay_circle\nplay_circle\nkeyboard_return\nstacks\nimage\nkeyboard_return\nimage\nplay_circle\nplay_circle\nkeyboard_return\nstacks\nimage\nkeyboard_return\nimage\nimage\nkeyboard_return\nimage\nkeyboard_return\nimage\nkeyboard_return\nimage\nimage\nimage\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nkeyboard_return\nimage\nkeyboard_return\nimage\nkeyboard_return\nimage\nkeyboard_return\nimage\nkeyboard_return\nimage\nimage\nimage\nimage\nimage\nplay_circle\nplay_circle\nkeyboard_return\nplay_circle\nplay_circle\nkeyboard_return\nimage\nplay_circle\nplay_circle\nkeyboard_return\nplay_circle\nplay_circle\nkeyboard_return\nimage\nplay_circle\nplay_circle\nkeyboard_return\nMona\naccessibility_new\nspark\nUntitled session\nforum\nsettings_2\nright_panel_close\nHi fartash\nWhat would you like to create?\nOrganize my grid into collections\nBrainstorm with me\nBuild a visual moodboard\nWhat do you want to create?\n\n\n\n\nadd\narrow_forward\n\nGoogle Flow can make mistakes, so double check it\n\nerror\nThe video failed to load.\nDismiss",
+    "duration_ms": 824,
+    "success": true
+  }
+}
