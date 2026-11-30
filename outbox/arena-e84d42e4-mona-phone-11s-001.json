@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-mona-phone-11s-001",
-  "updated_at": "2026-11-30T09:17:37+0000",
-  "status": "queued",
+  "updated_at": "2026-11-30T09:18:53+0000",
+  "status": "completed",
   "render_job_id": "wg_20261130_091737_6f6010",
-  "queue_size": 1,
-  "ack_seconds": 0.85
+  "render_seconds": 73.42,
+  "size_bytes": 14244016,
+  "sha256": "1a6f64c33b6222fc293a01331d40e1143e597cc7e4d050c82a515aa11aaad9e7",
+  "total_seconds": 77.14,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-mona-phone-11s-001",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4"
 }
