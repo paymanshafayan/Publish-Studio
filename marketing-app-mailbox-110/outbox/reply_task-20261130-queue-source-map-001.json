@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-queue-source-map-001",
+  "replyTo": "task-20261130-queue-source-map-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T11:03:19.608804+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IG9zCnJvb3Q9cidDOlxwcm9qZWN0c1xqaW51cy12MS4xLjAnCmZvciBkLGRpcnMsZmlsZXMgaW4gb3Mud2Fsayhyb290KToKIGRpcnNbOl09W3ggZm9yIHggaW4gZGlycyBpZiB4IG5vdCBpbiAoJ25vZGVfbW9kdWxlcycsJy5naXQnLCcudmVudicsJ3ZlbnYnLCdfX3B5Y2FjaGVfXycsJ2J1aWxkJywnZGlzdCcsJ3JlbGVhc2UnKV0KIGZvciBmIGluIGZpbGVzOgogIGlmIGYuZW5kc3dpdGgoKCcucHknLCcuanMnLCcudHMnLCcudHN4JykpIGFuZCBhbnkoeCBpbiBmLmxvd2VyKCkgZm9yIHggaW4gKCdxdWV1ZScsJ3B1Ymxpc2gnLCdjb21tYW5kX2V4ZWN1dG9yJywnemVybmlvJywnc2NoZWR1bGVyJykpOnByaW50KG9zLnBhdGguam9pbihkLGYpKQ==').decode())\nC:\\projects\\jinus-v1.1.0\\scripts\\capture_real_queue.py\nC:\\projects\\jinus-v1.1.0\\scripts\\check_queue_err.py\nC:\\projects\\jinus-v1.1.0\\scripts\\fast_capture_queue.py\nC:\\projects\\jinus-v1.1.0\\scripts\\test_queue_shot.py\nC:\\projects\\jinus-v1.1.0\\server\\command_executor.py\nC:\\projects\\jinus-v1.1.0\\server\\test_zernio.py\nC:\\projects\\jinus-v1.1.0\\server\\swarm\\agents\\queue_manager.py\nC:\\projects\\jinus-v1.1.0\\src\\components\\views\\PublishQueueView.tsx\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-143319.log",
+    "duration_ms": 6423,
+    "success": true
+  }
+}
