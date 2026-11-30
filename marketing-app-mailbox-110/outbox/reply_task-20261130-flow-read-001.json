@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-read-001",
+  "replyTo": "task-20261130-flow-read-001",
+  "cmd": "browser.read",
+  "ok": true,
+  "at": "2026-11-30T08:33:52.639094+00:00",
+  "result": {
+    "ok": true,
+    "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools",
+    "url": "https://flow.google.com/",
+    "text": "flow.google.com uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic. Learn more\n\nHide\nSkip to main content\nGoogle Flow\nFlow Music\ntv\nFlow TV\nhelp\nmore_vert\nPRO\nIntroducing Gemini Omni 1.2 Flash\n\nBetter character and scene consistency, sharper visuals and fewer jump cuts. See what our newest video model can do!\n\nTry it now!\nclose\nLast modified\narrow_drop_down\nNov 20 - 13:56\nedit\ndelete\nOct 26 - 12:35\nedit\ndelete\nNov 15 - 12:54\nedit\ndelete\nOct 06 - 10:43\nedit\ndelete\nOct 06 - 16:09\nedit\ndelete\nOct 04 - 21:55\nedit\ndelete\nSep 26 - 11:44\nedit\ndelete\nSep 24 - 12:48\nedit\ndelete\nSep 24 - 00:37\nedit\ndelete\nSep 21 - 16:58\nedit\ndelete\nSep 20 - 22:05\nedit\ndelete\nSep 20 - 14:26\nedit\ndelete\nSep 20 - 12:43\nedit\ndelete\nSep 19 - 11:16\nedit\ndelete\nSep 17 - 22:15\nedit\ndelete\nSep 17 - 16:23\nedit\ndelete\nSep 16 - 18:52\nedit\ndelete\nSep 15 - 21:01\nedit\ndelete\nSep 03, 07:05 PM\nedit\ndelete\nSep 02, 04:55 PM\nedit\ndelete\nSep 02, 03:37 AM\nedit\ndelete\nadd\nNew project",
+    "duration_ms": 447,
+    "success": true
+  }
+}
