@@ -1,0 +1,293 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-detail-buttons-001",
+  "replyTo": "task-20261130-flow-detail-buttons-001",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-11-30T08:53:23.774423+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "buttons": [
+        {
+          "aria": "Co-pilot guides Mona to helicopter",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "owner_sb3_takeoff.jpg",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "owner_sb2_rooftop.jpg",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Helicopter lifting off rooftop h…",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Woman running toward black helic…",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "People running toward helicopter",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "mona_sheet.jpg",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "heli_sb2_rooftop_wind.jpg",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "vistamare_hotel.jpg",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "heli_sb1_stairs.jpg",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Underwater dance video performance",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Woman dancing underwater in ocean",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Favorite",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Reuse prompt",
+          "txt": "",
+          "cls": "mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "More options",
+          "txt": "",
+          "cls": "mat-mdc-menu-trigger mat-mdc-tooltip-trigger"
+        },
+        {
+          "aria": "Woman descending to underwater s…",
+          "txt": "",
+          "cls": "footer-left"
+        },
+        {
+          "aria": "Open session history",
+          "txt": "forum",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Agent settings",
+          "txt": "settings_2",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Close",
+          "txt": "right_panel_close",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Image ingredient",
+          "txt": "",
+          "cls": "chip-container chip-container-readonly"
+        },
+        {
+          "aria": null,
+          "txt": "Show thinking\narrow_forward_ios",
+          "cls": "agent-event-chip-header"
+        },
+        {
+          "aria": "Good response",
+          "txt": "thumb_up",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger action-button mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Bad response",
+          "txt": "thumb_down",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger action-button mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Copy",
+          "txt": "content_copy",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger action-button mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Flag output",
+          "txt": "flag",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger action-button mat-unthemed flow-icon-button-transparent flow-button-small flow-icon-button-no-touch-target"
+        },
+        {
+          "aria": "Add ingredients to the prompt box",
+          "txt": "add",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger add-menu-trigger mat-unthemed"
+        },
+        {
+          "aria": "Start generation",
+          "txt": "arrow_forward",
+          "cls": "mdc-icon-button mat-mdc-icon-button mat-mdc-button-base generate-icon-button mat-mdc-button-disabled mat-unthemed flow-icon-button-secondary flow-button-small flow-icon-button-no-touch-target"
+        }
+      ]
+    },
+    "type": "object",
+    "duration_ms": 610,
+    "ok": true
+  }
+}
