@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-pack-schema-002",
+  "replyTo": "task-20261130-pack-schema-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T10:56:52.143480+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHBhdGhsaWIscmUKcm9vdD1wYXRobGliLlBhdGgocidDOlxwcm9qZWN0c1xqaW51cy12MS4xLjBccmVsZWFzZVx3aW4tdW5wYWNrZWRccmVzb3VyY2VzXGFwcFxqaW51cy12MS1kZXNrdG9wXHNlcnZlcicpO3A9cm9vdC8nY29tbWFuZF9leGVjdXRvci5weSc7cHJpbnQoJ2V4aXN0cycscC5leGlzdHMoKSkKaWYgcC5leGlzdHMoKToKIHM9cC5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0ZjgnKTsKIGZvciB0ZXJtIGluIFsnbWVkaWEucGFja19xdWV1ZScsJ3BhY2tfcXVldWUnXToKICBwcmludCgnVEVSTScsdGVybSkKICBmb3IgbSBpbiBsaXN0KHJlLmZpbmRpdGVyKHJlLmVzY2FwZSh0ZXJtKSxzKSlbOjRdOnByaW50KHNbbWF4KDAsbS5zdGFydCgpLTMwMCk6bS5zdGFydCgpKzExMDBdKQ==').decode())\nexists False\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-142652.log",
+    "duration_ms": 1921,
+    "success": true
+  }
+}
