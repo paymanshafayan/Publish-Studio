@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-inspect-reference-001",
+  "replyTo": "task-20261130-flow-inspect-reference-001",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-11-30T08:43:54.147165+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "url": "https://flow.google.com/project/5afedb73-697f-45bb-9b00-67961ad40402",
+      "editor": "<div role=\"textbox\" aria-multiline=\"true\" aria-label=\"What do you want to create?\" contenteditable=\"true\" translate=\"no\" class=\"ProseMirror\"><p><br class=\"ProseMirror-trailingBreak\"></p></div>",
+      "buttons": [
+        {
+          "aria": "Add ingredients to the prompt box",
+          "disabled": false,
+          "html": "<button maticonbutton=\"\" type=\"button\" aria-haspopup=\"true\" class=\"mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger add-menu-trigger mat-unthemed\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" mat-ripple-loader-centered=\"\" aria-label=\"Add ingredients to the prompt box\" aria-expanded=\"false\" aria-describedby=\"cdk-describedby-message-ng-1-5\" cdk-describedby-host=\"ng-1\"><span class=\"mat-mdc-button-persistent-ripple mdc-icon-button__ripple\"></span><mat-icon role=\"img\" class=\"mat-icon notranslate add-menu-icon google-symbols mat-icon-no-color\" aria-hidden=\"true\" data-mat-icon-type=\"font\">add</mat-icon><!----><span class=\"mat-focus-indicator\"></span><span class=\"mat-mdc-button-touch-target\"></span></button>"
+        },
+        {
+          "aria": "Settings trigger",
+          "disabled": false,
+          "html": "<button _ngcontent-ng-c450734888=\"\" matbutton=\"\" flow-button=\"\" aria-label=\"Settings trigger\" cdkoverlayorigin=\"\" class=\"mdc-button mat-mdc-button-base settings-trigger-button mdc-button--unelevated mat-mdc-unelevated-button mat-unthemed flow-button-primary flow-button-small flow-button-no-touch-target\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" hidden=\"\"><span class=\"mat-mdc-button-persistent-ripple mdc-button__ripple\"></span><span class=\"mdc-button__label\"></span><!----><span class=\"mat-focus-indicator\"></span><span class=\"mat-mdc-button-touch-target\"></span></button>"
+        },
+        {
+          "aria": "Start generation",
+          "disabled": true,
+          "html": "<button _ngcontent-ng-c229919228=\"\" flow-icon-button=\"\" maticonbutton=\"\" type=\"submit\" aria-label=\"Start generation\" cdkoverlayorigin=\"\" class=\"mdc-icon-button mat-mdc-icon-button mat-mdc-button-base generate-icon-button mat-mdc-button-disabled mat-unthemed flow-icon-button-secondary flow-button-small flow-icon-button-no-touch-target\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\" mat-ripple-loader-centered=\"\" mat-ripple-loader-disabled=\"\" disabled=\"true\"><span class=\"mat-mdc-button-persistent-ripple mdc-icon-button__ripple\"></span><!----><mat-icon _ngcontent-ng-c229919228=\"\" role=\"img\" class=\"mat-icon notranslate flow-icon-m mat-icon-rtl-mirror google-symbols mat-icon-no-color\" aria-hidden=\"true\" data-mat-icon-type=\"font\">arrow_forward</mat-icon><!----><!----><span class=\"mat-focus-indicator\"></span><span class=\"mat-mdc-button-touch-target\"></span></button>"
+        }
+      ],
+      "body": "Skip to main content\nhome\nOct 26 - 12:35\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\nPRO\ndashboard\nAll media\nimage\nImages\nvideocam\nVideos\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\nCreate tool\ndelete\nTrash\nleft_panel_close\nCollapse\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nstacks\nplay_circle\nplay_circle\nstacks\nplay_circle\nstacks\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nspark\nUntitled session\nforum\nsettings_2\nright_panel_close\nHi fartash\nWhat would you like to create?\nGenerate concept art\nLearn about generation costs\nBuild a visual moodboard\ncancel\nclose\nWhat do you want to create?\n\n\n\n\nadd\narrow_forward\n\nGoogle Flow can make mistakes, so double check it"
+    },
+    "type": "object",
+    "duration_ms": 420,
+    "ok": true
+  }
+}
