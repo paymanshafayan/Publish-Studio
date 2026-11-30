@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-jinus-download-003",
+  "replyTo": "task-20261130-mona-jinus-download-003",
+  "cmd": "chat.ask",
+  "ok": true,
+  "at": "2026-11-30T09:31:58.669467+00:00",
+  "result": {
+    "ok": true,
+    "success": true,
+    "answer": "متأسفم، من به عنوان یک دستیار هوش مصنوعی، قادر به دانلود مستقیم فایل‌ها از اینترنت یا دسترسی به سیستم فایل‌های محلی نیستم. با این حال، می‌توانم شما را در مراحل دانلود و بررسی صحت فایل راهنمایی کنم:\n\n1. **دانلود فایل**:\n   - از مرورگر وب خود، لینک ارائه شده را باز کنید:  \n     [https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4](https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4)\n   - فایل را دانلود کنید و در مسیر `C:\\Jinus-Media\\` با نام `arena-mona-phone-11s-raw.mp4` ذخیره نمایید.\n\n2. **بررسی صحت فایل (SHA256)**:\n   - پس از دانلود، از ابزارهایی مانند **CertUtil** (در ویندوز) یا **openssl** (در لینوکس/맥) برای محاسبه هاش SHA256 فایل استفاده کنید.\n   - دستور در ویندوز:\n     ```cmd\n     CertUtil -hashfile \"C:\\Jinus-Media\\arena-mona-phone-11s-raw.mp4\" SHA256\n     ```\n   - هاش محاسبه شده باید با `1a6f64c33b6222fc293a01331d40e1143e597cc7e4d050c82a515aa11aaad9e7` تطابق داشته باشد.\n\n**نتیجه نهایی**:  \nپس از تکمیل مراحل، فایل در مسیر `C:\\Jinus-Media\\arena-mona-phone-11s-raw.mp4` ذخیره خواهد شد و صحت آن با هاش SHA256 تأیید می‌شود.",
+    "response": "متأسفم، من به عنوان یک دستیار هوش مصنوعی، قادر به دانلود مستقیم فایل‌ها از اینترنت یا دسترسی به سیستم فایل‌های محلی نیستم. با این حال، می‌توانم شما را در مراحل دانلود و بررسی صحت فایل راهنمایی کنم:\n\n1. **دانلود فایل**:\n   - از مرورگر وب خود، لینک ارائه شده را باز کنید:  \n     [https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4](https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4)\n   - فایل را دانلود کنید و در مسیر `C:\\Jinus-Media\\` با نام `arena-mona-phone-11s-raw.mp4` ذخیره نمایید.\n\n2. **بررسی صحت فایل (SHA256)**:\n   - پس از دانلود، از ابزارهایی مانند **CertUtil** (در ویندوز) یا **openssl** (در لینوکس/맥) برای محاسبه هاش SHA256 فایل استفاده کنید.\n   - دستور در ویندوز:\n     ```cmd\n     CertUtil -hashfile \"C:\\Jinus-Media\\arena-mona-phone-11s-raw.mp4\" SHA256\n     ```\n   - هاش محاسبه شده باید با `1a6f64c33b6222fc293a01331d40e1143e597cc7e4d050c82a515aa11aaad9e7` تطابق داشته باشد.\n\n**نتیجه نهایی**:  \nپس از تکمیل مراحل، فایل در مسیر `C:\\Jinus-Media\\arena-mona-phone-11s-raw.mp4` ذخیره خواهد شد و صحت آن با هاش SHA256 تأیید می‌شود.",
+    "from": "jinus-1.1.0",
+    "to": "8b09:3f77:54b1:b844",
+    "taskId": "task-20261130-mona-jinus-download-003",
+    "latency_ms": 15971,
+    "duration_ms": 15983
+  }
+}
