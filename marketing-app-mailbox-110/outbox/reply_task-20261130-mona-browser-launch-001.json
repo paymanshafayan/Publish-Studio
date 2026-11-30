@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-browser-launch-001",
+  "replyTo": "task-20261130-mona-browser-launch-001",
+  "cmd": "browser.launch",
+  "ok": true,
+  "at": "2026-11-30T09:28:45.598029+00:00",
+  "result": {
+    "ok": true,
+    "result": {
+      "status": "launched",
+      "port": 9335,
+      "profile": "C:\\Jinus-Sandbox\\chrome-agent"
+    },
+    "duration_ms": 5336,
+    "success": true
+  }
+}
