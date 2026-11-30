@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-verify-download-001",
+  "replyTo": "task-20261130-mona-verify-download-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T10:00:43.626004+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3Msb3MsaGFzaGxpYgpwPXInQzpcSmludXMtTWVkaWFcYXJlbmEtZTg0ZDQyZTQtbW9uYS1waG9uZS0xMXMtMDAxLm1wNCc7IHByaW50KCdzaGEyNTYnLGhhc2hsaWIuc2hhMjU2KG9wZW4ocCwncmInKS5yZWFkKCkpLmhleGRpZ2VzdCgpKTtwcmludCgnYW50b24nLG9zLnBhdGguaXNmaWxlKHInQzpcV2luZG93c1xGb250c1xBbnRvbi1SZWd1bGFyLnR0ZicpKQpwcmludCgnZm9udHMnLCBbeCBmb3IgeCBpbiBvcy5saXN0ZGlyKHInQzpcV2luZG93c1xGb250cycpIGlmICdhbnRvbicgaW4geC5sb3dlcigpIG9yICdhcmlhbGJkJyBpbiB4Lmxvd2VyKCldKQ==').decode())\nsha256 1a6f64c33b6222fc293a01331d40e1143e597cc7e4d050c82a515aa11aaad9e7\nanton False\nfonts ['arialbd.ttf']\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-133043.log",
+    "duration_ms": 1670,
+    "success": true
+  }
+}
