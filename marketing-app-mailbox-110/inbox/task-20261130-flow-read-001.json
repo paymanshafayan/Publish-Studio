@@ -1,0 +1,1 @@
+{"v":1,"id":"task-20261130-flow-read-001","from":"8b09:3f77:54b1:b844","cmd":"browser.read","args":{"targetId":"EC2B3D985FA2257AD28D88743FD0401D","maxChars":6000},"sig":"dhQlBuM21657dpH6Ig5+8y8qcNBVpWHQxjvgH6L0uqggnjKn8/SULfpFnFlIYG0mI5CZrUBIviRi7V5FoPCxOw==","note":"Read Google Flow access status"}
