@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-nav-001",
+  "replyTo": "task-20261130-flow-nav-001",
+  "cmd": "browser.nav",
+  "ok": true,
+  "at": "2026-11-30T08:34:33.317011+00:00",
+  "result": {
+    "success": true,
+    "result": {
+      "frameId": "07C2EC102CDF47B2956249566D0D60C3",
+      "loaderId": "0E1ED2674C63061F6B3554491D1BCE5C",
+      "isDownload": false
+    },
+    "duration_ms": 742,
+    "ok": true
+  }
+}
