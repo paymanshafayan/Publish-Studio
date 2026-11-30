@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-newvideo-title-001",
+  "replyTo": "task-20261130-newvideo-title-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T10:20:16.915514+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3Msb3MKZmY9cidDOlxVc2Vyc1xwYXltYW5cQXBwRGF0YVxMb2NhbFxNaWNyb3NvZnRcV2luR2V0XFBhY2thZ2VzXEd5YW4uRkZtcGVnX01pY3Jvc29mdC5XaW5nZXQuU291cmNlXzh3ZWt5YjNkOGJid2VcZmZtcGVnLTkuMC4xLWZ1bGxfYnVpbGRcYmluXGZmbXBlZy5FWEUnO3NyYz1yJ0M6XEppbnVzLU1lZGlhXGFyZW5hLW1vbmEtbmV3LTEwcy1zb3VyY2UubXA0JztvdmVybGF5PXInQzpcSmludXMtU2FuZGJveFxhcmVuYS1tb25hLXRpdGxlLnBuZyc7b3V0PXInQzpcSmludXMtTWVkaWFcYXJlbmEtbW9uYS1uZXctdGl0bGUtMTA4MC5tcDQnO2Fzc2VydCBvcy5wYXRoLmlzZmlsZShvdmVybGF5KSBhbmQgbm90IG9zLnBhdGguZXhpc3RzKG91dCkKcj1zdWJwcm9jZXNzLnJ1bihbZmYsJy1uJywnLWknLHNyYywnLWknLG92ZXJsYXksJy1maWx0ZXJfY29tcGxleCcsJ1swOnZdc2NhbGU9MTA4MDoxOTIwOmZsYWdzPWxhbmN6b3Nbdl07W3ZdWzE6dl1vdmVybGF5PTA6MDpmb3JtYXQ9YXV0byxmb3JtYXQ9eXV2NDIwcFtvdXRdJywnLW1hcCcsJ1tvdXRdJywnLW1hcCcsJzA6YT8nLCctYzp2JywnbGlieDI2NCcsJy1wcmVzZXQnLCd2ZXJ5ZmFzdCcsJy1jcmYnLCcxOCcsJy1jOmEnLCdjb3B5JywnLW1vdmZsYWdzJywnK2Zhc3RzdGFydCcsb3V0XSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTE2MCk7cHJpbnQoJ2V4aXQnLHIucmV0dXJuY29kZSwnb3V0JyxvdXQsJ3NpemUnLG9zLnBhdGguZ2V0c2l6ZShvdXQpIGlmIG9zLnBhdGguZXhpc3RzKG91dCkgZWxzZSAwLCdzdGRlcnJfdGFpbCcsci5zdGRlcnJbLTUwMDpdKTthc3NlcnQgci5yZXR1cm5jb2RlPT0w').decode())\nexit 0 out C:\\Jinus-Media\\arena-mona-new-title-1080.mp4 size 3546636 stderr_tail @ 00000210c8047b00] coded y,uvDC,uvAC intra: 74.5% 56.6% 31.8% inter: 6.3% 5.3% 0.1%\n[libx264 @ 00000210c8047b00] i16 v,h,dc,p: 33% 40% 17% 10%\n[libx264 @ 00000210c8047b00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 31% 17%  4%  5%  6%  5%  5%  4%\n[libx264 @ 00000210c8047b00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 25%  9%  5%  7%  8%  6%  7%  5%\n[libx264 @ 00000210c8047b00] i8c dc,h,v,p: 50% 24% 20%  6%\n[libx264 @ 00000210c8047b00] Weighted P-Frames: Y:0.0% UV:0.0%\n[libx264 @ 00000210c8047b00] kb/s:2432.41\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-135016.log",
+    "duration_ms": 7531,
+    "success": true
+  }
+}
