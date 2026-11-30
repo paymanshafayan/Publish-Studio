@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-logo-find-001",
+  "replyTo": "task-20261130-logo-find-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T10:31:51.458848+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IG9zLGhhc2hsaWIKZm9yIGJhc2UgaW4gW3InQzpcSmludXMtTWVkaWEnLHInQzpccHJvamVjdHNcQW50aWdyYXZpdHkgQmF6aW5vXEFzc2V0cycscidDOlxKaW51cy1TYW5kYm94J106CiBmb3Igcm9vdCxkaXJzLGZpbGVzIGluIG9zLndhbGsoYmFzZSk6CiAgZGlyc1s6XT1bZCBmb3IgZCBpbiBkaXJzIGlmIGQgbm90IGluICgnLmdpdCcsJ25vZGVfbW9kdWxlcycpXQogIGZvciBmIGluIGZpbGVzOgogICBpZiBmLmxvd2VyKCkuZW5kc3dpdGgoKCcucG5nJywnLndlYnAnKSkgYW5kICgnbG9nbycgaW4gZi5sb3dlcigpIG9yICdiYXppbm8nIGluIGYubG93ZXIoKSk6CiAgICBwPW9zLnBhdGguam9pbihyb290LGYpCiAgICB0cnk6CiAgICAgaWYgaGFzaGxpYi5zaGEyNTYob3BlbihwLCdyYicpLnJlYWQoKSkuaGV4ZGlnZXN0KCk9PSc3OGJkYTVlY2FkMTUxYzQ5NTQxOWZmYWQyNGQ3N2ExYTAzYzIzNjI4MGMwYzE4ZTY3OWRiM2JkNjg4MTY1Y2IzJzpwcmludCgnTUFUQ0gnLHApCiAgICBleGNlcHQgT1NFcnJvcjpwYXNz').decode())\nMATCH C:\\projects\\Antigravity Bazino\\Assets\\bazino-logo.png\nMATCH C:\\Jinus-Sandbox\\bazino-d7168c76\\brand-assets\\bazino-logo.png\nMATCH C:\\Jinus-Sandbox\\jinus-agent-source-9a3c249c\\legacy-source\\public\\bazino-logo.png\nMATCH C:\\Jinus-Sandbox\\jinus-agent-source-9a3c249c\\legacy-source\\src\\assets\\bazino-logo.png\nMATCH C:\\Jinus-Sandbox\\mona_helicopter\\bazino_b_icon.png\nMATCH C:\\Jinus-Sandbox\\portal-upload\\jinus-v1-desktop\\public\\bazino-logo.png\nMATCH C:\\Jinus-Sandbox\\portal-upload\\jinus-v1-desktop\\src\\assets\\bazino-logo.png\nMATCH C:\\Jinus-Sandbox\\publish-studio-unzip\\Publish-Studio\\Assets\\bazino-logo.png\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-140151.log",
+    "duration_ms": 241378,
+    "success": true
+  }
+}
