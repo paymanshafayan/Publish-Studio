@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-server-fetch-001",
+  "replyTo": "task-20261130-server-fetch-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T07:27:52.721518+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKcD1zdWJwcm9jZXNzLnJ1bihbJ3NzaCcsJy1vJywnQmF0Y2hNb2RlPXllcycsJy1vJywnQ29ubmVjdFRpbWVvdXQ9MTInLCdyb290QDE5NC45My40OC4xMjUnLCdweXRob24zIC1jIGV4ZWMoX19pbXBvcnRfXygiYmFzZTY0IikuYjY0ZGVjb2RlKCJhVzF3YjNKMElITjFZbkJ5YjJObGMzTUtjRDF6ZFdKd2NtOWpaWE56TG5KMWJpaGJKMmRwZENjc0p5MURKeXduTDNKdmIzUXZjbVZ3YnkxaWNtbGtaMlV2Y21Wd2J5Y3NKMlpsZEdOb0p5d25iM0pwWjJsdUp5d25ZWEpsYm1FdlpUZzBaRFF5WlRRdGNIVmliR2x6YUMxemRIVmthVzhuWFN4allYQjBkWEpsWDI5MWRIQjFkRDFVY25WbExIUmxlSFE5VkhKMVpTeDBhVzFsYjNWMFBUUTFLUXB3Y21sdWRDZ25abVYwWTJoZlpYaHBkRG9uTEhBdWNtVjBkWEp1WTI5a1pTa0tjSEpwYm5Rb0oyWmxkR05vWDI5ckp5QnBaaUJ3TG5KbGRIVnlibU52WkdVOVBUQWdaV3h6WlNBblptVjBZMmdnWm1GcGJHVmtPeUJqY21Wa1pXNTBhV0ZzY3lCdmNpQnVaWFIzYjNKcklHMWhlU0J1WldWa0lHRjBkR1Z1ZEdsdmJpY3AiKSknXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTYwKQpwcmludCgnc3NoX2V4aXQ6JyxwLnJldHVybmNvZGUpO3ByaW50KHAuc3Rkb3V0KTtwcmludChwLnN0ZGVycik=').decode())\nssh_exit: 2\n\nbash: -c: line 1: syntax error near unexpected token `('\nbash: -c: line 1: `python3 -c exec(__import__(\"base64\").b64decode(\"aW1wb3J0IHN1YnByb2Nlc3MKcD1zdWJwcm9jZXNzLnJ1bihbJ2dpdCcsJy1DJywnL3Jvb3QvcmVwby1icmlkZ2UvcmVwbycsJ2ZldGNoJywnb3JpZ2luJywnYXJlbmEvZTg0ZDQyZTQtcHVibGlzaC1zdHVkaW8nXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTQ1KQpwcmludCgnZmV0Y2hfZXhpdDonLHAucmV0dXJuY29kZSkKcHJpbnQoJ2ZldGNoX29rJyBpZiBwLnJldHVybmNvZGU9PTAgZWxzZSAnZmV0Y2ggZmFpbGVkOyBjcmVkZW50aWFscyBvciBuZXR3b3JrIG1heSBuZWVkIGF0dGVudGlvbicp\"))'\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-105752.log",
+    "duration_ms": 3475,
+    "success": true
+  }
+}
