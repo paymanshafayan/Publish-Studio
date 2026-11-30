@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-targets-002",
+  "replyTo": "task-20261130-flow-targets-002",
+  "cmd": "browser.targets",
+  "ok": true,
+  "at": "2026-11-30T08:43:17.926021+00:00",
+  "result": {
+    "ok": true,
+    "count": 8,
+    "tabs": [
+      {
+        "id": "07C2EC102CDF47B2956249566D0D60C3",
+        "title": "Google Flow - Oct 26 - 12:35",
+        "url": "https://flow.google.com/project/5afedb73-697f-45bb-9b00-67961ad40402"
+      },
+      {
+        "id": "18B2A15FA6A0B0416B4343F9BC946461",
+        "title": "https://accounts.google.com/RotateCookiesPage?og_pid=749&amp;rot=3&amp;origin=https%3A%2F%2Fflow.google.com&amp;exp_id=0",
+        "url": "https://accounts.google.com/RotateCookiesPage?og_pid=749&rot=3&origin=https%3A%2F%2Fflow.google.com&exp_id=0"
+      },
+      {
+        "id": "6BE71CD80E679060CEBC27314E78530E",
+        "title": "Omnibox Popup",
+        "url": "chrome://omnibox-popup.top-chrome/"
+      },
+      {
+        "id": "86ED38D9BED6D8289249E88963B0E305",
+        "title": "Omnibox Popup",
+        "url": "chrome://omnibox-popup.top-chrome/omnibox_popup_aim.html"
+      },
+      {
+        "id": "F145B614A012E8F4D4D3A924F294B5F4",
+        "title": "Service Worker chrome-extension://cecngibhkljoiafhjfmcgbmikfogdiko/service-worker-loader.js",
+        "url": "chrome-extension://cecngibhkljoiafhjfmcgbmikfogdiko/service-worker-loader.js"
+      },
+      {
+        "id": "1922E0EE4F8FF30D246162AFFE45F095",
+        "title": "Service Worker chrome-extension://hkdmdpdhfaamhgaojpelccmeehpfljgf/background/service_worker.js",
+        "url": "chrome-extension://hkdmdpdhfaamhgaojpelccmeehpfljgf/background/service_worker.js"
+      },
+      {
+        "id": "0C812C1C5D6E3D44A2C68F5C02C4F784",
+        "title": "Service Worker chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/service-worker-loader.js",
+        "url": "chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/service-worker-loader.js"
+      },
+      {
+        "id": "486A50C71883501A7E5021D1C4E28FF3",
+        "title": "",
+        "url": ""
+      }
+    ],
+    "duration_ms": 462,
+    "success": true
+  }
+}
