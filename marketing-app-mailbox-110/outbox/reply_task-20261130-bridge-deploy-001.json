@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-bridge-deploy-001",
+  "replyTo": "task-20261130-bridge-deploy-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T07:30:22.572512+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKcD1zdWJwcm9jZXNzLnJ1bihbJ3NzaCcsJy1vJywnQmF0Y2hNb2RlPXllcycsJy1vJywnQ29ubmVjdFRpbWVvdXQ9MTInLCdyb290QDE5NC45My40OC4xMjUnLCJzZXQgLWU7IGNkIC9yb290L3JlcG8tYnJpZGdlOyBnaXQgLUMgcmVwbyBzaG93IDVlMDAxZTU6cnR4NTA5MC1hcGkvc2VydmVyL3JlcG9fYnJpZGdlLnB5ID4gcmVwb19icmlkZ2UucHkubmV3OyBweXRob24zIC1tIHB5X2NvbXBpbGUgcmVwb19icmlkZ2UucHkubmV3OyBjcCAtcCByZXBvX2JyaWRnZS5weSByZXBvX2JyaWRnZS5weS5wcmUtYXJlbmE7IGNwIC1wIC5lbnYgLmVudi5wcmUtYXJlbmE7IGdyZXAgLXYgJ15CUklER0VfQlJBTkNIRVM9JyAuZW52ID4gLmVudi5uZXcgfHwgdHJ1ZTsgcHJpbnRmICdcXG5CUklER0VfQlJBTkNIRVM9bWFpbixhcmVuYS9lODRkNDJlNC1wdWJsaXNoLXN0dWRpb1xcbicgPj4gLmVudi5uZXc7IGNobW9kIDYwMCAuZW52Lm5ldzsgbXYgLmVudi5uZXcgLmVudjsgbXYgcmVwb19icmlkZ2UucHkubmV3IHJlcG9fYnJpZGdlLnB5OyBzeXN0ZW1jdGwgcmVzdGFydCByZXBvLWJyaWRnZTsgc3lzdGVtY3RsIGlzLWFjdGl2ZSByZXBvLWJyaWRnZSJdLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLHRpbWVvdXQ9OTApCnByaW50KCdzc2hfZXhpdDonLHAucmV0dXJuY29kZSk7cHJpbnQocC5zdGRvdXQpO3ByaW50KHAuc3RkZXJyKQ==').decode())\nssh_exit: 0\nactive\n\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-110022.log",
+    "duration_ms": 3561,
+    "success": true
+  }
+}
