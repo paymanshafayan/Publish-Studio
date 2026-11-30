@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-port-check-001",
+  "replyTo": "task-20261130-flow-port-check-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T08:44:35.625803+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGpzb24Kb3A9dXJsbGliLnJlcXVlc3QuYnVpbGRfb3BlbmVyKHVybGxpYi5yZXF1ZXN0LlByb3h5SGFuZGxlcih7fSkpCmZvciBwb3J0IGluICg5MjIyLDkzMzUpOgogdHJ5OgogIGE9anNvbi5sb2FkKG9wLm9wZW4oJ2h0dHA6Ly8xMjcuMC4wLjE6JXMvanNvbiclcG9ydCx0aW1lb3V0PTQpKTsgcHJpbnQoJ1BPUlQnLHBvcnQpO3ByaW50KGpzb24uZHVtcHMoW3snaWQnOnguZ2V0KCdpZCcpLCd0aXRsZSc6eC5nZXQoJ3RpdGxlJyksJ3VybCc6eC5nZXQoJ3VybCcpfSBmb3IgeCBpbiBhIGlmICdmbG93Lmdvb2dsZS5jb20nIGluIHguZ2V0KCd1cmwnLCcnKV0sZW5zdXJlX2FzY2lpPUZhbHNlKSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQoJ1BPUlQnLHBvcnQsJ0VSUk9SJyxzdHIoZSkp').decode())\nPORT 9222 ERROR <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>\nPORT 9335\n[{\"id\": \"07C2EC102CDF47B2956249566D0D60C3\", \"title\": \"Google Flow - Oct 26 - 12:35\", \"url\": \"https://flow.google.com/project/5afedb73-697f-45bb-9b00-67961ad40402\"}, {\"id\": \"18B2A15FA6A0B0416B4343F9BC946461\", \"title\": \"https://accounts.google.com/RotateCookiesPage?og_pid=749&amp;rot=3&amp;origin=https%3A%2F%2Fflow.google.com&amp;exp_id=0\", \"url\": \"https://accounts.google.com/RotateCookiesPage?og_pid=749&rot=3&origin=https%3A%2F%2Fflow.google.com&exp_id=0\"}]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-121435.log",
+    "duration_ms": 3945,
+    "success": true
+  }
+}
