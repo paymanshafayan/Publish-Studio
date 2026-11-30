@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-voice-transfer-001",
+  "replyTo": "task-20261130-voice-transfer-001",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-11-30T08:01:57.282576+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MsaGFzaGxpYixvcwpiYXNlPVsnc3NoJywnLW8nLCdCYXRjaE1vZGU9eWVzJywnLW8nLCdDb25uZWN0VGltZW91dD0xMicsJ3Jvb3RAMTk0LjkzLjQ4LjEyNSddCmY9c3VicHJvY2Vzcy5ydW4oYmFzZStbJ2dpdCAtQyAvcm9vdC9yZXBvLWJyaWRnZS9yZXBvIGZldGNoIG9yaWdpbiBhcmVuYS9lODRkNDJlNC1wdWJsaXNoLXN0dWRpbyddLGNhcHR1cmVfb3V0cHV0PVRydWUsdGltZW91dD01MCkKcHJpbnQoJ2ZldGNoX2V4aXQnLGYucmV0dXJuY29kZSkKaWYgZi5yZXR1cm5jb2RlOiByYWlzZSBTeXN0ZW1FeGl0KCdmZXRjaCBmYWlsZWQnKQpwPXN1YnByb2Nlc3MucnVuKGJhc2UrWydnaXQgLUMgL3Jvb3QvcmVwby1icmlkZ2UvcmVwbyBzaG93IDExMTliODY6dHJhbnNmZXIvYXJlbmEtZTg0ZDQyZTQtZHViLm1wMyddLGNhcHR1cmVfb3V0cHV0PVRydWUsdGltZW91dD01MCkKaD1oYXNobGliLnNoYTI1NihwLnN0ZG91dCkuaGV4ZGlnZXN0KCk7cHJpbnQoJ3NzaF9leGl0JyxwLnJldHVybmNvZGUsJ2J5dGVzJyxsZW4ocC5zdGRvdXQpLCdzaGEyNTYnLGgpCmlmIHAucmV0dXJuY29kZSBvciBoIT0nMzkzZjFhYjEwNWI0M2IzZGQ0MTA1OTBmNWE2ZjQ1YTcxOGE1NjIyOTVmODhhZDJmZTJmZWE1ZjI5ZDYxZTJjMic6IHJhaXNlIFN5c3RlbUV4aXQoJ3RyYW5zZmVyIGZhaWxlZCcpCnBhdGg9cidDOlxKaW51cy1TYW5kYm94XGFyZW5hLWU4NGQ0MmU0LWR1Yi5tcDMnCndpdGggb3BlbihwYXRoLCd4YicpIGFzIG86IG8ud3JpdGUocC5zdGRvdXQpCnByaW50KCdzYXZlZCcscGF0aCk=').decode())\nfetch_exit 255\n",
+    "stderr": "fetch failed\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-113157.log",
+    "duration_ms": 32883,
+    "success": false
+  }
+}
