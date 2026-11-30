@@ -1,0 +1,199 @@
+{
+  "v": 1,
+  "id": "task-20261130-video-words-en-001",
+  "replyTo": "task-20261130-video-words-en-001",
+  "cmd": "media.words",
+  "ok": true,
+  "at": "2026-11-30T07:52:56.262039+00:00",
+  "result": {
+    "success": true,
+    "video_path": "C:\\Jinus-Media\\arena-e84d42e4-source.mp4",
+    "text": "Yes, my boyfriend is sick. No, it's urgent. I left him there. Lucia should come and save him. I don't know if he's breathing or not. Let Lucia come and see if he's breathing or not.",
+    "language": "English",
+    "duration": 11.515687935999999,
+    "words": [
+      {
+        "word": "Yes,",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "word": "my",
+        "start": 0.44,
+        "end": 0.5
+      },
+      {
+        "word": "boyfriend",
+        "start": 0.5,
+        "end": 0.96
+      },
+      {
+        "word": "is",
+        "start": 0.96,
+        "end": 1.1
+      },
+      {
+        "word": "sick.",
+        "start": 1.1,
+        "end": 2.22
+      },
+      {
+        "word": "No,",
+        "start": 2.38,
+        "end": 2.8
+      },
+      {
+        "word": "it's",
+        "start": 2.8,
+        "end": 2.98
+      },
+      {
+        "word": "urgent.",
+        "start": 2.98,
+        "end": 3.3
+      },
+      {
+        "word": "I",
+        "start": 3.02,
+        "end": 3.76
+      },
+      {
+        "word": "left",
+        "start": 3.76,
+        "end": 3.78
+      },
+      {
+        "word": "him",
+        "start": 3.78,
+        "end": 3.8
+      },
+      {
+        "word": "there.",
+        "start": 3.8,
+        "end": 3.84
+      },
+      {
+        "word": "Lucia",
+        "start": 3.84,
+        "end": 4.14
+      },
+      {
+        "word": "should",
+        "start": 4.14,
+        "end": 4.32
+      },
+      {
+        "word": "come",
+        "start": 4.32,
+        "end": 4.34
+      },
+      {
+        "word": "and",
+        "start": 4.34,
+        "end": 4.52
+      },
+      {
+        "word": "save",
+        "start": 4.52,
+        "end": 4.76
+      },
+      {
+        "word": "him.",
+        "start": 4.76,
+        "end": 5.26
+      },
+      {
+        "word": "I",
+        "start": 5.48,
+        "end": 6.36
+      },
+      {
+        "word": "don't",
+        "start": 6.36,
+        "end": 7.0
+      },
+      {
+        "word": "know",
+        "start": 7.0,
+        "end": 7.22
+      },
+      {
+        "word": "if",
+        "start": 7.22,
+        "end": 7.46
+      },
+      {
+        "word": "he's",
+        "start": 7.46,
+        "end": 7.48
+      },
+      {
+        "word": "breathing",
+        "start": 7.48,
+        "end": 7.58
+      },
+      {
+        "word": "or",
+        "start": 7.58,
+        "end": 7.86
+      },
+      {
+        "word": "not.",
+        "start": 7.86,
+        "end": 8.12
+      },
+      {
+        "word": "Let",
+        "start": 8.12,
+        "end": 8.26
+      },
+      {
+        "word": "Lucia",
+        "start": 8.26,
+        "end": 8.7
+      },
+      {
+        "word": "come",
+        "start": 8.7,
+        "end": 8.96
+      },
+      {
+        "word": "and",
+        "start": 8.96,
+        "end": 9.22
+      },
+      {
+        "word": "see",
+        "start": 9.22,
+        "end": 9.46
+      },
+      {
+        "word": "if",
+        "start": 9.46,
+        "end": 9.48
+      },
+      {
+        "word": "he's",
+        "start": 9.48,
+        "end": 9.86
+      },
+      {
+        "word": "breathing",
+        "start": 9.86,
+        "end": 10.1
+      },
+      {
+        "word": "or",
+        "start": 10.1,
+        "end": 10.26
+      },
+      {
+        "word": "not.",
+        "start": 10.26,
+        "end": 10.42
+      }
+    ],
+    "duration_ms": 1806,
+    "ok": true
+  }
+}
