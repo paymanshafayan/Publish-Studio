@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-download-github-001",
+  "replyTo": "task-20261130-mona-download-github-001",
+  "cmd": "media.download_github",
+  "ok": false,
+  "at": "2026-11-30T09:49:59.601880+00:00",
+  "result": {
+    "ok": false,
+    "success": false,
+    "error": "unknown_command: 'media.download_github' is not recognized in Bazino Mailbox protocol."
+  }
+}
