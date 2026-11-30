@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-check-gh-001",
+  "replyTo": "task-20261130-mona-check-gh-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T09:33:24.371853+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3Msc2h1dGlsLG9zCnByaW50KCdnaCcsc2h1dGlsLndoaWNoKCdnaCcpKTtwcmludCgncHJveHlfdmFycycsWyhrLGJvb2wob3MuZW52aXJvbi5nZXQoaykpKSBmb3IgayBpbiAoJ0hUVFBTX1BST1hZJywnSFRUUF9QUk9YWScsJ0FMTF9QUk9YWScpXSk7CmlmIHNodXRpbC53aGljaCgnZ2gnKToKIHI9c3VicHJvY2Vzcy5ydW4oWydnaCcsJ2F1dGgnLCdzdGF0dXMnXSxzdGRpbj1zdWJwcm9jZXNzLkRFVk5VTEwsY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0yMCk7cHJpbnQoJ2doLWF1dGggZXhpdCcsci5yZXR1cm5jb2RlLCdzdW1tYXJ5JyxyLnN0ZG91dFs6NzAwXSxyLnN0ZGVycls6NzAwXSk=').decode())\ngh C:\\Program Files\\GitHub CLI\\gh.EXE\nproxy_vars [('HTTPS_PROXY', False), ('HTTP_PROXY', False), ('ALL_PROXY', False)]\ngh-auth exit 0 summary github.com\n  ✓ Logged in to github.com account paymanshafayan (keyring)\n  - Active account: true\n  - Git operations protocol: https\n  - Token: gho_************************************\n  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'\n \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-130324.log",
+    "duration_ms": 3995,
+    "success": true
+  }
+}
