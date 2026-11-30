@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-find-server-001",
+  "replyTo": "task-20261130-mona-find-server-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T09:26:32.247917+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKY21kPVsnc3NoJywnLWknLHInQzpcVXNlcnNccGF5bWFuXC5zc2hcaWRfZWQyNTUxOScsJy1vJywnQmF0Y2hNb2RlPXllcycsJy1vJywnQ29ubmVjdFRpbWVvdXQ9MTInLCdyb290QDE5NC45My40OC4xMjUnLCJmaW5kIC9yb290L1dhbkdQIC9yb290L0ZyZWVWaWRlbyAvdG1wIC10eXBlIGYgLW5hbWUgJyp3Z18yMDI2MTEzMF8wOTE3MzdfNmY2MDEwKi5tcDQnIC1wcmludGYgJyVwICVzXFxuJyAyPi9kZXYvbnVsbCJdCnI9c3VicHJvY2Vzcy5ydW4oY21kLHN0ZGluPXN1YnByb2Nlc3MuREVWTlVMTCxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTQwKTtwcmludCgnZXhpdCcsci5yZXR1cm5jb2RlLCdzdGRvdXQnLHIuc3Rkb3V0LCdzdGRlcnInLHIuc3RkZXJyKQ==').decode())\nexit 255 stdout  stderr ssh: connect to host 194.93.48.125 port 22: Connection timed out\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-125632.log",
+    "duration_ms": 13592,
+    "success": true
+  }
+}
