@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-5090-mona-status-001",
+  "replyTo": "task-20261130-5090-mona-status-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T09:11:45.619198+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKY21kPVsnc3NoJywnLWknLHInQzpcVXNlcnNccGF5bWFuXC5zc2hcaWRfZWQyNTUxOScsJy1vJywnQmF0Y2hNb2RlPXllcycsJy1vJywnQ29ubmVjdFRpbWVvdXQ9MTInLCdyb290QDE5NC45My40OC4xMjUnLCdob3N0bmFtZTsgbnZpZGlhLXNtaSAtLXF1ZXJ5LWdwdT1uYW1lLG1lbW9yeS51c2VkLG1lbW9yeS50b3RhbCAtLWZvcm1hdD1jc3Ysbm9oZWFkZXI7IHN5c3RlbWN0bCBpcy1hY3RpdmUgcmVwby1icmlkZ2U7IHN5c3RlbWN0bCBpcy1hY3RpdmUgZnJlZXZpZGVvLWFwaSddCnRyeToKIHI9c3VicHJvY2Vzcy5ydW4oY21kLHN0ZGluPXN1YnByb2Nlc3MuREVWTlVMTCxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTIyKTtwcmludCgnZXhpdCcsci5yZXR1cm5jb2RlLCdzdGRvdXQnLHIuc3Rkb3V0LCdzdGRlcnInLHIuc3RkZXJyKQpleGNlcHQgRXhjZXB0aW9uIGFzIGU6cHJpbnQodHlwZShlKS5fX25hbWVfXyxzdHIoZSkp').decode())\nexit 0 stdout vmi-piyL96a0YY934N8w\nNVIDIA GeForce RTX 5090, 516 MiB, 32607 MiB\nactive\nactive\n stderr \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-124145.log",
+    "duration_ms": 4777,
+    "success": true
+  }
+}
