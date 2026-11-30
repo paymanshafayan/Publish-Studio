@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-queue-source-map-002",
+  "replyTo": "task-20261130-queue-source-map-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T11:05:26.487580+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQpyPVBhdGgocidDOlxwcm9qZWN0c1xqaW51cy12MS4xLjBcc2VydmVyJykKZm9yIGZuIGluIFsnbWFpbGJveF9tYW5hZ2VyLnB5JywndmlkZW9fcmVjaXBlcy5weScsJ21haW4ucHknXToKIGxzPShyL2ZuKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0ZjgnKS5zcGxpdGxpbmVzKCk7cHJpbnQoJ1xuRklMRScsZm4sJ2xlbicsbGVuKGxzKSkKIGZvciBpLGwgaW4gZW51bWVyYXRlKGxzKToKICBpZiByZS5zZWFyY2gocidkZWYgKGFwcHJvdmVfY2FyZHxwdWJsaXNoX2NhcmRfbm93fHBhY2tfdmlkZW9fdG9fcXVldWUpfHB1Ymxpc2hBdHxzY2hlZHVsZWR8c2NoZWR1bHxwdWJsaXNoX25vd3xwdWJsaXNoX2NhcmR8L2FwaS9xdWV1ZS8nLGwscmUuSSk6cHJpbnQoZid7aSsxfToge2xbOjI2MF19Jyk=').decode())\n\nFILE mailbox_manager.py len 1759\n221:                 # If running inside an existing async loop, schedule task\n1343:             \"publishAt\": card.get(\"publishAt\") or (datetime.datetime.now() + datetime.timedelta(hours=2)).isoformat() + \"+03:30\",\n1388:     def approve_card(self, card_id: str) -> Dict[str, Any]:\n1477:     async def publish_card_now(self, card_id: str) -> Dict[str, Any]:\n1512:                 self.log_activity(\"publish_now\", card[\"id\"], False, f\"Zernio انتشار کارت {card['id']} را رد کرد: HTTP {resp.status_code}\", risk=\"publish\")\n1558:                 self.log_activity(\"publish_now\", card[\"id\"], True, f\"کارت {card['id']} از طریق Zernio در @bazinopro منتشر شد. PostId={post_id}\", risk=\"publish\")\n1596:             self.log_activity(\"publish_now\", card[\"id\"], False, f\"خطا در انتشار کارت {card['id']}: {str(e)}\", risk=\"publish\")\n\nFILE video_recipes.py len 707\n615: def pack_video_to_queue(\n\nFILE main.py len 1833\n146:     schedule_time: Optional[str] = None\n699: @app.get(\"/api/queue/items\")\n704: @app.post(\"/api/queue/sync\")\n710: @app.get(\"/api/queue/card/{card_id}\")\n717: @app.post(\"/api/queue/create\")\n721: @app.post(\"/api/queue/approve/{card_id}\")\n728: @app.post(\"/api/queue/feedback/{card_id}\")\n735: @app.post(\"/api/queue/publish_now/{card_id}\")\n736: async def publish_card_now(card_id: str, http_request: Request):\n739:     res = await mailbox_mgr.publish_card_now(card_id)\n785: @app.post(\"/api/queue/publish\")\n786: async def queue_publish_card(req: PublishRequest, http_request: Request):\n797: @app.post(\"/api/queue/publish_now\")\n798: async def publish_now_direct(req: PublishRequest, http_request: Request):\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-143526.log",
+    "duration_ms": 1595,
+    "success": true
+  }
+}
