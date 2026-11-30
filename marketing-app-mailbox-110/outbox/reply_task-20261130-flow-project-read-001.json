@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-project-read-001",
+  "replyTo": "task-20261130-flow-project-read-001",
+  "cmd": "browser.read",
+  "ok": true,
+  "at": "2026-11-30T08:35:10.513290+00:00",
+  "result": {
+    "ok": true,
+    "title": "Google Flow - Oct 26 - 12:35",
+    "url": "https://flow.google.com/project/5afedb73-697f-45bb-9b00-67961ad40402",
+    "text": "Skip to main content\nL\no\na\nd\ni\nn\ng\n…\nhome\nOct 26 - 12:35\nmore_vert\nsearch\nfilter_list\nadd\nhelp\nsettings_2\nmore_vert\nPRO\ndashboard\nAll media\nimage\nImages\nvideocam\nVideos\naccessibility_new\nCharacters\nmovie\nScenes\ndrive_folder_upload\nUploads\nfolder\nLibrary\nadd\napps_spark_2\nTools\nadd\nCreate tool\ndelete\nTrash\nleft_panel_close\nCollapse\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nstacks\nplay_circle\nplay_circle\nstacks\nplay_circle\nstacks\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nplay_circle\nMona\naccessibility_new\nplay_circle\nplay_circle\nspark\nUntitled session\nforum\nsettings_2\nright_panel_close\nHi fartash\nWhat would you like to create?\nHow do I get started?\nOrganize my grid into collections\nGenerate concept art\nWhat do you want to create?\n\n\n\n\nadd\narrow_forward\n\nGoogle Flow can make mistakes, so double check it",
+    "duration_ms": 447,
+    "success": true
+  }
+}
