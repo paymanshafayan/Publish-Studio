@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-queue-scheduler-global-001",
+  "replyTo": "task-20261130-queue-scheduler-global-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T11:07:22.492921+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQpyb290PVBhdGgocidDOlxwcm9qZWN0c1xqaW51cy12MS4xLjBcc2VydmVyJykKZm9yIHAgaW4gcm9vdC5yZ2xvYignKi5weScpOgogdHJ5OgogIGlmIGFueSh4IGluIHAucGFydHMgZm9yIHggaW4gKCd2ZW52JywnLnZlbnYnLCdfX3B5Y2FjaGVfXycpKTpjb250aW51ZQogIGxzPXAucmVhZF90ZXh0KGVuY29kaW5nPSd1dGY4Jykuc3BsaXRsaW5lcygpCiAgZm91bmQ9WyhpKzEsbC5zdHJpcCgpWzoyMDBdKSBmb3IgaSxsIGluIGVudW1lcmF0ZShscykgaWYgcmUuc2VhcmNoKHIncHVibGlzaEF0fFB1Ymxpc2hBdHxzY2hlZHVsZV90aW1lfHNjaGVkdWxlZEF0fGFwcHJvdmVkLipwdWJsaXNofHB1Ymxpc2guKmFwcHJvdmVkJyxsLHJlLkkpXQogIGlmIGZvdW5kOgogICBwcmludCgnXG4nLHAucmVsYXRpdmVfdG8ocm9vdCkpO3ByaW50KCdcbicuam9pbihmJ3tpfSB7bH0nIGZvciBpLGwgaW4gZm91bmRbOjMwXSkpCiBleGNlcHQgRXhjZXB0aW9uOnBhc3M=').decode())\n\n config.py\n59 QUEUE_STATE_DIRS = [\"feedback\", \"approved\", \"published\", \"failed\", \"attempted\"]\n\n mailbox_manager.py\n697 for folder_name in [\"ready\", \"approved\", \"feedback\", \"published\", \"failed\", \"attempted\"]:\n1181 for folder_name in [\"approved\", \"feedback\", \"published\", \"failed\", \"attempted\"]:\n1239 items = state_cards[\"ready\"] + state_cards[\"approved\"] + state_cards[\"feedback\"] + state_cards[\"published\"]\n1304 for folder_name in [\"ready\", \"approved\", \"feedback\", \"published\", \"failed\", \"attempted\"]:\n1343 \"publishAt\": card.get(\"publishAt\") or (datetime.datetime.now() + datetime.timedelta(hours=2)).isoformat() + \"+03:30\",\n1394 approved_dir = PUBLISH_QUEUE_DIR / \"approved\"\n\n main.py\n146 schedule_time: Optional[str] = None\n\n media_studio.py\n336 Creates an approved/ready publish card in marketing-app-mailbox/publish-queue/ready\n358 \"schedule_time\": time.strftime(\"%Y-%m-%dT18:00:00+03:00\"),\n\n swarm\\agent_tools.py\n251 schedule_time: Optional[str] = None\n262 \"publishAt\": schedule_time\n\n swarm\\agents\\jinus_leader.py\n137 description=\"مشاهده و لیست کردن کلیه کارت‌های موجود در صندوق و صف انتشار محلی (ready, approved, feedback, published)\",\n143 \"enum\": [\"all\", \"ready\", \"approved\", \"feedback\", \"published\"],\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-143722.log",
+    "duration_ms": 1659,
+    "success": true
+  }
+}
