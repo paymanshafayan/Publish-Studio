@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-open-output-001",
+  "replyTo": "task-20261130-flow-open-output-001",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-11-30T08:51:24.716577+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "clicked": true,
+      "name": "Woman talking on phone"
+    },
+    "type": "object",
+    "duration_ms": 537,
+    "ok": true
+  }
+}
