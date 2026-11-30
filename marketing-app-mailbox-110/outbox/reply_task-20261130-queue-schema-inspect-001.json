@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-queue-schema-inspect-001",
+  "replyTo": "task-20261130-queue-schema-inspect-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T10:47:13.456079+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHBhdGhsaWIKcD1wYXRobGliLlBhdGgocidDOlxwcm9qZWN0c1xBbnRpZ3Jhdml0eSBCYXppbm9cc2VydmVyXGNvbW1hbmRfZXhlY3V0b3IucHknKTtzPXAucmVhZF90ZXh0KGVuY29kaW5nPSd1dGY4Jyk7CmZvciB0ZXJtIGluIFsnbWVkaWEucGFja19xdWV1ZScsJ3BhY2tfcXVldWUnLCdwdWJsaXNoQXQnLCdzY2hlZHVsZWRBdCddOgogcHJpbnQoJ1RFUk0nLHRlcm0pCiBpPXMuZmluZCh0ZXJtKQogcHJpbnQoc1ttYXgoMCxpLTIwMCk6aSs1MDBdIGlmIGk+PTAgZWxzZSAnTk9UIEZPVU5EJyk=').decode())\nTERM media.pack_queue\nNOT FOUND\nTERM pack_queue\nNOT FOUND\nTERM publishAt\nNOT FOUND\nTERM scheduledAt\nNOT FOUND\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-141713.log",
+    "duration_ms": 1818,
+    "success": true
+  }
+}
