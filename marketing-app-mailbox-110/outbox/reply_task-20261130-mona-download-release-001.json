@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "task-20261130-mona-download-release-001",
+  "replyTo": "task-20261130-mona-download-release-001",
+  "cmd": "media.download_release",
+  "ok": false,
+  "at": "2026-11-30T09:54:16.572503+00:00",
+  "result": {
+    "ok": false,
+    "success": false,
+    "error": "unknown_command: 'media.download_release' is not recognized in Bazino Mailbox protocol."
+  }
+}
