@@ -1,0 +1,1 @@
+{"v":1,"id":"task-20261130-flow-project-read-001","from":"8b09:3f77:54b1:b844","cmd":"browser.read","args":{"targetId":"EC2B3D985FA2257AD28D88743FD0401D","maxChars":10000},"sig":"6h1/OZjPhovb20aZoqtVLq0mKiQ2BvfTlUfNN6J5dsDGaY8kSnxmriHwuUbXwsdILQ5FyoZU6gOArL7KrTCHvw==","note":"Inspect project and prompt editor"}
