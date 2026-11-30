@@ -1,0 +1,71 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-targets-001",
+  "replyTo": "task-20261130-flow-targets-001",
+  "cmd": "browser.targets",
+  "ok": true,
+  "at": "2026-11-30T08:33:10.969238+00:00",
+  "result": {
+    "ok": true,
+    "count": 11,
+    "tabs": [
+      {
+        "id": "84787EB8CC5560E4975E81674E8AA840",
+        "title": "Extensions",
+        "url": "chrome://extensions/"
+      },
+      {
+        "id": "EC2B3D985FA2257AD28D88743FD0401D",
+        "title": "Google Flow - AI Creative Studio for Video, Images &amp; Custom Tools",
+        "url": "https://flow.google.com/unsupported-country"
+      },
+      {
+        "id": "AD29154BBAEC13390E28C45F1DD74235",
+        "title": "https://accounts.google.com/RotateCookiesPage?og_pid=749&amp;rot=3&amp;origin=https%3A%2F%2Fflow.google.com&amp;exp_id=0",
+        "url": "https://accounts.google.com/RotateCookiesPage?og_pid=749&rot=3&origin=https%3A%2F%2Fflow.google.com&exp_id=0"
+      },
+      {
+        "id": "E6D65910F755DE8A7C9AFAF34F5D5B01",
+        "title": "Prices &amp; Booking — BAZINO Gaming Club",
+        "url": "https://bazino.pro/prices"
+      },
+      {
+        "id": "6BE71CD80E679060CEBC27314E78530E",
+        "title": "Omnibox Popup",
+        "url": "chrome://omnibox-popup.top-chrome/"
+      },
+      {
+        "id": "86ED38D9BED6D8289249E88963B0E305",
+        "title": "Omnibox Popup",
+        "url": "chrome://omnibox-popup.top-chrome/omnibox_popup_aim.html"
+      },
+      {
+        "id": "5C007178EF011CCD0E7BB711E921FF2F",
+        "title": "Zino Club | Bazino Admin",
+        "url": "https://bazino.pro/admin/customers.zino"
+      },
+      {
+        "id": "A654A6BB48F6DC0CB855BEE225541C8F",
+        "title": "Service Worker chrome-extension://hkdmdpdhfaamhgaojpelccmeehpfljgf/background/service_worker.js",
+        "url": "chrome-extension://hkdmdpdhfaamhgaojpelccmeehpfljgf/background/service_worker.js"
+      },
+      {
+        "id": "99E54ACA46D7331E8E3AE1C0D10ED711",
+        "title": "Service Worker chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/service-worker-loader.js",
+        "url": "chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/service-worker-loader.js"
+      },
+      {
+        "id": "F145B614A012E8F4D4D3A924F294B5F4",
+        "title": "Service Worker chrome-extension://cecngibhkljoiafhjfmcgbmikfogdiko/service-worker-loader.js",
+        "url": "chrome-extension://cecngibhkljoiafhjfmcgbmikfogdiko/service-worker-loader.js"
+      },
+      {
+        "id": "B70802C674FD7EC825447AF6E60A6E14",
+        "title": "Service Worker chrome-extension://pmabjgjpcbofkbbeiphkiaanogobokgg/background/background.js",
+        "url": "chrome-extension://pmabjgjpcbofkbbeiphkiaanogobokgg/background/background.js"
+      }
+    ],
+    "duration_ms": 421,
+    "success": true
+  }
+}
