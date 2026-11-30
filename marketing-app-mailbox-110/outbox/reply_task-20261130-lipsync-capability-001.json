@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261130-lipsync-capability-001",
+  "replyTo": "task-20261130-lipsync-capability-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-11-30T08:26:29.055795+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKcmVtb3RlPSJmaW5kIC9yb290L1dhbkdQIC1tYXhkZXB0aCA0IC1pbmFtZSAnKmxpcHN5bmMqJyAtbyAtaW5hbWUgJyp3YXYybGlwKicgLW8gLWluYW1lICcqbXVzZXRhbGsqJyAtbyAtaW5hbWUgJypsYXRlbnRzeW5jKicgLW8gLWluYW1lICcqZHViKml0KicgfCBoZWFkIC01MCIKcD1zdWJwcm9jZXNzLnJ1bihbJ3NzaCcsJy1vJywnQmF0Y2hNb2RlPXllcycsJy1vJywnQ29ubmVjdFRpbWVvdXQ9MTInLCdyb290QDE5NC45My40OC4xMjUnLHJlbW90ZV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0zMCkKcHJpbnQoJ3NzaF9leGl0JyxwLnJldHVybmNvZGUpO3ByaW50KCdzdGRvdXQnLHAuc3Rkb3V0KTtwcmludCgnc3RkZXJyJyxwLnN0ZGVycik=').decode())\nssh_exit 255\nstdout \nstderr ssh: connect to host 194.93.48.125 port 22: Connection timed out\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261130-115629.log",
+    "duration_ms": 13488,
+    "success": true
+  }
+}
