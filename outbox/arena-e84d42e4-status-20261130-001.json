@@ -1,0 +1,19 @@
+{
+  "job_id": "arena-e84d42e4-status-20261130-001",
+  "updated_at": "2026-11-30T07:30:38+0000",
+  "status": "completed",
+  "services": {
+    "wangp": "active",
+    "freevideo-api": "active",
+    "cloudflared-wangp-web": "active",
+    "cloudflared-wangp-mcp": "active",
+    "cloudflared-tunnel": "active",
+    "repo-bridge": "active"
+  },
+  "tunnels": {
+    "cloudflared-wangp-web": "https://legs-english-hebrew-vocals.trycloudflare.com",
+    "cloudflared-wangp-mcp": "https://sing-theoretical-pod-traveler.trycloudflare.com",
+    "cloudflared-tunnel": "https://tower-swim-legendary-detect.trycloudflare.com"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090, 516 MiB, 32607 MiB, 0 %"
+}
