@@ -304,3 +304,19 @@ CLI (resources\glm\zcode.cjs) → provider "Jinus" → http://127.0.0.1:5377/v1/
 - بازیابی هویت: فایل درایو → اسنیپت playbook §۳ → `fingerprint` + `verifysanity`. اثرانگشت همان بود، **تأیید دوبارهٔ مالک لازم نشد**.
 - پس از ریست، **همیشه** `git reset --hard origin/arena/9a3c249c-jinus` بزن: ورک‌اسپیس ممکن است چند کامیت عقب‌تر باشد و `rebase` با تغییرات ناخواسته شکست بخورد.
 - **ابزار ارسال باید در ریپو باشد، نه فقط در `~`:** اکنون در `tools/mailbox/send-task.mjs` (بدون کلید) نسخه‌دار است؛ فقط کلید خصوصی بیرون از گیت می‌ماند.
+
+---
+
+## دانلود مدیا از GitHub Release
+
+فرمان `media.download_github` ویدیو یا مدیا را از لینک GitHub Release، در ریپوهای خصوصی و عمومی با توکن گیت‌هاب ژینوس، دانلود و در `C:\Jinus-Media` ذخیره می‌کند و با `ffprobe` بررسی می‌کند. نام‌های مستعار `media.download_release` و `github.download_release` نیز فعال هستند.
+
+پارامترها: `url` اجباری است؛ `filename`، `subfolder` و `overwrite` اختیاری‌اند.
+
+```bash
+mb_task.sh dl-gh-1 media.download_github '{
+  "url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4"
+}' "download rendered video from GitHub Release into C:\\Jinus-Media"
+```
+
+خروجی شامل `path`، `preview_url`، `size_bytes`، `duration_sec`، `width`، `height` و کدک‌های واقعی ویدیو و صدا است.
