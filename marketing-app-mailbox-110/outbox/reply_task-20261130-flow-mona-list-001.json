@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "id": "task-20261130-flow-mona-list-001",
+  "replyTo": "task-20261130-flow-mona-list-001",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-11-30T08:39:45.053454+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "text": "Oct 26 - 12:35\ndashboard\nAll\nimage\nImages\nvideocam\nVideos\nvoice_selection\nVoices\naccessibility_new\nCharacters\ndrive_folder_upload\nUploads\nsearch\nRecent\nMona\nAdd to prompt",
+      "assets": [
+        {
+          "text": "Mona",
+          "html": "<button _ngcontent-ng-c3583250054=\"\" type=\"button\" role=\"option\" class=\"asset-item asset-item-active\" aria-selected=\"false\"><flow-add-menu-asset-item _ngcontent-ng-c3583250054=\"\" _nghost-ng-c2830206451=\"\"><div _ngcontent-ng-c2830206451=\"\" class=\"asset-thumbnail\"><!----><!----><img _ngcontent-ng-c2830206451=\"\" alt=\"\" class=\"asset-thumbnail-image\" src=\"https://flow.google.com/asb/ANqvLOYOJtAdz5xilVkt4Cw3PRI_A45xAtBYjeQcPi1liLlGKFUfc-aFFTa57Byql4FbHHFi2DWJX8OGD1NcnApC8cS4gGOKsCkPh5Y1hbGoY9_2G_ZqbTJQsHJYJcDhd5wvsRzKOcag2ZoAO4cEqcSLX5RbEWt-2g3nfeZdn7Dzxg=s512-rw\"><!----><!----><!----><!----></div><div _ngcontent-ng-c2830206451=\"\" class=\"asset-text\"><span _ngcontent-ng-c2830206451=\"\" class=\"asset-title\">Mona</span><!----><!----></div><!----></flow-add-menu-asset-item></button>"
+        }
+      ],
+      "button": [
+        {
+          "text": "Add to prompt",
+          "disabled": false
+        }
+      ]
+    },
+    "type": "object",
+    "duration_ms": 419,
+    "ok": true
+  }
+}
