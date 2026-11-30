@@ -319,8 +319,9 @@ CLI (resources\glm\zcode.cjs) → provider "Jinus" → http://127.0.0.1:5377/v1/
 | `media.words` | استخراج تایم‌استمپ دقیق صدم‌ثانیه‌ای تک‌تک کلمات ویدیو با Groq Whisper | `{"video_path": "my_reel.mp4", "language": "tr"}` |
 | `media.recipe.run` | اجرای یکی از ۶ پریست استاندارد روی فایل لوکال یا لینک اینستاگرام | `{"recipe_id": "...", "video_path": "..." \| "instagram_url": "...", ...}` |
 | `media.pack_queue` | بسته‌بندی ویدیوی نهایی + کاور + کپشن و ثبت مستقیم در صف انتشار ژینوس | `{"video_path": "...", "title": "...", "caption": "...", "hashtags": "..."}` |
+| `media.download_github` | دانلود مستقیم ویدیو/مدیا از لینک GitHub Release (پشتیبانی از ریپوی خصوصی و عمومی با توکن گیت‌هاب ژینوس) و ذخیره در `C:\Jinus-Media` + بررسی `ffprobe` | `{"url": "https://github.com/.../releases/download/<tag>/<file.mp4>", "filename"?: "...", "subfolder"?: "...", "overwrite"?: true}` |
 
-> **نکته:** فرمان قدیمی `media.ffmpeg` با `{"operation": "karaoke", "file": "..."}` (بدون `srt_path`) نیز اکنون به‌طور خودکار به همین موتور جدید `karaoke-anton-tr` متصل است.
+> **نکته:** فرمان قدیمی `media.ffmpeg` با `{"operation": "karaoke", "file": "..."}` (بدون `srt_path`) نیز اکنون به‌طور خودکار به همین موتور جدید `karaoke-anton-tr` متصل است. همچنین نام‌های مستعار `media.download_release` و `github.download_release` نیز برای `media.download_github` فعال هستند.
 
 ### ۱۰-۲. فهرست ۶ پریست (`recipe_id`) قابل اجرا در `media.recipe.run`
 
@@ -396,6 +397,14 @@ mb_task.sh pack-1 media.pack_queue '{
   "hashtags": "#bazinopro #kktcoyun #gazimagusa #ps5turkiye"
 }' "pack edited reel into Jinus publish queue"
 ```
+
+#### ز) دانلود ویدیوی رندرشده از لینک GitHub Release (پشتیبانی از ریپوی خصوصی و عمومی)
+```bash
+mb_task.sh dl-gh-1 media.download_github '{
+  "url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4"
+}' "download rendered video from GitHub Release into C:\\Jinus-Media"
+```
+خروجی شامل `path` (در `C:\Jinus-Media`)، `preview_url`، `size_bytes`، `duration_sec`، `width`، `height` و کدک‌های واقعی ویدیو و صدا است.
 
 ### ۱۰-۴. ارسال مستقیم کارت به صف انتشار روی برنچ گیت‌هاب
 ژینوس اکنون به‌طور خودکار پوشهٔ `marketing-app-mailbox-110/publish-queue/ready/` (و در صورت نبود، `publish-queue/ready/`) را از برنچ ثبت‌شدهٔ ریپو (`paymanshafayan/Publish-Studio`، برنچ نشست) همگام‌سازی کرده و فایل‌های ویدیو و کاور ارجاع‌شده را دانلود می‌کند. کافیست فایل کارت `<post-id>.json` را در مسیر `marketing-app-mailbox-110/publish-queue/ready/<post-id>.json` کامیت و پوش کنید تا بلافاصله در تب **صف انتشار (Publish Queue)** ژینوس نمایش داده شود.
