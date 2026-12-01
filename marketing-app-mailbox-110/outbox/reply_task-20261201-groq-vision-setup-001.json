@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-groq-vision-setup-001",
+  "replyTo": "task-20261201-groq-vision-setup-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T08:25:45.808526+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnA9UGF0aChyJ0M6XHByb2plY3RzXGppbnVzLXYxLjEuMFxzZXJ2ZXJcdmlkZW9fcmVjaXBlcy5weScpOyBhPXAucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpLnNwbGl0bGluZXMoKQpwcmludCgnXG4nLmpvaW4oc3RyKGkrMSkrJzogJythW2ldIGZvciBpIGluIGxpc3QocmFuZ2UoMCw0MikpK2xpc3QocmFuZ2UoMTY1LDE3OSkpKSkK').decode())\n1: \"\"\"\n2: Bazino Deterministic Video Editing & Karaoke Subtitle Recipes Engine (Jinus 1.1.0).\n3: \n4: Implements GUIDE_AND_RULES.md Law 5 & Law 6:\n5: - Native 9:16 vertical 1080x1920 normalization + loudnorm (-14 LUFS) + trim\n6: - Exact word-level timestamps via Groq Whisper (whisper-large-v3, timestamp_granularities[]=word)\n7: - 2-3 word ergonomic clusters\n8: - Viral Anton 78px pill-box karaoke subtitles (BackColour=&H6014181C&, BorderStyle=3, Outline=20,\n9:   MarginV=390, active word neon cyan #22D3EE / &H00EED322&, inactive pure white #FFFFFF)\n10: - No Bazino logo burned in by default (Law 6-c)\n11: - Edge-TTS voiceover + synced karaoke dubbing\n12: - Instagram URL download + one-click repurpose + cover extraction + export to Publish Queue\n13: \n14: Usable both from Jinus FastAPI (/api/studio/editor/*) and as a standalone CLI.\n15: \"\"\"\n16: \n17: from __future__ import annotations\n18: \n19: import argparse\n20: import asyncio\n21: import json\n22: import os\n23: import re\n24: import shutil\n25: import subprocess\n26: import tempfile\n27: import time\n28: from pathlib import Path\n29: from typing import Any, Dict, List, Optional\n30: \n31: import httpx\n32: \n33: try:\n34:     from config import MEDIA_DIR, READY_QUEUE_DIR, QUEUE_MEDIA_DIR, PROJECT_ROOT\n35:     from secrets_loader import get_secret, load_all_secrets\n36:     from proxy_utils import get_httpx_proxy_kwargs\n37:     from structured_logger import logger\n38: except Exception:\n39:     MEDIA_DIR = Path(r\"C:\\Jinus-Media\")\n40:     READY_QUEUE_DIR = Path(r\"C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\ready\")\n41:     QUEUE_MEDIA_DIR = Path(r\"C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\media\")\n42:     PROJECT_ROOT = Path(r\"C:\\projects\\Antigravity Bazino\")\n166: async def transcribe_words(video_path: str, language: Optional[str] = None) -> Dict[str, Any]:\n167:     \"\"\"\n168:     Extracts audio from video and fetches exact word-level timestamps via Groq Whisper\n169:     (`whisper-large-v3`, `timestamp_granularities[]=word`).\n170:     \"\"\"\n171:     src = _resolve_video_path(video_path)\n172:     groq_key = get_secret(\"groq.apiKey\") or load_all_secrets().get(\"groq.apiKey\", \"\") or os.environ.get(\"GROQ_API_KEY\", \"\")\n173:     if not groq_key:\n174:         return {\"success\": False, \"error\": \"کلید Groq API در مخزن سکرت‌های ژینوس یافت نشد.\"}\n175: \n176:     with tempfile.TemporaryDirectory() as td:\n177:         audio_mp3 = Path(td) / \"audio.mp3\"\n178:         try:\n179:             _extract_audio_mp3(src, audio_mp3)\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-115545.log",
+    "duration_ms": 2316,
+    "success": true
+  }
+}
