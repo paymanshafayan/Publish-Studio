@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-sync-branch-cards-001",
+  "replyTo": "task-20261201-sync-branch-cards-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:10:22.251831+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGpzb24KYmFzZT0naHR0cDovLzEyNy4wLjAuMTo4NzY2Jwp3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4oYmFzZSsnL2FwaS9xdWV1ZS9pdGVtcycsdGltZW91dD0xMCkgYXMgcjoKIGQ9anNvbi5sb2FkKHIpOyBwcmludCgnR0VUIHF1ZXVlOicsanNvbi5kdW1wcyh7J3N1Y2Nlc3MnOmQuZ2V0KCdzdWNjZXNzJyksJ3RvdGFsJzpkLmdldCgndG90YWwnKX0sZW5zdXJlX2FzY2lpPUZhbHNlKSkKcmVxPXVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoYmFzZSsnL2FwaS9xdWV1ZS9zeW5jJyxkYXRhPWIne30nLGhlYWRlcnM9eydDb250ZW50LVR5cGUnOidhcHBsaWNhdGlvbi9qc29uJ30sbWV0aG9kPSdQT1NUJykKd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSx0aW1lb3V0PTkwKSBhcyByOgogZD1qc29uLmxvYWQocik7IHByaW50KCdTWU5DOicsanNvbi5kdW1wcyh7azp2IGZvciBrLHYgaW4gZC5pdGVtcygpIGlmIGshPSdxdWV1ZSd9LGVuc3VyZV9hc2NpaT1GYWxzZSkpOyBxPWQuZ2V0KCdxdWV1ZScse30pOyBwcmludCgnQ0FSRFM6Jyxqc29uLmR1bXBzKFt7azp4LmdldChrKSBmb3IgayBpbiAoJ2lkJywnc2NoZWR1bGVkRm9yJywndGltZXpvbmUnLCdzdGF0ZScpfSBmb3IgeCBpbiBxLmdldCgnaXRlbXMnLFtdKV0sZW5zdXJlX2FzY2lpPUZhbHNlKSkK').decode())\nGET queue: {\"success\": null, \"total\": 2}\nSYNC: {\"success\": true, \"synced\": 0, \"sources\": [\"paymanshafayan/bazino-advertising-campaign@Antigravity\", \"paymanshafayan/Jinus@arena/9a3c249c-jinus\", \"paymanshafayan/Jinus@arena/499398b1-jinus\", \"paymanshafayan/Jinus@arena/c5216161-jinus\", \"paymanshafayan/bazino-gamenet-portal@arena/6f80203c-bazino-gamenet-portal\", \"paymanshafayan/bazino-advertising-campaign@arena/d7168c76-bazino-advertising-campaign\", \"paymanshafayan/Publish-Studio@arena/e84d42e4-publish-studio\"]}\nCARDS: [{\"id\": \"bazino-edited-arena-mona-bazino-brand-final-6248\", \"scheduledFor\": \"2026-12-01T17:00:00+02:00\", \"timezone\": \"Asia/Famagusta\", \"state\": \"ready\"}, {\"id\": \"bazino-reel-viral01-paralysis-tr\", \"scheduledFor\": \"2026-12-01T17:10:00+02:00\", \"timezone\": \"Asia/Famagusta\", \"state\": \"ready\"}]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-094022.log",
+    "duration_ms": 9042,
+    "success": true
+  }
+}
