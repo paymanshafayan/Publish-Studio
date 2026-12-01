@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gta6-copy-media-001",
+  "replyTo": "task-20261201-gta6-copy-media-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:15:48.495307+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliLHNodXRpbCxzdWJwcm9jZXNzLGpzb24Kc3JjPVBhdGgocidDOlxwcm9qZWN0c1xBbnRpZ3Jhdml0eSBCYXppbm9cUHVibGlzaC1TdHVkaW9cUmVhZHktTWVkaWFccmVlbC1ndGE2LW5vdjE4LWRpc2FwcGVhcmFuY2VccmVlbC1ndGE2LW5vdjE4LWRpc2FwcGVhcmFuY2UubXA0JykKZHN0PVBhdGgocidDOlxKaW51cy1NZWRpYVxyZWVsLWd0YTYtbm92MTgtZGlzYXBwZWFyYW5jZS5tcDQnKQpkZWYgc2hhKHApOgogaD1oYXNobGliLnNoYTI1NigpCiB3aXRoIHAub3BlbigncmInKSBhcyBmOgogIGZvciBiIGluIGl0ZXIobGFtYmRhOmYucmVhZCgxMDQ4NTc2KSxiJycpOiBoLnVwZGF0ZShiKQogcmV0dXJuIGguaGV4ZGlnZXN0KCkKaWYgZHN0LmV4aXN0cygpIGFuZCBzaGEoZHN0KSE9c2hhKHNyYyk6IHJhaXNlIFJ1bnRpbWVFcnJvcignRGVzdGluYXRpb24gYWxyZWFkeSBleGlzdHMgd2l0aCBkaWZmZXJlbnQgY29udGVudDsgcmVmdXNpbmcgb3ZlcndyaXRlJykKaWYgbm90IGRzdC5leGlzdHMoKTogc2h1dGlsLmNvcHkyKHNyYyxkc3QpCnByaW50KCdDT1BZJyxzdHIoZHN0KSwnU0laRScsZHN0LnN0YXQoKS5zdF9zaXplLCdNQVRDSCcsc2hhKGRzdCk9PXNoYShzcmMpLCdTSEEyNTYnLHNoYShkc3QpKQpmZnByb2JlPXNodXRpbC53aGljaCgnZmZwcm9iZScpOyBwcmludCgnRkZQUk9CRScsYm9vbChmZnByb2JlKSkKaWYgZmZwcm9iZToKIHI9c3VicHJvY2Vzcy5ydW4oW2ZmcHJvYmUsJy12JywnZXJyb3InLCctc2hvd19lbnRyaWVzJywnZm9ybWF0PWR1cmF0aW9uOnN0cmVhbT1jb2RlY190eXBlLHdpZHRoLGhlaWdodCcsJy1vZicsJ2pzb24nLHN0cihkc3QpXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTMwKTsgcHJpbnQoJ1BST0JFJyxyLnJldHVybmNvZGUsci5zdGRvdXRbOjMwMDBdLHIuc3RkZXJyWzo1MDBdKQo=').decode())\nCOPY C:\\Jinus-Media\\reel-gta6-nov18-disappearance.mp4 SIZE 32392103 MATCH True SHA256 03a69e1103aa77515f281f9d52b29f174e1829d6d4626a1f71a61a9dccfc4949\nFFPROBE True\nPROBE 0 {\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_type\": \"video\",\n            \"width\": 1080,\n            \"height\": 1920\n        },\n        {\n            \"codec_type\": \"audio\"\n        }\n    ],\n    \"format\": {\n        \"duration\": \"29.980000\"\n    }\n}\n \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-094548.log",
+    "duration_ms": 8146,
+    "success": true
+  }
+}
