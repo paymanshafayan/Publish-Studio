@@ -1,1 +1,0 @@
-{"v":1,"id":"task-20261201-transfer-options-001","from":"8b09:3f77:54b1:b844","cmd":"os.run","args":{"command":"python -c print(123)"},"sig":"Ir2NNkV8iRuNPQlkh3x7kFfCaV2YF2r1+Y62A9ZpG7Jbd6x7W/x6C3oGYMctAx1zgpwyqkwwi39PG65QjVo0Ew==","note":"Check Jinus mailbox availability"}
