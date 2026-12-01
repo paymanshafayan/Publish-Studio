@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-transfer-options-001",
+  "replyTo": "task-20261201-transfer-options-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T07:51:45.528164+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c print(123)\n123\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-112145.log",
+    "duration_ms": 1364,
+    "success": true
+  }
+}
