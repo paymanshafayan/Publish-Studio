@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gtr-hook-verify-001",
+  "replyTo": "task-20261201-gtr-hook-verify-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T08:14:20.791180+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MsaGFzaGxpYgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKcD1QYXRoKHInQzpcSmludXMtTWVkaWFcYXJlbmEtZTg0ZDQyZTQtZ3RyLXR1cmtpc2gtaG9vay5tcDQnKTsgcj1zdWJwcm9jZXNzLnJ1bihbJ2ZmbXBlZycsJy12JywnZXJyb3InLCctaScsc3RyKHApLCctZicsJ251bGwnLCctJ10sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0xNTApOyBwcmludCgnREVDT0RFJyxyLnJldHVybmNvZGUsci5zdGRlcnJbLTUwMDpdKTsgYXNzZXJ0IHIucmV0dXJuY29kZT09MApoPWhhc2hsaWIuc2hhMjU2KCkKd2l0aCBwLm9wZW4oJ3JiJykgYXMgZjoKIGZvciBiIGluIGl0ZXIobGFtYmRhOmYucmVhZCgxMDQ4NTc2KSxiJycpOiBoLnVwZGF0ZShiKQpwcmludCgnU0hBMjU2JyxoLmhleGRpZ2VzdCgpLCdTSVpFJyxwLnN0YXQoKS5zdF9zaXplKQo=').decode())\nDECODE 0 \nSHA256 41c39f4ef0441e60f4081d2c4d22a536aa55242dbfe58225c9c9f31ef6b77baa SIZE 41526625\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-114420.log",
+    "duration_ms": 6670,
+    "success": true
+  }
+}
