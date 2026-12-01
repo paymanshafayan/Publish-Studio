@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-read-lucia-card-001",
+  "replyTo": "task-20261201-read-lucia-card-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:06:46.382359+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHBhdGhsaWIKcD1wYXRobGliLlBhdGgocidDOlxwcm9qZWN0c1xqaW51cy12MS4xLjBcbWFpbGJveDExMFxwdWJsaXNoLXF1ZXVlXHJlYWR5XGJhemluby1lZGl0ZWQtYXJlbmEtbW9uYS1iYXppbm8tYnJhbmQtZmluYWwtNjI0OC5qc29uJykKcHJpbnQocC5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04Jykp').decode())\n{\n  \"id\": \"bazino-edited-arena-mona-bazino-brand-final-6248\",\n  \"PostId\": \"bazino-edited-arena-mona-bazino-brand-final-6248\",\n  \"title\": \"Lucia ve GTA 6 — Bazino\",\n  \"Caption\": \"Lucia artık bütün kızların kuması oldu!\\nGTA 6’yı güven ve huzur içinde oynamak istiyorsan, kalk gel Bazino’ya! 🎮\",\n  \"Hashtags\": \"#GTA6 #Lucia #Bazino #KKTCGaming #Gazimağusa\",\n  \"Format\": \"Reels\",\n  \"mediaFormat\": \"reel\",\n  \"contentType\": \"reels\",\n  \"TargetAccount\": \"@bazinopro\",\n  \"Status\": \"Ready\",\n  \"state\": \"ready\",\n  \"Source\": \"JinusMediaStudioEditor\",\n  \"CoverImage\": \"/queue-media/arena-mona-bazino-brand-final_cover.jpg\",\n  \"VideoUrl\": \"/queue-media/arena-mona-bazino-brand-final.mp4\",\n  \"Transcript\": \"\",\n  \"media\": [\n    {\n      \"path\": \"/queue-media/arena-mona-bazino-brand-final.mp4\",\n      \"previewPath\": \"/queue-media/arena-mona-bazino-brand-final_cover.jpg\",\n      \"type\": \"video\",\n      \"transcript\": \"\"\n    }\n  ]\n}\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-093646.log",
+    "duration_ms": 8658,
+    "success": true
+  }
+}
