@@ -1,0 +1,24 @@
+{
+  "id": "bazino-mona-yeni-yil-2027",
+  "PostId": "bazino-mona-yeni-yil-2027",
+  "title": "Yeni yıla BAZINO ile başla",
+  "Caption": "Yeni yıla BAZINO ile başlayın! 🎉\nTatiller, arkadaşlarla BAZINO’da çok daha keyifli! 🎮✨",
+  "Hashtags": "#YeniYıl #MutluYıllar #Bazino #Gazimağusa #KKTCGaming",
+  "Format": "Reels",
+  "mediaFormat": "reel",
+  "contentType": "reels",
+  "Language": "tr",
+  "TargetAccount": "@bazinopro",
+  "Status": "Ready",
+  "state": "ready",
+  "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+  "VideoUrl": "/queue-media/BAZINO_Mona_2027.mp4",
+  "media": [
+    {
+      "path": "/queue-media/BAZINO_Mona_2027.mp4",
+      "type": "video"
+    }
+  ],
+  "scheduledFor": "2026-12-01T18:00:00+02:00",
+  "timezone": "Asia/Famagusta"
+}
