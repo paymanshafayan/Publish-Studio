@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gta6-queue-media-001",
+  "replyTo": "task-20261201-gta6-queue-media-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:16:36.070436+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliLHNodXRpbApzcmM9UGF0aChyJ0M6XEppbnVzLU1lZGlhXHJlZWwtZ3RhNi1ub3YxOC1kaXNhcHBlYXJhbmNlLm1wNCcpCmRzdD1QYXRoKHInQzpccHJvamVjdHNcamludXMtdjEuMS4wXG1haWxib3gxMTBccHVibGlzaC1xdWV1ZVxtZWRpYVxyZWVsLWd0YTYtbm92MTgtZGlzYXBwZWFyYW5jZS5tcDQnKQpkZWYgc2hhKHApOgogaD1oYXNobGliLnNoYTI1NigpCiB3aXRoIHAub3BlbigncmInKSBhcyBmOgogIGZvciBiIGluIGl0ZXIobGFtYmRhOmYucmVhZCgxMDQ4NTc2KSxiJycpOiBoLnVwZGF0ZShiKQogcmV0dXJuIGguaGV4ZGlnZXN0KCkKZHN0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKaWYgZHN0LmV4aXN0cygpIGFuZCBzaGEoZHN0KSE9c2hhKHNyYyk6IHJhaXNlIFJ1bnRpbWVFcnJvcignRGVzdGluYXRpb24gZGlmZmVycywgcmVmdXNpbmcgb3ZlcndyaXRlJykKaWYgbm90IGRzdC5leGlzdHMoKTogc2h1dGlsLmNvcHkyKHNyYyxkc3QpCnByaW50KCdRVUVVRSBNRURJQScsc3RyKGRzdCksJ1NJWkUnLGRzdC5zdGF0KCkuc3Rfc2l6ZSwnTUFUQ0gnLHNoYShkc3QpPT1zaGEoc3JjKSkK').decode())\nQUEUE MEDIA C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\media\\reel-gta6-nov18-disappearance.mp4 SIZE 32392103 MATCH True\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-094636.log",
+    "duration_ms": 1993,
+    "success": true
+  }
+}
