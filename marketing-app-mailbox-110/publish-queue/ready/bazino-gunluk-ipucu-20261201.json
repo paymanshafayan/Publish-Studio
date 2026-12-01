@@ -1,0 +1,24 @@
+{
+  "id": "bazino-gunluk-ipucu-20261201",
+  "PostId": "bazino-gunluk-ipucu-20261201",
+  "title": "Her gün yeni bir ipucu",
+  "Caption": "Her gün yeni bir ipucu öğrenmek için BAZINO sayfasını takip et! 🎮\nUnutmamak için gönderiyi kaydet. 🔖",
+  "Hashtags": "",
+  "Format": "Reels",
+  "mediaFormat": "reel",
+  "contentType": "reels",
+  "Language": "tr",
+  "TargetAccount": "@bazinopro",
+  "Status": "Ready",
+  "state": "ready",
+  "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+  "VideoUrl": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+  "media": [
+    {
+      "path": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+      "type": "video"
+    }
+  ],
+  "scheduledFor": "2026-12-01T18:30:00+02:00",
+  "timezone": "Asia/Famagusta"
+}
