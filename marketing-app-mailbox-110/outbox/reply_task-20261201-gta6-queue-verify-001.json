@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gta6-queue-verify-001",
+  "replyTo": "task-20261201-gta6-queue-verify-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:17:34.498584+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGpzb24KYmFzZT0naHR0cDovLzEyNy4wLjAuMTo4NzY2JwpyZXE9dXJsbGliLnJlcXVlc3QuUmVxdWVzdChiYXNlKycvYXBpL3F1ZXVlL3N5bmMnLGRhdGE9Yid7fScsaGVhZGVycz17J0NvbnRlbnQtVHlwZSc6J2FwcGxpY2F0aW9uL2pzb24nfSxtZXRob2Q9J1BPU1QnKQp3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLHRpbWVvdXQ9OTApIGFzIHI6CiBkPWpzb24ubG9hZChyKTsgcHJpbnQoJ1NZTkMnLGpzb24uZHVtcHMoe2s6diBmb3Igayx2IGluIGQuaXRlbXMoKSBpZiBrIT0ncXVldWUnfSxlbnN1cmVfYXNjaWk9RmFsc2UpKTsgcHJpbnQoJ0NBUkRTJyxqc29uLmR1bXBzKFt7azp4LmdldChrKSBmb3IgayBpbiAoJ2lkJywnc3RhdGUnLCdzY2hlZHVsZWRGb3InLCd0aW1lem9uZScsJ21lZGlhVXJscycpfSBmb3IgeCBpbiBkLmdldCgncXVldWUnLHt9KS5nZXQoJ2l0ZW1zJyxbXSldLGVuc3VyZV9hc2NpaT1GYWxzZSkpCnJlcT11cmxsaWIucmVxdWVzdC5SZXF1ZXN0KGJhc2UrJy9xdWV1ZS1tZWRpYS9yZWVsLWd0YTYtbm92MTgtZGlzYXBwZWFyYW5jZS5tcDQnLGhlYWRlcnM9eydSYW5nZSc6J2J5dGVzPTAtMzEnfSkKd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSx0aW1lb3V0PTEwKSBhcyByOiBwcmludCgnTUVESUEgSFRUUCcsci5zdGF0dXMsJ0NPTlRFTlQtVFlQRScsci5oZWFkZXJzLmdldCgnQ29udGVudC1UeXBlJyksJ0xFTkdUSCcsci5oZWFkZXJzLmdldCgnQ29udGVudC1MZW5ndGgnKSwnQllURVMnLGxlbihyLnJlYWQoMzIpKSkK').decode())\nSYNC {\"success\": true, \"synced\": 1, \"sources\": [\"paymanshafayan/bazino-advertising-campaign@Antigravity\", \"paymanshafayan/Jinus@arena/9a3c249c-jinus\", \"paymanshafayan/Jinus@arena/499398b1-jinus\", \"paymanshafayan/Jinus@arena/c5216161-jinus\", \"paymanshafayan/bazino-gamenet-portal@arena/6f80203c-bazino-gamenet-portal\", \"paymanshafayan/bazino-advertising-campaign@arena/d7168c76-bazino-advertising-campaign\", \"paymanshafayan/Publish-Studio@arena/e84d42e4-publish-studio\"]}\nCARDS [{\"id\": \"bazino-edited-arena-mona-bazino-brand-final-6248\", \"state\": \"ready\", \"scheduledFor\": \"2026-12-01T17:00:00+02:00\", \"timezone\": \"Asia/Famagusta\", \"mediaUrls\": [{\"url\": \"/queue-media/arena-mona-bazino-brand-final.mp4\", \"previewUrl\": \"/queue-media/arena-mona-bazino-brand-final_cover.jpg\", \"type\": \"video\", \"transcript\": \"\"}]}, {\"id\": \"bazino-reel-viral01-paralysis-tr\", \"state\": \"ready\", \"scheduledFor\": \"2026-12-01T17:10:00+02:00\", \"timezone\": \"Asia/Famagusta\", \"mediaUrls\": [{\"url\": \"/queue-media/viral01_paralysis_reel.mp4\", \"previewUrl\": \"/queue-media/viral01_paralysis_cover.jpg\", \"type\": \"video\", \"transcript\": \"Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?\"}]}, {\"id\": \"reel-gta6-nov18-disappearance\", \"state\": \"ready\", \"scheduledFor\": \"2026-12-01T16:30:00+02:00\", \"timezone\": \"Asia/Famagusta\", \"mediaUrls\": [{\"url\": \"/queue-media/reel-gta6-nov18-disappearance.mp4\", \"previewUrl\": \"/queue-media/reel-gta6-nov18-disappearance.mp4\", \"type\": \"video\", \"transcript\": \"\"}]}]\nMEDIA HTTP 206 CONTENT-TYPE video/mp4 LENGTH 32 BYTES 32\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-094734.log",
+    "duration_ms": 11759,
+    "success": true
+  }
+}
