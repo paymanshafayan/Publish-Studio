@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-groq-model-list-001",
+  "replyTo": "task-20261201-groq-model-list-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T08:27:25.802154+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN5cyxodHRweApzeXMucGF0aC5pbnNlcnQoMCxyJ0M6XHByb2plY3RzXGppbnVzLXYxLjEuMFxzZXJ2ZXInKQpmcm9tIHNlY3JldHNfbG9hZGVyIGltcG9ydCBnZXRfc2VjcmV0LGxvYWRfYWxsX3NlY3JldHMKZnJvbSBwcm94eV91dGlscyBpbXBvcnQgZ2V0X2h0dHB4X3Byb3h5X2t3YXJncwprZXk9Z2V0X3NlY3JldCgnZ3JvcS5hcGlLZXknKSBvciBsb2FkX2FsbF9zZWNyZXRzKCkuZ2V0KCdncm9xLmFwaUtleScsJycpOyBhc3NlcnQga2V5CndpdGggaHR0cHguQ2xpZW50KHRpbWVvdXQ9MjUsKipnZXRfaHR0cHhfcHJveHlfa3dhcmdzKCkpIGFzIGM6CiByPWMuZ2V0KCdodHRwczovL2FwaS5ncm9xLmNvbS9vcGVuYWkvdjEvbW9kZWxzJyxoZWFkZXJzPXsnQXV0aG9yaXphdGlvbic6J0JlYXJlciAnK2tleX0pOyBwcmludCgnU1RBVFVTJyxyLnN0YXR1c19jb2RlKQogaWYgci5zdGF0dXNfY29kZT09MjAwOiBwcmludCgnTU9ERUxTJyxbKHguZ2V0KCdpZCcpLHguZ2V0KCdvd25lZF9ieScpKSBmb3IgeCBpbiByLmpzb24oKS5nZXQoJ2RhdGEnLFtdKV0pCiBlbHNlOiBwcmludCgnRVJST1InLHIudGV4dFs6MzAwXSkK').decode())\nSTATUS 200\nMODELS [('openai/gpt-oss-120b', 'OpenAI'), ('whisper-large-v3', 'OpenAI'), ('canopylabs/orpheus-arabic-saudi', 'Canopy Labs'), ('allam-2-7b', 'SDAIA'), ('openai/gpt-oss-20b', 'OpenAI'), ('qwen/qwen3.8-27b', 'Alibaba Cloud'), ('meta-llama/llama-prompt-guard-2-22m', 'Meta'), ('meta-llama/llama-prompt-guard-2-86m', 'Meta'), ('whisper-large-v3-turbo', 'OpenAI'), ('openai/gpt-oss-safeguard-20b', 'OpenAI'), ('canopylabs/orpheus-v1-english', 'Canopy Labs')]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-115725.log",
+    "duration_ms": 4440,
+    "success": true
+  }
+}
