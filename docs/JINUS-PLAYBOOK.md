@@ -307,16 +307,114 @@ CLI (resources\glm\zcode.cjs) → provider "Jinus" → http://127.0.0.1:5377/v1/
 
 ---
 
-## دانلود مدیا از GitHub Release
+## ۱۰. دستورات ویرایش ویدیو، زیرنویس کارائوکه Anton و صف انتشار (Media Studio Recipes — جدید ۲۰۲۶-۱۱-۲۹)
 
-فرمان `media.download_github` ویدیو یا مدیا را از لینک GitHub Release، در ریپوهای خصوصی و عمومی با توکن گیت‌هاب ژینوس، دانلود و در `C:\Jinus-Media` ذخیره می‌کند و با `ffprobe` بررسی می‌کند. نام‌های مستعار `media.download_release` و `github.download_release` نیز فعال هستند.
+برای ویدیوهایی که **نیاز به ساخت ویدیو با AI ندارند** (مانند ویدیوهای آماده در `C:\Jinus-Media` یا ریلزهای اینستاگرام)، نیازی به اجرای دستور خام `os.run` یا نوشتن اسکریپت‌های FFmpeg نیست. ژینوس ۴ فرمان مستقیم و استاندارد در `command_executor.py` دارد که دقیقاً مطابق `GUIDE_AND_RULES.md` قانون ۵ و ۶ عمل می‌کنند (فونت **`Anton`** سایز **۷۸px**، کپسول ثابت زغالی نیمه‌شفاف، هایلایت کلمهٔ جاری به رنگ فیروزه‌ای `#22D3EE`، کلاسترهای ۲ تا ۳ کلمه‌ای با تایم‌استمپ دقیق کلمه‌ای Groq Whisper `whisper-large-v3`، ارتفاع امن `MarginV=390` و بدون لوگو).
 
-پارامترها: `url` اجباری است؛ `filename`، `subfolder` و `overwrite` اختیاری‌اند.
+### ۱۰-۱. جدول فرمان‌های جدید میل‌باکس
 
+| فرمان (`cmd`) | کاربرد | پارامترهای کلیدی (`args`) |
+|---|---|---|
+| `media.recipes` | دریافت فهرست کامل ۶ پریست آماده و توضیحات | `{}` |
+| `media.words` | استخراج تایم‌استمپ دقیق صدم‌ثانیه‌ای تک‌تک کلمات ویدیو با Groq Whisper | `{"video_path": "my_reel.mp4", "language": "tr"}` |
+| `media.recipe.run` | اجرای یکی از ۶ پریست استاندارد روی فایل لوکال یا لینک اینستاگرام | `{"recipe_id": "...", "video_path": "..." \| "instagram_url": "...", ...}` |
+| `media.pack_queue` | بسته‌بندی ویدیوی نهایی + کاور + کپشن و ثبت مستقیم در صف انتشار ژینوس | `{"video_path": "...", "title": "...", "caption": "...", "hashtags": "..."}` |
+| `media.download_github` | دانلود مستقیم ویدیو/مدیا از لینک GitHub Release (پشتیبانی از ریپوی خصوصی و عمومی با توکن گیت‌هاب ژینوس) و ذخیره در `C:\Jinus-Media` + بررسی `ffprobe` | `{"url": "https://github.com/.../releases/download/<tag>/<file.mp4>", "filename"?: "...", "subfolder"?: "...", "overwrite"?: true}` |
+
+> **نکته:** فرمان قدیمی `media.ffmpeg` با `{"operation": "karaoke", "file": "..."}` (بدون `srt_path`) نیز اکنون به‌طور خودکار به همین موتور جدید `karaoke-anton-tr` متصل است. همچنین نام‌های مستعار `media.download_release` و `github.download_release` نیز برای `media.download_github` فعال هستند.
+
+### ۱۰-۲. فهرست ۶ پریست (`recipe_id`) قابل اجرا در `media.recipe.run`
+
+1. **`karaoke-anton-tr`** — استخراج کلمات با Whisper + برن زیرنویس کارائوکه استاندارد ترکی با فونت `Anton` (۷۸px، کپسول زغالی، هایلایت فیروزه‌ای، بدون لوگو).
+2. **`karaoke-fa`** — زیرنویس کارائوکه کلمه‌به‌کلمه برای ویدیوهای فارسی با فونت `Vazirmatn Bold`.
+3. **`normalize-9x16`** — استانداردسازی عمودی `1080×1920` (گزینهٔ `fit_mode`: `"crop"` یا `"blur"`) + تریم اختیاری (`start_sec`, `end_sec`) + نرمال‌سازی صدا (`-14 LUFS`).
+4. **`repurpose-reel`** — تدوین یک‌مرحله‌ای کامل: دریافت فایل یا `instagram_url` ← نرمال‌سازی ۹:۱۶ ← زیرنویس کارائوکه Anton ← استخراج خودکار کاور `cover.jpg`.
+5. **`voiceover-sync`** — تولید صدای طبیعی با `edge_tts` (`tr-TR-EmelNeural` / `tr-TR-AhmetNeural` / `fa-IR-DilaraNeural`) + میکس روی ویدیو + زیرنویس کارائوکه کاملاً همگام.
+6. **`extract-cover`** — استخراج یک فریم کاور ۹:۱۶ باکیفیت (`cover_sec`: ثانیه دلخواه، پیش‌فرض `1.0`).
+
+### ۱۰-۳. مثال‌های آمادهٔ اجرا با `mb_task.sh`
+
+#### الف) دیدن لیست پریست‌ها
+```bash
+mb_task.sh media-recipes-1 media.recipes '{}' "list deterministic video recipes"
+```
+
+#### ب) اجرای مستقیم زیرنویس کارائوکه Anton روی یک ویدیوی موجود در `C:\Jinus-Media`
+```bash
+mb_task.sh karaoke-1 media.recipe.run '{
+  "recipe_id": "karaoke-anton-tr",
+  "video_path": "my_clean_reel.mp4",
+  "language": "tr",
+  "font_size": 78,
+  "margin_v": 390
+}' "burn viral Anton karaoke subtitles"
+```
+
+#### ج) تدوین کامل یک ریلز مستقیم از لینک اینستاگرام (بدون ساخت ویدیو)
+```bash
+mb_task.sh repurpose-1 media.recipe.run '{
+  "recipe_id": "repurpose-reel",
+  "instagram_url": "https://www.instagram.com/reel/EXAMPLE/",
+  "language": "tr",
+  "fit_mode": "crop",
+  "start_sec": 0,
+  "end_sec": 15,
+  "cover_sec": 1.5
+}' "download, normalize 9:16, karaoke burn, and extract cover"
+```
+
+#### د) استخراج کلمات، اصلاح املا و سپس برن با تایم‌استمپ‌های ویرایش‌شده
+1. ابتدا کلمات را استخراج کن:
+```bash
+mb_task.sh words-1 media.words '{"video_path":"my_clean_reel.mp4","language":"tr"}' "extract word timestamps"
+```
+2. آرایهٔ `words` برگشتی (`[{"word":"...", "start":0.42, "end":0.78}, ...]`) را در صورت نیاز اصلاح کن و مستقیم به `media.recipe.run` بفرست:
+```bash
+mb_task.sh karaoke-edited-1 media.recipe.run '{
+  "recipe_id": "karaoke-anton-tr",
+  "video_path": "my_clean_reel.mp4",
+  "words": [{"word":"Bazino","start":0.42,"end":0.85},{"word":"Pro!","start":0.86,"end":1.20}]
+}' "burn edited word timestamps"
+```
+
+#### هـ) صداگذاری / دوبله ترکی + زیرنویس همگام روی ویدیوی بی‌صدا
+```bash
+mb_task.sh dub-1 media.recipe.run '{
+  "recipe_id": "voiceover-sync",
+  "video_path": "silent_clip.mp4",
+  "voice": "tr-TR-EmelNeural",
+  "language": "tr",
+  "voiceover_text": "Konsolun oyunla dolu ama oynayacak bir şey bulamıyor musun?"
+}' "dub Turkish voiceover and burn synced karaoke"
+```
+
+#### و) ارسال ویدیوی خروجی به صف انتشار ژینوس
+```bash
+mb_task.sh pack-1 media.pack_queue '{
+  "video_path": "my_clean_reel_karaoke_anton_tr_1234.mp4",
+  "title": "Seçim Felci — Bazino Pro",
+  "caption": "Onlarca oyun var ama oynayacak hiçbir şey yok!",
+  "hashtags": "#bazinopro #kktcoyun #gazimagusa #ps5turkiye"
+}' "pack edited reel into Jinus publish queue"
+```
+
+#### ز) دانلود ویدیوی رندرشده از لینک GitHub Release (پشتیبانی از ریپوی خصوصی و عمومی)
 ```bash
 mb_task.sh dl-gh-1 media.download_github '{
   "url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-phone-11s-001/arena-e84d42e4-mona-phone-11s-001.mp4"
 }' "download rendered video from GitHub Release into C:\\Jinus-Media"
 ```
+خروجی شامل `path` (در `C:\Jinus-Media`)، `preview_url`، `size_bytes`، `duration_sec`، `width`، `height` و کدک‌های واقعی ویدیو و صدا است.
 
-خروجی شامل `path`، `preview_url`، `size_bytes`، `duration_sec`، `width`، `height` و کدک‌های واقعی ویدیو و صدا است.
+### ۱۰-۴. ارسال مستقیم کارت به صف انتشار روی برنچ گیت‌هاب
+ژینوس اکنون به‌طور خودکار پوشهٔ `marketing-app-mailbox-110/publish-queue/ready/` (و در صورت نبود، `publish-queue/ready/`) را از برنچ ثبت‌شدهٔ ریپو (`paymanshafayan/Publish-Studio`، برنچ نشست) همگام‌سازی کرده و فایل‌های ویدیو و کاور ارجاع‌شده را دانلود می‌کند. کافیست فایل کارت `<post-id>.json` را در مسیر `marketing-app-mailbox-110/publish-queue/ready/<post-id>.json` کامیت و پوش کنید تا بلافاصله در تب **صف انتشار (Publish Queue)** ژینوس نمایش داده شود.
+
+### ۱۰-۵. زمان‌بندی کارت‌ها و آپلود خودکار مدیا به Zernio (به‌روزرسانی ۱.۱.۰)
+1. **زمان‌بندی در JSON کارت صف انتشار:**
+   - برای زمان‌بندی خودکار پست در Zernio، یکی از کلیدهای `scheduledFor`، `publishAt` یا `PublishAt` را با فرمت ISO-8601 در کارت قرار دهید (مثلاً `"2026-12-01T22:30:00+03:00"`) و در صورت نیاز `"timezone": "Europe/Nicosia"` را اضافه کنید.
+   - رابط کاربری صف انتشار ژینوس نیز دارای انتخابگر تاریخ/ساعت (`datetime-local`) و دکمه «ثبت زمان» است که به اندپوینت `POST /api/queue/schedule/{card_id}` متصل است.
+2. **رفتار انتشار (`queue.publish_now` و دکمه انتشار):**
+   - اگر کارت دارای زمان‌بندی (`scheduledFor` / `publishAt` / `PublishAt`) باشد، ژینوس با `"publishNow": false`، `"scheduledFor"` و `"timezone"` پست را در Zernio زمان‌بندی می‌کند.
+   - اگر زمان‌بندی تنظیم نشده باشد، با `"publishNow": true` بلافاصله منتشر می‌شود.
+3. **آپلود خودکار فایل‌های محلی به Zernio:**
+   - فایل‌های محلی موجود در `C:\Jinus-Media` یا `publish-queue/media/` پیش از ارسال به `POST /v1/posts` به‌طور خودکار از طریق `POST /v1/media/presign` و `PUT uploadUrl` روی سرور Zernio آپلود شده و `publicUrl` آن‌ها جایگزین می‌شود.
