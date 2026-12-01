@@ -1,0 +1,519 @@
+{
+  "v": 1,
+  "id": "task-20261201-gtr-turkish-words-001",
+  "replyTo": "task-20261201-gtr-turkish-words-001",
+  "cmd": "media.words",
+  "ok": true,
+  "at": "2026-12-01T07:59:34.722352+00:00",
+  "result": {
+    "success": true,
+    "video_path": "C:\\Jinus-Media\\arena-e84d42e4-gtr-turkish-clean.mp4",
+    "text": "Oyunda haritanın bu noktasına gelip garaj kapısını açarsan modifiyeli bir Nissan Skyline GT-R bulacaksın. Arabayı kolayca alıp sürüşün keyfini çıkarabilirsin. Üstelik nitrosu da var. Yarışlar ve drag için birebir. Şimdi haritanın şu noktasına gidersen bir başka Nissan Skyline GT-R daha bulabilirsin. Bunu da kolayca çalıp kendine saklayabilirsin. Bu arabanın rengi güneş ışığında. Baktığın açıya göre yeşille mor arasında değişiyor. Son olarak haritanın bu noktasına gel, garaj kapısını aç ve içeri gir. Drift için hazırlanmış bir Nissan Skyline GT R seni bekliyor. Bu arabayı da kolayca çalıp kendine saklayabilirsin. Tekerleklerinin dönüş açısı normal arabalardan çok daha geniş, böylece rahatça drift atabilirsin.",
+    "language": "Turkish",
+    "duration": 62.45799936,
+    "words": [
+      {
+        "word": "Oyunda",
+        "start": 0.1,
+        "end": 0.64
+      },
+      {
+        "word": "haritanın",
+        "start": 0.64,
+        "end": 1.22
+      },
+      {
+        "word": "bu",
+        "start": 1.22,
+        "end": 1.42
+      },
+      {
+        "word": "noktasına",
+        "start": 1.42,
+        "end": 2.06
+      },
+      {
+        "word": "gelip",
+        "start": 2.06,
+        "end": 2.42
+      },
+      {
+        "word": "garaj",
+        "start": 2.42,
+        "end": 2.88
+      },
+      {
+        "word": "kapısını",
+        "start": 2.88,
+        "end": 3.48
+      },
+      {
+        "word": "açarsan",
+        "start": 3.48,
+        "end": 4.18
+      },
+      {
+        "word": "modifiyeli",
+        "start": 4.18,
+        "end": 5.24
+      },
+      {
+        "word": "bir",
+        "start": 5.24,
+        "end": 5.62
+      },
+      {
+        "word": "Nissan",
+        "start": 5.62,
+        "end": 6.14
+      },
+      {
+        "word": "Skyline",
+        "start": 6.14,
+        "end": 6.88
+      },
+      {
+        "word": "GT-R",
+        "start": 6.88,
+        "end": 7.82
+      },
+      {
+        "word": "bulacaksın.",
+        "start": 7.82,
+        "end": 9.1
+      },
+      {
+        "word": "Arabayı",
+        "start": 9.5,
+        "end": 9.88
+      },
+      {
+        "word": "kolayca",
+        "start": 9.88,
+        "end": 10.52
+      },
+      {
+        "word": "alıp",
+        "start": 10.52,
+        "end": 10.86
+      },
+      {
+        "word": "sürüşün",
+        "start": 10.86,
+        "end": 11.4
+      },
+      {
+        "word": "keyfini",
+        "start": 11.4,
+        "end": 11.92
+      },
+      {
+        "word": "çıkarabilirsin.",
+        "start": 11.92,
+        "end": 13.34
+      },
+      {
+        "word": "Üstelik",
+        "start": 13.46,
+        "end": 13.96
+      },
+      {
+        "word": "nitrosu",
+        "start": 13.96,
+        "end": 14.56
+      },
+      {
+        "word": "da",
+        "start": 14.56,
+        "end": 14.7
+      },
+      {
+        "word": "var.",
+        "start": 14.7,
+        "end": 15.46
+      },
+      {
+        "word": "Yarışlar",
+        "start": 15.46,
+        "end": 16.1
+      },
+      {
+        "word": "ve",
+        "start": 16.1,
+        "end": 16.3
+      },
+      {
+        "word": "drag",
+        "start": 16.3,
+        "end": 16.68
+      },
+      {
+        "word": "için",
+        "start": 16.68,
+        "end": 17.04
+      },
+      {
+        "word": "birebir.",
+        "start": 17.04,
+        "end": 17.54
+      },
+      {
+        "word": "Şimdi",
+        "start": 20.18,
+        "end": 20.46
+      },
+      {
+        "word": "haritanın",
+        "start": 20.46,
+        "end": 21.08
+      },
+      {
+        "word": "şu",
+        "start": 21.08,
+        "end": 21.22
+      },
+      {
+        "word": "noktasına",
+        "start": 21.22,
+        "end": 21.76
+      },
+      {
+        "word": "gidersen",
+        "start": 21.76,
+        "end": 22.36
+      },
+      {
+        "word": "bir",
+        "start": 22.36,
+        "end": 22.86
+      },
+      {
+        "word": "başka",
+        "start": 22.86,
+        "end": 23.24
+      },
+      {
+        "word": "Nissan",
+        "start": 23.24,
+        "end": 23.68
+      },
+      {
+        "word": "Skyline",
+        "start": 23.68,
+        "end": 24.36
+      },
+      {
+        "word": "GT-R",
+        "start": 24.36,
+        "end": 25.18
+      },
+      {
+        "word": "daha",
+        "start": 25.18,
+        "end": 25.54
+      },
+      {
+        "word": "bulabilirsin.",
+        "start": 25.54,
+        "end": 26.18
+      },
+      {
+        "word": "Bunu",
+        "start": 26.88,
+        "end": 27.04
+      },
+      {
+        "word": "da",
+        "start": 27.04,
+        "end": 27.28
+      },
+      {
+        "word": "kolayca",
+        "start": 27.28,
+        "end": 27.94
+      },
+      {
+        "word": "çalıp",
+        "start": 27.94,
+        "end": 28.28
+      },
+      {
+        "word": "kendine",
+        "start": 28.28,
+        "end": 28.82
+      },
+      {
+        "word": "saklayabilirsin.",
+        "start": 28.82,
+        "end": 29.98
+      },
+      {
+        "word": "Bu",
+        "start": 30.0,
+        "end": 30.22
+      },
+      {
+        "word": "arabanın",
+        "start": 30.22,
+        "end": 30.8
+      },
+      {
+        "word": "rengi",
+        "start": 30.8,
+        "end": 31.42
+      },
+      {
+        "word": "güneş",
+        "start": 31.42,
+        "end": 32.0
+      },
+      {
+        "word": "ışığında.",
+        "start": 32.0,
+        "end": 33.16
+      },
+      {
+        "word": "Baktığın",
+        "start": 33.18,
+        "end": 33.64
+      },
+      {
+        "word": "açıya",
+        "start": 33.64,
+        "end": 34.26
+      },
+      {
+        "word": "göre",
+        "start": 34.26,
+        "end": 34.58
+      },
+      {
+        "word": "yeşille",
+        "start": 34.58,
+        "end": 35.54
+      },
+      {
+        "word": "mor",
+        "start": 35.54,
+        "end": 36.2
+      },
+      {
+        "word": "arasında",
+        "start": 36.2,
+        "end": 36.86
+      },
+      {
+        "word": "değişiyor.",
+        "start": 36.86,
+        "end": 38.16
+      },
+      {
+        "word": "Son",
+        "start": 39.2,
+        "end": 39.42
+      },
+      {
+        "word": "olarak",
+        "start": 39.42,
+        "end": 39.78
+      },
+      {
+        "word": "haritanın",
+        "start": 39.78,
+        "end": 40.7
+      },
+      {
+        "word": "bu",
+        "start": 40.7,
+        "end": 40.96
+      },
+      {
+        "word": "noktasına",
+        "start": 40.96,
+        "end": 41.52
+      },
+      {
+        "word": "gel,",
+        "start": 41.52,
+        "end": 42.36
+      },
+      {
+        "word": "garaj",
+        "start": 42.36,
+        "end": 42.54
+      },
+      {
+        "word": "kapısını",
+        "start": 42.54,
+        "end": 43.08
+      },
+      {
+        "word": "aç",
+        "start": 43.08,
+        "end": 43.52
+      },
+      {
+        "word": "ve",
+        "start": 43.52,
+        "end": 44.02
+      },
+      {
+        "word": "içeri",
+        "start": 44.02,
+        "end": 44.62
+      },
+      {
+        "word": "gir.",
+        "start": 44.62,
+        "end": 45.42
+      },
+      {
+        "word": "Drift",
+        "start": 45.62,
+        "end": 45.84
+      },
+      {
+        "word": "için",
+        "start": 45.84,
+        "end": 46.1
+      },
+      {
+        "word": "hazırlanmış",
+        "start": 46.1,
+        "end": 46.84
+      },
+      {
+        "word": "bir",
+        "start": 46.84,
+        "end": 47.14
+      },
+      {
+        "word": "Nissan",
+        "start": 47.14,
+        "end": 47.66
+      },
+      {
+        "word": "Skyline",
+        "start": 47.66,
+        "end": 48.34
+      },
+      {
+        "word": "GT",
+        "start": 48.34,
+        "end": 48.82
+      },
+      {
+        "word": "R",
+        "start": 48.82,
+        "end": 49.34
+      },
+      {
+        "word": "seni",
+        "start": 49.34,
+        "end": 49.58
+      },
+      {
+        "word": "bekliyor.",
+        "start": 49.58,
+        "end": 50.54
+      },
+      {
+        "word": "Bu",
+        "start": 49.56,
+        "end": 50.86
+      },
+      {
+        "word": "arabayı",
+        "start": 50.86,
+        "end": 51.3
+      },
+      {
+        "word": "da",
+        "start": 51.3,
+        "end": 51.5
+      },
+      {
+        "word": "kolayca",
+        "start": 51.5,
+        "end": 52.16
+      },
+      {
+        "word": "çalıp",
+        "start": 52.16,
+        "end": 52.5
+      },
+      {
+        "word": "kendine",
+        "start": 52.5,
+        "end": 53.0
+      },
+      {
+        "word": "saklayabilirsin.",
+        "start": 53.0,
+        "end": 54.42
+      },
+      {
+        "word": "Tekerleklerinin",
+        "start": 54.36,
+        "end": 55.1
+      },
+      {
+        "word": "dönüş",
+        "start": 55.1,
+        "end": 55.42
+      },
+      {
+        "word": "açısı",
+        "start": 55.42,
+        "end": 55.86
+      },
+      {
+        "word": "normal",
+        "start": 55.86,
+        "end": 56.6
+      },
+      {
+        "word": "arabalardan",
+        "start": 56.6,
+        "end": 57.3
+      },
+      {
+        "word": "çok",
+        "start": 57.3,
+        "end": 57.64
+      },
+      {
+        "word": "daha",
+        "start": 57.64,
+        "end": 57.92
+      },
+      {
+        "word": "geniş,",
+        "start": 57.92,
+        "end": 58.66
+      },
+      {
+        "word": "böylece",
+        "start": 58.66,
+        "end": 59.0
+      },
+      {
+        "word": "rahatça",
+        "start": 59.0,
+        "end": 59.78
+      },
+      {
+        "word": "drift",
+        "start": 59.78,
+        "end": 60.14
+      },
+      {
+        "word": "atabilirsin.",
+        "start": 60.14,
+        "end": 61.26
+      }
+    ],
+    "duration_ms": 8806,
+    "ok": true
+  }
+}
