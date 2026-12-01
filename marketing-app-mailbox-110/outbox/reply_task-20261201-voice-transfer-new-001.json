@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-voice-transfer-new-001",
+  "replyTo": "task-20261201-voice-transfer-new-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T07:56:54.028735+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCB1cmxsaWIucmVxdWVzdCxoYXNobGliLHN1YnByb2Nlc3Msc2h1dGlsLGpzb24KYmFzZT0naHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3BheW1hbnNoYWZheWFuL1B1Ymxpc2gtU3R1ZGlvLzBlMTZhNDUvYXNzZXRzL3ZvaWNlcy9iYXppbm8teW91bmctbWFsZS10ci8nCmNoZWNrcz1bJzQ1NzdiZTQ0OTMwOTZlODk5ZDEwYTJiMjU1NTExNWFjNWM1ZjhiY2E5ZmUzNGJjZWZmOTFhZmZhZTIxMDhhMDQnLCc1MWZmZmM4NDAzZTA3ZmUyZGM2NTg1MTczMmVmMjAyMWZmZTZmM2M2M2FmMWFhZjFlYzAzMTE0YTY1ZDZiNDM0JywnZjRhNmM2NDRlMmIzZmZkMGM2YWZmM2QzNDNiZDE0YjhkOWRjZGNhODE4YTlmY2Q2MTg5MTlkNWMzNmZmYzI0YiddCmZvciBpLGggaW4gZW51bWVyYXRlKGNoZWNrcywxKToKIG5hbWU9J2d0ci1kdWItcGFydCVkLm1wMyclaTsgZGF0YT11cmxsaWIucmVxdWVzdC51cmxvcGVuKGJhc2UrbmFtZSx0aW1lb3V0PTQwKS5yZWFkKCk7IGFzc2VydCBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKT09aAogcD1QYXRoKHInQzpcSmludXMtU2FuZGJveCcpLygnYXJlbmEtZTg0ZDQyZTQtJytuYW1lKQogaWYgcC5leGlzdHMoKSBhbmQgaGFzaGxpYi5zaGEyNTYocC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpIT1oOiByYWlzZSBSdW50aW1lRXJyb3IoJ2V4aXN0aW5nIGZpbGUgZGlmZmVycycpCiBpZiBub3QgcC5leGlzdHMoKTogcC53cml0ZV9ieXRlcyhkYXRhKQogcj1zdWJwcm9jZXNzLnJ1bihbJ2ZmcHJvYmUnLCctdicsJ2Vycm9yJywnLXNob3dfZW50cmllcycsJ2Zvcm1hdD1kdXJhdGlvbicsJy1vZicsJ2RlZmF1bHQ9bnc9MTpuaz0xJyxzdHIocCldLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLHRpbWVvdXQ9MjApOyBwcmludCgnQVVESU8nLHN0cihwKSxsZW4oZGF0YSksci5zdGRvdXQuc3RyaXAoKSxyLnJldHVybmNvZGUpCnByaW50KCdURVNTRVJBQ1QnLHNodXRpbC53aGljaCgndGVzc2VyYWN0JykpOyBwcmludCgnRkZNUEVHJyxzaHV0aWwud2hpY2goJ2ZmbXBlZycpKQo=').decode())\nAUDIO C:\\Jinus-Sandbox\\arena-e84d42e4-gtr-dub-part1.mp3 103880 12.921905 0\nAUDIO C:\\Jinus-Sandbox\\arena-e84d42e4-gtr-dub-part2.mp3 126450 15.743129 0\nAUDIO C:\\Jinus-Sandbox\\arena-e84d42e4-gtr-dub-part3.mp3 160514 20.003991 0\nTESSERACT None\nFFMPEG C:\\Users\\payman\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.1-full_build\\bin\\ffmpeg.EXE\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-112653.log",
+    "duration_ms": 11810,
+    "success": true
+  }
+}
