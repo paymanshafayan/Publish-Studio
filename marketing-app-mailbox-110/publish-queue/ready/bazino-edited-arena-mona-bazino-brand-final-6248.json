@@ -1,0 +1,27 @@
+{
+  "id": "bazino-edited-arena-mona-bazino-brand-final-6248",
+  "PostId": "bazino-edited-arena-mona-bazino-brand-final-6248",
+  "title": "Lucia ve GTA 6 — Bazino",
+  "Caption": "Lucia artık bütün kızların kuması oldu!\nGTA 6’yı güven ve huzur içinde oynamak istiyorsan, kalk gel Bazino’ya! 🎮",
+  "Hashtags": "#GTA6 #Lucia #Bazino #KKTCGaming #Gazimağusa",
+  "Format": "Reels",
+  "mediaFormat": "reel",
+  "contentType": "reels",
+  "TargetAccount": "@bazinopro",
+  "Status": "Ready",
+  "state": "ready",
+  "Source": "JinusMediaStudioEditor",
+  "CoverImage": "/queue-media/arena-mona-bazino-brand-final_cover.jpg",
+  "VideoUrl": "/queue-media/arena-mona-bazino-brand-final.mp4",
+  "Transcript": "",
+  "media": [
+    {
+      "path": "/queue-media/arena-mona-bazino-brand-final.mp4",
+      "previewPath": "/queue-media/arena-mona-bazino-brand-final_cover.jpg",
+      "type": "video",
+      "transcript": ""
+    }
+  ],
+  "scheduledFor": "2026-12-01T17:00:00+02:00",
+  "timezone": "Asia/Famagusta"
+}
