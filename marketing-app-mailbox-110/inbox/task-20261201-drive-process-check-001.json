@@ -1,1 +1,0 @@
-{"v":1,"id":"task-20261201-drive-process-check-001","from":"8b09:3f77:54b1:b844","cmd":"os.run","args":{"command":"python -c print(456)"},"sig":"2RkbYK25RKNHJ8MpEt4qACG2b0IijTiKtb92AHClTBnElrWxZmdHnICoF2ReSwTJi9n3dC2c3+vPh/4IV9E2Pg==","note":"Verify Jinus response"}
