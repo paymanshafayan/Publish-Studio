@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-ipucu-media-001",
+  "replyTo": "task-20261201-ipucu-media-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T07:04:30.376307+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliLHNodXRpbCxzdWJwcm9jZXNzCnJvb3Q9UGF0aChyJ0M6XFVzZXJzXHBheW1hblxEb3dubG9hZHMnKQpmaWxlcz1saXN0KHJvb3QuZ2xvYignKkFRT0ptanVYX0lqNFd2Rl9uOUh3SklSdDVRa19rN0h2UEZvYjh4eU9Vd09Jam1GV0hpeUNIcGFwT0w2WE5pd0pkN3F4MFJ5R2xPYkNoRHB5UGRuZHljMGJqTjVHV01pMnlFaHgtdFkubXA0JykpCnByaW50KCdNQVRDSEVTJyxsZW4oZmlsZXMpLFtwLm5hbWUgZm9yIHAgaW4gZmlsZXNdKTsgYXNzZXJ0IGxlbihmaWxlcyk9PTEKc3JjPWZpbGVzWzBdCmRlZiBzaGEocCk6CiBoPWhhc2hsaWIuc2hhMjU2KCkKIHdpdGggcC5vcGVuKCdyYicpIGFzIGY6CiAgZm9yIGIgaW4gaXRlcihsYW1iZGE6Zi5yZWFkKDEwNDg1NzYpLGInJyk6IGgudXBkYXRlKGIpCiByZXR1cm4gaC5oZXhkaWdlc3QoKQpkaWdlc3Q9c2hhKHNyYykKZm9yIGRzdCBpbiBbUGF0aChyJ0M6XEppbnVzLU1lZGlhXGJhemluby1ndW5sdWstaXB1Y3UtMjAyNjEyMDEubXA0JyksUGF0aChyJ0M6XHByb2plY3RzXGppbnVzLXYxLjEuMFxtYWlsYm94MTEwXHB1Ymxpc2gtcXVldWVcbWVkaWFcYmF6aW5vLWd1bmx1ay1pcHVjdS0yMDI2MTIwMS5tcDQnKV06CiBkc3QucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQogaWYgZHN0LmV4aXN0cygpIGFuZCBzaGEoZHN0KSE9ZGlnZXN0OiByYWlzZSBSdW50aW1lRXJyb3IoJ0Rlc3RpbmF0aW9uIGFscmVhZHkgZXhpc3RzIHdpdGggZGlmZmVyZW50IGNvbnRlbnQnKQogaWYgbm90IGRzdC5leGlzdHMoKTogc2h1dGlsLmNvcHkyKHNyYyxkc3QpCiBwcmludCgnQ09QWScsZHN0LCdTSVpFJyxkc3Quc3RhdCgpLnN0X3NpemUsJ01BVENIJyxzaGEoZHN0KT09ZGlnZXN0KQpwcmludCgnU0hBMjU2JyxkaWdlc3QpCmY9c2h1dGlsLndoaWNoKCdmZnByb2JlJykKaWYgZjoKIHI9c3VicHJvY2Vzcy5ydW4oW2YsJy12JywnZXJyb3InLCctc2hvd19lbnRyaWVzJywnZm9ybWF0PWR1cmF0aW9uOnN0cmVhbT1jb2RlY190eXBlLHdpZHRoLGhlaWdodCcsJy1vZicsJ2pzb24nLHN0cihzcmMpXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTQwKTsgcHJpbnQoJ1BST0JFJyxyLnJldHVybmNvZGUsci5zdGRvdXQsci5zdGRlcnJbOjUwMF0pOyBhc3NlcnQgci5yZXR1cm5jb2RlPT0wCg==').decode())\nMATCHES 1 ['SnapInsta.to_AQOJmjuX_Ij4WvF_n9HwJIRt5Qk_k7HvPFob8xyOUwOIjmFWHiyCHpapOL6XNiwJd7qx0RyGlObChDpyPdndyc0bjN5GWMi2yEhx-tY.mp4']\nCOPY C:\\Jinus-Media\\bazino-gunluk-ipucu-20261201.mp4 SIZE 4577460 MATCH True\nCOPY C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\media\\bazino-gunluk-ipucu-20261201.mp4 SIZE 4577460 MATCH True\nSHA256 9bcc5149f6c98d491bb6dfb336b26067558db9f4caa60b648c6f325f65b4e539\nPROBE 0 {\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_type\": \"video\",\n            \"width\": 720,\n            \"height\": 1280,\n            \"side_data_list\": [\n                {\n\n                }\n            ]\n        },\n        {\n            \"codec_type\": \"audio\"\n        }\n    ],\n    \"format\": {\n        \"duration\": \"21.313061\"\n    }\n}\n \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-103430.log",
+    "duration_ms": 5442,
+    "success": true
+  }
+}
