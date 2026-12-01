@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gtr-queue-media-001",
+  "replyTo": "task-20261201-gtr-queue-media-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T08:18:11.802274+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliLHNodXRpbApzcmM9UGF0aChyJ0M6XEppbnVzLU1lZGlhXGFyZW5hLWU4NGQ0MmU0LWd0ci10dXJraXNoLWhvb2subXA0Jyk7IGRzdD1QYXRoKHInQzpccHJvamVjdHNcamludXMtdjEuMS4wXG1haWxib3gxMTBccHVibGlzaC1xdWV1ZVxtZWRpYVxhcmVuYS1lODRkNDJlNC1ndHItdHVya2lzaC1ob29rLm1wNCcpOyBhc3NlcnQgc3JjLmlzX2ZpbGUoKQpkZWYgc2hhKHApOgogaD1oYXNobGliLnNoYTI1NigpCiB3aXRoIHAub3BlbigncmInKSBhcyBmOgogIGZvciBiIGluIGl0ZXIobGFtYmRhOmYucmVhZCgxMDQ4NTc2KSxiJycpOiBoLnVwZGF0ZShiKQogcmV0dXJuIGguaGV4ZGlnZXN0KCkKaD1zaGEoc3JjKTsgYXNzZXJ0IGg9PSc0MWMzOWY0ZWYwNDQxZTYwZjQwODFkMmM0ZDIyYTUzNmFhNTUyNDJkYmZlNTgyMjVjOWM5ZjMxZWY2Yjc3YmFhJzsgZHN0LnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKaWYgZHN0LmV4aXN0cygpIGFuZCBzaGEoZHN0KSE9aDogcmFpc2UgUnVudGltZUVycm9yKCdEZXN0aW5hdGlvbiBleGlzdHMgd2l0aCBkaWZmZXJlbnQgY29udGVudCcpCmlmIG5vdCBkc3QuZXhpc3RzKCk6IHNodXRpbC5jb3B5MihzcmMsZHN0KQpwcmludCgnUVVFVUUgTUVESUEnLHN0cihkc3QpLCdTSVpFJyxkc3Quc3RhdCgpLnN0X3NpemUsJ1NIQTI1Nicsc2hhKGRzdCksJ01BVENIJyxzaGEoZHN0KT09aCkK').decode())\nQUEUE MEDIA C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\media\\arena-e84d42e4-gtr-turkish-hook.mp4 SIZE 41526625 SHA256 41c39f4ef0441e60f4081d2c4d22a536aa55242dbfe58225c9c9f31ef6b77baa MATCH True\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-114811.log",
+    "duration_ms": 32831,
+    "success": true
+  }
+}
