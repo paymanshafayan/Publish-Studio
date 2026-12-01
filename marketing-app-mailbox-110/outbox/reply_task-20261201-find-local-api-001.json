@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-find-local-api-001",
+  "replyTo": "task-20261201-find-local-api-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:09:34.853779+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKcj1zdWJwcm9jZXNzLnJ1bihbJ25ldHN0YXQnLCctYW5vJywnLXAnLCd0Y3AnXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSkKcHJpbnQoJ1xuJy5qb2luKHggZm9yIHggaW4gci5zdGRvdXQuc3BsaXRsaW5lcygpIGlmICdMSVNURU5JTkcnIGluIHggYW5kICgnMTI3LjAuMC4xOicgaW4geCBvciAnMC4wLjAuMDonIGluIHgpKSkK').decode())\n  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1084\n  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4\n  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       4632\n  TCP    0.0.0.0:5357           0.0.0.0:0              LISTENING       4\n  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       976\n  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       824\n  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       1612\n  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       1472\n  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING       2016\n  TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING       948\n  TCP    127.0.0.1:1001         0.0.0.0:0              LISTENING       4\n  TCP    127.0.0.1:8766         0.0.0.0:0              LISTENING       10784\n  TCP    127.0.0.1:9335         0.0.0.0:0              LISTENING       10056\n  TCP    127.0.0.1:9990         0.0.0.0:0              LISTENING       3508\n  TCP    127.0.0.1:10808        0.0.0.0:0              LISTENING       7816\n  TCP    127.0.0.1:20000        0.0.0.0:0              LISTENING       3560\n  TCP    127.0.0.1:28894        0.0.0.0:0              LISTENING       8256\n  TCP    127.0.0.1:49696        0.0.0.0:0              LISTENING       5800\n  TCP    192.168.43.30:139      0.0.0.0:0              LISTENING       4\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-093934.log",
+    "duration_ms": 1533,
+    "success": true
+  }
+}
