@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-find-voicestudio-001",
+  "replyTo": "task-20261201-find-voicestudio-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T07:51:03.778531+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBvcyxzdWJwcm9jZXNzCmZvciByb290IGluIFtQYXRoKHInQzpccHJvamVjdHNcamludXMtdjEuMS4wJyksUGF0aChyJ0M6XHByb2plY3RzXEFudGlncmF2aXR5IEJhemlubycpLFBhdGgocidDOlxKaW51cy1TYW5kYm94JyksUGF0aChyJ0M6XEppbnVzLU1lZGlhJyldOgogcHJpbnQoJ1JPT1QnLHJvb3QpCiBjb3VudD0wCiBmb3IgZCxkaXJzLGZpbGVzIGluIG9zLndhbGsocm9vdCk6CiAgZGlyc1s6XT1beCBmb3IgeCBpbiBkaXJzIGlmIHgubG93ZXIoKSBub3QgaW4gKCcuZ2l0Jywnbm9kZV9tb2R1bGVzJywnX19weWNhY2hlX18nLCcuY2FjaGUnKV0KICBmb3IgeCBpbiBkaXJzK2ZpbGVzOgogICBpZiAndm9pY2VzdHVkaW8nIGluIHgubG93ZXIoKSBvciAnb21uaXZvaWNlJyBpbiB4Lmxvd2VyKCk6CiAgICBwcmludCgnRk9VTkQnLHN0cihQYXRoKGQpL3gpKTsgY291bnQrPTEKICBpZiBjb3VudD49MjU6IGJyZWFrCnI9c3VicHJvY2Vzcy5ydW4oWyd0YXNrbGlzdCcsJy9GTycsJ0NTVicsJy9OSCddLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLHRpbWVvdXQ9MjApOyBwcmludCgnUFJPQ0VTU0VTJywgJ1xuJy5qb2luKHggZm9yIHggaW4gci5zdGRvdXQuc3BsaXRsaW5lcygpIGlmICd2b2ljZXN0dWRpbycgaW4geC5sb3dlcigpIG9yICdvbW5pdm9pY2UnIGluIHgubG93ZXIoKSkgb3IgJ25vbmUnKQo=').decode())\nROOT C:\\projects\\jinus-v1.1.0\nROOT C:\\projects\\Antigravity Bazino\nROOT C:\\Jinus-Sandbox\nROOT C:\\Jinus-Media\nPROCESSES none\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-112103.log",
+    "duration_ms": 726713,
+    "success": true
+  }
+}
