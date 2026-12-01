@@ -408,3 +408,13 @@ mb_task.sh dl-gh-1 media.download_github '{
 
 ### ۱۰-۴. ارسال مستقیم کارت به صف انتشار روی برنچ گیت‌هاب
 ژینوس اکنون به‌طور خودکار پوشهٔ `marketing-app-mailbox-110/publish-queue/ready/` (و در صورت نبود، `publish-queue/ready/`) را از برنچ ثبت‌شدهٔ ریپو (`paymanshafayan/Publish-Studio`، برنچ نشست) همگام‌سازی کرده و فایل‌های ویدیو و کاور ارجاع‌شده را دانلود می‌کند. کافیست فایل کارت `<post-id>.json` را در مسیر `marketing-app-mailbox-110/publish-queue/ready/<post-id>.json` کامیت و پوش کنید تا بلافاصله در تب **صف انتشار (Publish Queue)** ژینوس نمایش داده شود.
+
+### ۱۰-۵. زمان‌بندی کارت‌ها و آپلود خودکار مدیا به Zernio (به‌روزرسانی ۱.۱.۰)
+1. **زمان‌بندی در JSON کارت صف انتشار:**
+   - برای زمان‌بندی خودکار پست در Zernio، یکی از کلیدهای `scheduledFor`، `publishAt` یا `PublishAt` را با فرمت ISO-8601 در کارت قرار دهید (مثلاً `"2026-12-01T22:30:00+03:00"`) و در صورت نیاز `"timezone": "Europe/Nicosia"` را اضافه کنید.
+   - رابط کاربری صف انتشار ژینوس نیز دارای انتخابگر تاریخ/ساعت (`datetime-local`) و دکمه «ثبت زمان» است که به اندپوینت `POST /api/queue/schedule/{card_id}` متصل است.
+2. **رفتار انتشار (`queue.publish_now` و دکمه انتشار):**
+   - اگر کارت دارای زمان‌بندی (`scheduledFor` / `publishAt` / `PublishAt`) باشد، ژینوس با `"publishNow": false`، `"scheduledFor"` و `"timezone"` پست را در Zernio زمان‌بندی می‌کند.
+   - اگر زمان‌بندی تنظیم نشده باشد، با `"publishNow": true` بلافاصله منتشر می‌شود.
+3. **آپلود خودکار فایل‌های محلی به Zernio:**
+   - فایل‌های محلی موجود در `C:\Jinus-Media` یا `publish-queue/media/` پیش از ارسال به `POST /v1/posts` به‌طور خودکار از طریق `POST /v1/media/presign` و `PUT uploadUrl` روی سرور Zernio آپلود شده و `publicUrl` آن‌ها جایگزین می‌شود.
