@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gta6-media-inspect-001",
+  "replyTo": "task-20261201-gta6-media-inspect-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:14:10.584291+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnA9UGF0aChyJ0M6XHByb2plY3RzXEFudGlncmF2aXR5IEJhemlub1xQdWJsaXNoLVN0dWRpb1xSZWFkeS1NZWRpYVxyZWVsLWd0YTYtbm92MTgtZGlzYXBwZWFyYW5jZScpCnByaW50KCdFWElTVFMnLHAuZXhpc3RzKCkpCmZvciBmIGluIHAucmdsb2IoJyonKToKIGlmIGYuaXNfZmlsZSgpOgogIHByaW50KCdGSUxFJyxzdHIoZi5yZWxhdGl2ZV90byhwKSksJ1NJWkUnLGYuc3RhdCgpLnN0X3NpemUpCiAgaWYgZi5zdWZmaXgubG93ZXIoKSBpbiAoJy5qc29uJywnLnR4dCcsJy5tZCcsJy5zcnQnLCcudnR0JykgYW5kIGYuc3RhdCgpLnN0X3NpemU8MTAwMDAwOgogICBwcmludCgnQ09OVEVOVCcsZi5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04LXNpZycsZXJyb3JzPSdyZXBsYWNlJylbOjE1MDAwXSkK').decode())\nEXISTS True\nFILE caption.txt SIZE 1227\nCONTENT 18 Kasım 2026 saat 23:59:57'de bütün erkekler aynı anda nereye kayboldu? 👀🎮\n\nSokakta yürürken, restoranda yemek yerken saat tam 23:59:57'yi vurduğunda herkes bir anda ortadan kayboldu... Çünkü geri sayım BAZINO Gaming Lounge koltuklarında çoktan başlamıştı: Three, two, one! 🔥\n\nGece yarısı efsane başladığında koltuğun hazır olsun istiyorsan yorumlara \"BAZINO\" yaz, yerini şimdiden ayırt! 👇\n\n---\n🇮🇷 ۱۸ نوامبر ۲۰۲۶ ساعت ۲۳:۵۹:۵۷ همه مردها ناگهان کجا غیبشان زد؟ درست ۳ ثانیه قبل از نیمه‌شب، خیابان‌ها و رستوران‌ها خالی شد چون شمارش معکوس روی مبل‌های گیم‌نت بازی نو (BAZINO) در فاماگوستا شروع شده بود! برای رزرو صندلی VIP خودت کلمه \"BAZINO\" را کامنت کن.\n\n🇬🇧 Where did every guy vanish on 18 November 2026 at 23:59:57? Straight onto the sofas at BAZINO Gaming Lounge in Famagusta for the final 3-second launch countdown! Comment \"BAZINO\" to book your spot.\n\nGazimağusa PS5 oyun salonu, Kıbrıs GTA 6 gece yarısı lansmanı, Famagusta gaming lounge\n\n#bazino #gta6 #gazimagusa\n\nFILE metadata.json SIZE 1257\nCONTENT {\n  \"id\": \"reel-gta6-nov18-disappearance\",\n  \"title\": \"18 November 2026 23:59:57 — Where Did All the Men Vanish? (BAZINO GTA 6 Launch Countdown)\",\n  \"video_file\": \"reel-gta6-nov18-disappearance.mp4\",\n  \"caption_file\": \"caption.txt\",\n  \"resolution\": \"1080x1920\",\n  \"aspect_ratio\": \"9:16\",\n  \"duration_seconds\": 30.0,\n  \"languages\": [\n    \"tr\",\n    \"fa\",\n    \"en\"\n  ],\n  \"primary_language\": \"tr\",\n  \"timezone\": \"+03:00\",\n  \"cta_keyword\": \"BAZINO\",\n  \"target_platforms\": [\n    \"instagram\",\n    \"youtube_shorts\",\n    \"tiktok\",\n    \"facebook\",\n    \"telegram\",\n    \"whatsapp\"\n  ],\n  \"scenes\": [\n    {\n      \"scene\": 1,\n      \"source\": \"C:\\\\Jinus-Media\\\\flow_scene1_1080p.mp4\",\n      \"duration\": 10.0,\n      \"timer\": \"23:59:53 -> 23:59:57 (vanish at 4.0s) -> 00:00:02\"\n    },\n    {\n      \"scene\": 2,\n      \"source\": \"C:\\\\Jinus-Media\\\\flow_scene2_1080p.mp4\",\n      \"duration\": 10.0,\n      \"timer\": \"23:59:54 -> 23:59:57 (vanish at 3.0s) -> 00:00:03\"\n    },\n    {\n      \"scene\": 3,\n      \"source\": \"C:\\\\Jinus-Media\\\\flow_scene3_1080p.mp4\",\n      \"duration\": 10.0,\n      \"audio\": \"Fixed single countdown (Three, two, one! finishing at 5.68s before 6.00s TV change) + natural celebration\"\n    }\n  ],\n  \"status\": \"ready\"\n}\nFILE reel-gta6-nov18-disappearance.mp4 SIZE 32392103\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-094410.log",
+    "duration_ms": 1873,
+    "success": true
+  }
+}
