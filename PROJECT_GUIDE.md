@@ -298,3 +298,7 @@ journalctl -u wangp.service -f -n 50
 - **راهنمای کامل فرمت‌ها و زمان‌های اندازه‌گیری‌شده:** [`docs/AGENT_BRIDGE_GUIDE.md`](docs/AGENT_BRIDGE_GUIDE.md)
 - **راهنمای استفاده از ژینوس:** برای استفاده از ژینوس این فایل خوانده شود: [`docs/JINUS-PLAYBOOK.md`](docs/JINUS-PLAYBOOK.md)
 - **پیاده‌سازی:** `rtx5090-api/server/repo_bridge.py` و `repo-bridge.service`
+
+## ۱۱. صدای مرجع مردانه BAZINO
+
+برای نریشن مردانه از صدای جوان، صمیمی و محاوره‌ای انتخاب‌شده توسط مالک استفاده شود؛ لحن آرام و طبیعی باشد. فایل‌های مرجع و محدودیت بازتولید بین نشست‌ها در [`assets/voices/bazino-young-male-tr/README.md`](assets/voices/bazino-young-male-tr/README.md) ثبت شده‌اند. شناسه صدا مختص نشست است و بازتولید عین صدا در نشست دیگر بدون ابزار سازگار تضمین نمی‌شود.
