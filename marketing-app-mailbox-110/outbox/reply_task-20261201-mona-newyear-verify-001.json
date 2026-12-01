@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-mona-newyear-verify-001",
+  "replyTo": "task-20261201-mona-newyear-verify-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:36:50.124858+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGpzb24KYmFzZT0naHR0cDovLzEyNy4wLjAuMTo4NzY2JwpyZXE9dXJsbGliLnJlcXVlc3QuUmVxdWVzdChiYXNlKycvYXBpL3F1ZXVlL3N5bmMnLGRhdGE9Yid7fScsaGVhZGVycz17J0NvbnRlbnQtVHlwZSc6J2FwcGxpY2F0aW9uL2pzb24nfSxtZXRob2Q9J1BPU1QnKQp3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLHRpbWVvdXQ9OTApIGFzIHI6CiBkPWpzb24ubG9hZChyKTsgcHJpbnQoJ1NZTkMnLGQuZ2V0KCdzdWNjZXNzJyksZC5nZXQoJ3N5bmNlZCcpKTsgYT1beCBmb3IgeCBpbiBkLmdldCgncXVldWUnLHt9KS5nZXQoJ2l0ZW1zJyxbXSkgaWYgeC5nZXQoJ2lkJyk9PSdiYXppbm8tbW9uYS15ZW5pLXlpbC0yMDI3J107IHByaW50KCdDQVJEJyxqc29uLmR1bXBzKFt7azp4LmdldChrKSBmb3IgayBpbiAoJ2lkJywnc3RhdGUnLCdDYXB0aW9uJywnSGFzaHRhZ3MnLCdzY2hlZHVsZWRGb3InLCd0aW1lem9uZScsJ21lZGlhVXJscycpfSBmb3IgeCBpbiBhXSxlbnN1cmVfYXNjaWk9RmFsc2UpKTsgYXNzZXJ0IGxlbihhKT09MSBhbmQgYVswXS5nZXQoJ3NjaGVkdWxlZEZvcicpPT0nMjAyNi0xMi0wMVQxODowMDowMCswMjowMCcKcmVxPXVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoYmFzZSsnL3F1ZXVlLW1lZGlhL0JBWklOT19Nb25hXzIwMjcubXA0JyxoZWFkZXJzPXsnUmFuZ2UnOidieXRlcz0wLTMxJ30pCndpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsdGltZW91dD0xMCkgYXMgcjogcHJpbnQoJ01FRElBJyxyLnN0YXR1cyxyLmhlYWRlcnMuZ2V0KCdDb250ZW50LVR5cGUnKSxsZW4oci5yZWFkKDMyKSkpCg==').decode())\nSYNC True 1\nCARD [{\"id\": \"bazino-mona-yeni-yil-2027\", \"state\": \"ready\", \"Caption\": \"Yeni yıla BAZINO ile başlayın! 🎉\\nTatiller, arkadaşlarla BAZINO’da çok daha keyifli! 🎮✨\", \"Hashtags\": \"#YeniYıl #MutluYıllar #Bazino #Gazimağusa #KKTCGaming\", \"scheduledFor\": \"2026-12-01T18:00:00+02:00\", \"timezone\": \"Asia/Famagusta\", \"mediaUrls\": [{\"url\": \"/queue-media/BAZINO_Mona_2027.mp4\", \"previewUrl\": \"/queue-media/BAZINO_Mona_2027.mp4\", \"type\": \"video\", \"transcript\": \"\"}]}]\nMEDIA 206 video/mp4 32\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-100650.log",
+    "duration_ms": 10633,
+    "success": true
+  }
+}
