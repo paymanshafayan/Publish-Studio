@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gta6-resolve-media-001",
+  "replyTo": "task-20261201-gta6-resolve-media-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T06:14:56.777330+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZvciBmbixsbyxoaSBpbiBbKCdtYWlsYm94X21hbmFnZXIucHknLDE0NTUsMTQ4NSksKCdjb25maWcucHknLDEsMjEwKV06CiBhPShQYXRoKHInQzpccHJvamVjdHNcamludXMtdjEuMS4wXHNlcnZlcicpL2ZuKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04Jykuc3BsaXRsaW5lcygpCiBwcmludCgnRklMRScsZm4pCiBmb3IgaSBpbiByYW5nZShsby0xLG1pbihoaSxsZW4oYSkpKToKICBpZiBmbiE9J2NvbmZpZy5weScgb3IgYW55KGsgaW4gYVtpXSBmb3IgayBpbiAoJ1FVRVVFX01FRElBX0RJUicsJ1BVQkxJU0hfUVVFVUVfRElSJywnTUVESUFfRElSJywnTUFJTEJPWF9ESVInKSk6IHByaW50KHN0cihpKzEpKyc6ICcrYVtpXSkK').decode())\nFILE mailbox_manager.py\n1455:     def _resolve_local_media_path(self, item: Dict[str, Any]) -> Optional[Path]:\n1456:         from config import MEDIA_DIR\n1457:         for key in (\"localPath\", \"filePath\", \"path\", \"url\", \"previewUrl\"):\n1458:             val = str(item.get(key) or \"\").strip()\n1459:             if not val:\n1460:                 continue\n1461:             if val.startswith(\"/queue-media/\"):\n1462:                 cand = QUEUE_MEDIA_DIR / val[len(\"/queue-media/\"):].lstrip(\"/\")\n1463:                 if cand.is_file():\n1464:                     return cand\n1465:             elif val.startswith(\"/media/\"):\n1466:                 cand = MEDIA_DIR / val[len(\"/media/\"):].lstrip(\"/\")\n1467:                 if cand.is_file():\n1468:                     return cand\n1469:             elif not val.startswith(\"http://\") and not val.startswith(\"https://\"):\n1470:                 p = Path(val)\n1471:                 if p.is_file():\n1472:                     return p\n1473:                 for base in (QUEUE_MEDIA_DIR, MEDIA_DIR):\n1474:                     cand = base / p.name\n1475:                     if cand.is_file():\n1476:                         return cand\n1477:         return None\n1478: \n1479:     async def _upload_local_media_to_zernio(self, client: httpx.AsyncClient, file_path: Path, media_type: str) -> str:\n1480:         import mimetypes\n1481:         mime, _ = mimetypes.guess_type(str(file_path))\n1482:         if not mime:\n1483:             ext = file_path.suffix.lower()\n1484:             if ext in (\".mp4\", \".mov\", \".webm\", \".mkv\"):\n1485:                 mime = \"video/mp4\"\nFILE config.py\n55: MAILBOX_DIR = Path(os.environ.get(\"JINUS_MAILBOX_DIR\") or (PROJECT_ROOT / \"mailbox110\"))  # 1.1.0: own local mailbox (set by Electron)\n56: PUBLISH_QUEUE_DIR = MAILBOX_DIR / \"publish-queue\"\n57: READY_QUEUE_DIR = PUBLISH_QUEUE_DIR / \"ready\"\n58: QUEUE_MEDIA_DIR = PUBLISH_QUEUE_DIR / \"media\"\n61: MEDIA_DIR = Path(r\"C:\\Jinus-Media\")\n62: MEDIA_DIR.mkdir(parents=True, exist_ok=True)\n67: # Aliased to MEDIA_DIR to guarantee 100% no files ever hit Downloads\n68: DOWNLOADS_DIR = MEDIA_DIR\n70: for _d in [READY_QUEUE_DIR, QUEUE_MEDIA_DIR, MEDIA_DIR, SANDBOX_DIR] + [PUBLISH_QUEUE_DIR / s for s in QUEUE_STATE_DIRS]:\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-094456.log",
+    "duration_ms": 1491,
+    "success": true
+  }
+}
