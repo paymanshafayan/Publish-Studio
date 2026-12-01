@@ -1,0 +1,54 @@
+{
+  "v": 1,
+  "id": "task-20261201-family-dialogue-tr-001",
+  "replyTo": "task-20261201-family-dialogue-tr-001",
+  "cmd": "media.words",
+  "ok": true,
+  "at": "2026-12-01T08:28:56.291578+00:00",
+  "result": {
+    "success": true,
+    "video_path": "C:\\Jinus-Sandbox\\arena-family-dialogue-crop.mp4",
+    "text": "Alışverişe gidiyorum. Alışverişe gidiyorum. Filli boksır mı?",
+    "language": "Turkish",
+    "duration": 18.013313024,
+    "words": [
+      {
+        "word": "Alışverişe",
+        "start": 0.0,
+        "end": 5.24
+      },
+      {
+        "word": "gidiyorum.",
+        "start": 5.24,
+        "end": 6.12
+      },
+      {
+        "word": "Alışverişe",
+        "start": 5.14,
+        "end": 5.24
+      },
+      {
+        "word": "gidiyorum.",
+        "start": 5.24,
+        "end": 5.82
+      },
+      {
+        "word": "Filli",
+        "start": 14.1,
+        "end": 14.46
+      },
+      {
+        "word": "boksır",
+        "start": 14.46,
+        "end": 14.9
+      },
+      {
+        "word": "mı?",
+        "start": 14.9,
+        "end": 15.52
+      }
+    ],
+    "duration_ms": 3736,
+    "ok": true
+  }
+}
