@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-family-ref-inspect-001",
+  "replyTo": "task-20261201-family-ref-inspect-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T08:23:08.700731+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliLHNodXRpbCxzdWJwcm9jZXNzCnJvb3Q9UGF0aChyJ0M6XFVzZXJzXHBheW1hblxEb3dubG9hZHMnKTsgbWF0Y2hlcz1saXN0KHJvb3QuZ2xvYignKkFRTVFvXzhFaVFlWXJBQ05FMFdtVUl2UklSSkplVm90Qzg5ZFN2bDZ0TGdzd0xacTBOeU4xV1hOaHJuYWdBTjAzWTBTRFhkLTJTMUtqY0tKQ1pjSmhmM0VGZndOLU1ocXNIZThTQWMubXA0JykpOyBwcmludCgnTUFUQ0hFUycsbGVuKG1hdGNoZXMpLFt4Lm5hbWUgZm9yIHggaW4gbWF0Y2hlc10pOyBhc3NlcnQgbGVuKG1hdGNoZXMpPT0xCnNyYz1tYXRjaGVzWzBdOyBkc3Q9UGF0aChyJ0M6XEppbnVzLU1lZGlhXGFyZW5hLWU4NGQ0MmU0LWZhbWlseS1yZWZlcmVuY2UubXA0JykKZGVmIHNoYShwKToKIGg9aGFzaGxpYi5zaGEyNTYoKQogd2l0aCBwLm9wZW4oJ3JiJykgYXMgZjoKICBmb3IgYiBpbiBpdGVyKGxhbWJkYTpmLnJlYWQoMTA0ODU3NiksYicnKTogaC51cGRhdGUoYikKIHJldHVybiBoLmhleGRpZ2VzdCgpCmg9c2hhKHNyYykKaWYgZHN0LmV4aXN0cygpIGFuZCBzaGEoZHN0KSE9aDogcmFpc2UgUnVudGltZUVycm9yKCdEZXN0aW5hdGlvbiBkaWZmZXJzLCByZWZ1c2luZyBvdmVyd3JpdGUnKQppZiBub3QgZHN0LmV4aXN0cygpOiBzaHV0aWwuY29weTIoc3JjLGRzdCkKcHJpbnQoJ0NPUFknLGRzdCwnU0laRScsZHN0LnN0YXQoKS5zdF9zaXplLCdTSEEyNTYnLHNoYShkc3QpLCdNQVRDSCcsc2hhKGRzdCk9PWgpCnI9c3VicHJvY2Vzcy5ydW4oWydmZnByb2JlJywnLXYnLCdlcnJvcicsJy1zaG93X2VudHJpZXMnLCdmb3JtYXQ9ZHVyYXRpb246c3RyZWFtPWNvZGVjX3R5cGUsd2lkdGgsaGVpZ2h0LGNvZGVjX25hbWUnLCctb2YnLCdqc29uJyxzdHIoZHN0KV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0zMCk7IHByaW50KCdQUk9CRScsci5yZXR1cm5jb2RlLHIuc3Rkb3V0KTsgYXNzZXJ0IHIucmV0dXJuY29kZT09MAo=').decode())\nMATCHES 1 ['SnapInsta.to_AQMQo_8EiQeYrACNE0WmUIvRIRJJeVotC89dSvl6tLgswLZq0NyN1WXNhrnagAN03Y0SDXd-2S1KjcKJCZcJhf3EFfwN-MhqsHe8SAc.mp4']\nCOPY C:\\Jinus-Media\\arena-e84d42e4-family-reference.mp4 SIZE 3698744 SHA256 41f67e59b544d2978d48176cd7f5626ca3a0674c5b86d0b3f90281a8782a21ea MATCH True\nPROBE 0 {\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"h264\",\n            \"codec_type\": \"video\",\n            \"width\": 720,\n            \"height\": 1280\n        },\n        {\n            \"codec_name\": \"aac\",\n            \"codec_type\": \"audio\"\n        }\n    ],\n    \"format\": {\n        \"duration\": \"29.118708\"\n    }\n}\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-115308.log",
+    "duration_ms": 8136,
+    "success": true
+  }
+}
