@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "id": "task-20261201-newyear-accounts-001",
+  "replyTo": "task-20261201-newyear-accounts-001",
+  "cmd": "zernio.accounts",
+  "ok": false,
+  "at": "2026-12-01T06:42:08.523227+00:00",
+  "result": {
+    "ok": false,
+    "status_code": 402,
+    "error": "{\"error\":\"Account paused: payment required\",\"code\":\"PAYMENT_REQUIRED\",\"billingUrl\":\"https://zernio.com/dashboard/billing\"}",
+    "duration_ms": 1511,
+    "success": false
+  }
+}
