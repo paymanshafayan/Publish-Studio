@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-voice-reference-inspect-001",
+  "replyTo": "task-20261201-voice-reference-inspect-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T07:25:07.815759+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzaHV0aWwsc3VicHJvY2VzcyxpbXBvcnRsaWIudXRpbApwPVBhdGgocidDOlxVc2Vyc1xwYXltYW5cRG93bmxvYWRzXGlnZXhwb3J0LURTRG5VSzlqSXZwLm1wMycpOyBwcmludCgnUkVGRVJFTkNFJyxwLmV4aXN0cygpLHAuc3RhdCgpLnN0X3NpemUgaWYgcC5leGlzdHMoKSBlbHNlIE5vbmUpCmY9c2h1dGlsLndoaWNoKCdmZnByb2JlJykKaWYgcC5leGlzdHMoKSBhbmQgZjoKIHI9c3VicHJvY2Vzcy5ydW4oW2YsJy12JywnZXJyb3InLCctc2hvd19lbnRyaWVzJywnZm9ybWF0PWR1cmF0aW9uOnN0cmVhbT1jb2RlY19uYW1lLHNhbXBsZV9yYXRlLGNoYW5uZWxzJywnLW9mJywnanNvbicsc3RyKHApXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTMwKTsgcHJpbnQoJ1BST0JFJyxyLnJldHVybmNvZGUsci5zdGRvdXQpCmZvciBtIGluIFsnVFRTJywnY2hhdHRlcmJveCcsJ2Y1X3R0cycsJ2Zhc3Rlcl93aGlzcGVyJywndG9yY2gnLCd0cmFuc2Zvcm1lcnMnLCdlZGdlX3R0cycsJ3F3ZW5fdHRzJ106CiB0cnk6IHByaW50KCdNT0RVTEUnLG0saW1wb3J0bGliLnV0aWwuZmluZF9zcGVjKG0pIGlzIG5vdCBOb25lKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludCgnTU9EVUxFJyxtLCdlcnJvcicsc3RyKGUpWzoxMDBdKQo=').decode())\nREFERENCE True 1648013\nPROBE 0 {\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"mp3\",\n            \"sample_rate\": \"44100\",\n            \"channels\": 2\n        }\n    ],\n    \"format\": {\n        \"duration\": \"103.000813\"\n    }\n}\n\nMODULE TTS False\nMODULE chatterbox False\nMODULE f5_tts False\nMODULE faster_whisper False\nMODULE torch False\nMODULE transformers False\nMODULE edge_tts True\nMODULE qwen_tts False\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-105507.log",
+    "duration_ms": 15000,
+    "success": true
+  }
+}
