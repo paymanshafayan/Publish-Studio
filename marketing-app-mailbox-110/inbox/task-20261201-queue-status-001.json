@@ -1,1 +1,0 @@
-{"v":1,"id":"task-20261201-queue-status-001","from":"8b09:3f77:54b1:b844","cmd":"queue.list","args":{"state":"ready"},"sig":"Ui0xMGQE/7aBX0mK/i7nA7kyDDzAyChWYQSk+MCwSqikB6j2ttMlzbP0MLtIFMpc2txJaP4ELBXhrnie96BB7A==","note":"Read current queue order and cards"}
