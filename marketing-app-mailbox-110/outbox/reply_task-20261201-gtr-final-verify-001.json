@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261201-gtr-final-verify-001",
+  "replyTo": "task-20261201-gtr-final-verify-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-01T08:03:45.831024+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzLGhhc2hsaWIsanNvbgpwPVBhdGgocidDOlxKaW51cy1NZWRpYVxhcmVuYS1lODRkNDJlNC1ndHItdHVya2lzaC1jbGVhbl9rYXJhb2tlX2FudG9uX3RyXzIwMTgubXA0Jyk7IGFzc2VydCBwLmlzX2ZpbGUoKQpyPXN1YnByb2Nlc3MucnVuKFsnZmZwcm9iZScsJy12JywnZXJyb3InLCctc2hvd19lbnRyaWVzJywnZm9ybWF0PWR1cmF0aW9uOnN0cmVhbT1jb2RlY190eXBlLHdpZHRoLGhlaWdodCcsJy1vZicsJ2pzb24nLHN0cihwKV0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUsdGltZW91dD0zMCk7IHByaW50KCdQUk9CRScsci5yZXR1cm5jb2RlLHIuc3Rkb3V0KTsgYXNzZXJ0IHIucmV0dXJuY29kZT09MApyPXN1YnByb2Nlc3MucnVuKFsnZmZtcGVnJywnLXYnLCdlcnJvcicsJy1pJyxzdHIocCksJy1mJywnbnVsbCcsJy0nXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PTE4MCk7IHByaW50KCdERUNPREUnLHIucmV0dXJuY29kZSwnRVJST1JTJyxyLnN0ZGVyclstMjAwMDpdKTsgYXNzZXJ0IHIucmV0dXJuY29kZT09MApoPWhhc2hsaWIuc2hhMjU2KCkKd2l0aCBwLm9wZW4oJ3JiJykgYXMgZjoKIGZvciBiIGluIGl0ZXIobGFtYmRhOmYucmVhZCgxMDQ4NTc2KSxiJycpOiBoLnVwZGF0ZShiKQpwcmludCgnRklMRScsc3RyKHApLCdTSVpFJyxwLnN0YXQoKS5zdF9zaXplLCdTSEEyNTYnLGguaGV4ZGlnZXN0KCkpCg==').decode())\nPROBE 0 {\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_type\": \"video\",\n            \"width\": 1080,\n            \"height\": 1920\n        },\n        {\n            \"codec_type\": \"audio\"\n        }\n    ],\n    \"format\": {\n        \"duration\": \"62.458000\"\n    }\n}\n\nDECODE 0 ERRORS \nFILE C:\\Jinus-Media\\arena-e84d42e4-gtr-turkish-clean_karaoke_anton_tr_2018.mp4 SIZE 47272366 SHA256 8e0ae09f13a1ecd68cf9575f01962d2ad8598d341bae7e4eb3ee964a9c94831b\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261201-113345.log",
+    "duration_ms": 49896,
+    "success": true
+  }
+}
