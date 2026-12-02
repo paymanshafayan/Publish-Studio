@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-v6struct-001",
+  "replyTo": "task-20261202-v6struct-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:58:49.844102+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNoVjTELwjAQRvf+imxJIG23IoVObq6O4hBzaTmJdzG5iv570+l78B58+MpcRD0rUwfLMUNiD4ZzJKPP83hB2mt/9QQP/o6fqd8Kv4cj1C5SYEDaFr3LetLWdrkgiZFfjgasUwmrNLjN013hqrAiVfEUmnWAQayKqUaV2hdY+wdw8C+w')).decode())\n<class 'dict'> ['success', 'video_path', 'text', 'language', 'duration', 'words']\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-182849.log",
+    "duration_ms": 1529,
+    "success": true
+  }
+}
