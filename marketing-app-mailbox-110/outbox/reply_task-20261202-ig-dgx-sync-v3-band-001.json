@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-band-001",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-band-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:16:02.880071+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNptUD1vgzAQ3fkV3gySATtKmhSJLt26thtClQE7sRRs62zSoir/vWcqtUsH37179873YWbvIJKwDB7cqELIJqXJIO2Ua7ayCxvAnC+x3XFeNBmB9k9ZwWLzjmo9e3WmjJY3NArAQQpCQCsqnrChTKPTIGcVmiQTm14jT0dwvhX8xJuvy71Bu95ZGOVVtbtj4up6f2fawSxjewa5pkospCA/bmZSDqE3XjWC9myUPi6g3t0S/RLbN1hUUYU4YYyzK8xZXHXOBcEPyUCMJUAM7vv0s2aRJV4nvqPPTf1i7BLKV7zG4D7rqEIsJS4++z12/T8/XpW0m6LHe3kwNua6Cv5qYk5rWnSl6FmXr+z3xum0xTbQmhrnD5yzU3oHzh7Ri/1mMBKHhA4JJZE4YmVfZN+Pd4rU')).decode())\ntest-ass.mp4 [(600, 956), (800, 1154), (850, 1496), (900, 1323), (1400, 411), (1450, 415), (1500, 166), (1550, 0), (1600, 0), (1700, 0)]\ntest-clean.mp4 [(600, 0), (800, 0), (850, 0), (900, 0), (1400, 0), (1450, 0), (1500, 0), (1550, 0), (1600, 0), (1700, 0)]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-144602.log",
+    "duration_ms": 4202,
+    "success": true
+  }
+}
