@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-inspect-002",
+  "replyTo": "task-20261202-groq-inspect-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T13:55:23.772122+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNplkM1OwzAQhO95Ct8c08RJgQNEyoGfSoBaLuVQUUJl4k1wlThm7YYW9eFxadVDOe1q9c2OZlRrOnQEIepsYHJ6lyUGuyWUziZLpVc27od8yNPEAvaAfpQIzi6aTkhAbjY0cHlnQIcmAl12Uuk6pytXXVHGEYQMWWBQaRfS8eiZRo0nHWNB1SFpidLemVdKS+UAQ6TvoYSKbMtGWEu285v4dVEMyFnOaOQij05YRvbv3Lzl1gl0IcuO2+A6Lbg1jfJ2b5qyeVrsraqd1XyX7ukv1ASkEonSXlejaBf39exrLDa39mHIW3NJo1NUIGgRqzqW9TpGMEIhyLhsQOi4Pz/VTIWWH906OfB2o8u4v+DfoqdFFhwS0NHscfoypVHlu+dGuE8Oa2WdDSt2vNS+bPUD/kRURf5xBBoLJGXBLyOalu8=')).decode())\nLEN 18434\nclass DATA_BLOB(ctypes.Structure):\nLOCAL_APP_DATA = os.environ.get(\"LOCALAPPDATA\", \"\")\nVAULT_DIR = Path(os.environ.get(\"JINUS_VAULT_DIR\") or (Path(LOCAL_APP_DATA) / \"JinusV110\")\nSERVER_DIR = Path(__file__).resolve().parent\nDATA_DIR = SERVER_DIR / \"data\"\ndef unprotect_dpapi(cipher_b64: str) -> str:\ndef protect_dpapi(plain_text: str) -> str:\ndef _read_secrets_file(path: Path) -> Dict[str, str]:\ndef _write_secrets_file(path: Path, plain_dict: Dict[str, str]):\ndef load_all_secrets() -> Dict[str, str]:\ndef save_secret(key: str, plain_value: str) -> bool:\ndef get_secret(key: str, default: str = \"\") -> str:\ndef mask_secret(val: str) -> str:\ndef get_settings() -> Dict[str, Any]:\ndef save_settings(settings_dict: Dict[str, Any]) -> Dict[str, Any]:\ndef import_legacy_099(overwrite: bool = True) -> Dict[str, Any]:\ndef get_configurable_services() -> List[Dict[str, Any]]:\nEXISTS C:/Jinus-Media/instagram_DgXqLayBsH1.mp4 True 13926697\nEXISTS C:/Jinus-Media/arena-ig-dgx-repaired-clean-v2.mp4 True 73060695\nEXISTS C:/Jinus-Sandbox/ig-dgx-sync-v3.wav True 4923280\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-172523.log",
+    "duration_ms": 3119,
+    "success": true
+  }
+}
