@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-mix-v4-002",
+  "replyTo": "task-20261202-mix-v4-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:16:51.886946+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp1VVuPozYUfs+vsOYFnBgHyJ2RVxptV9VU03TVjtqHKFo5xCE0wSDbhOTf95jLXJaUB8uc75zv3CHNilwZpMtdofJYaE24UvxGKn4R5F+dS5JxcxwobgSbTgPff0RrpvJS7t3ZjC6D1dBCeJCXhtWWtD5d5+CQjU/9LR6uB99fntbMktFzzvfadTabhzTx9snV25c7L6BZMXkgCNQJmtD5lqDNg77J2NN+h83pjCBZns8fwbAFA5/O++ikQyf3bKcdOqf+R/iQXgGd8Q5e0UXYt563cBjQVR9ddOiChj3qZUc9CenkZzTo8p3M+qaB35lOpzToo7sOnX8qR4vGHbqkqzvU+xaeBTRc9mHRweFbwlsHD16f/vz12yuDzi1mg0OukOSZIIbEpUGpRLbx0QDBw9nGORyyQiQOcbwLHEKpXNmXFI6v0fi3VJba+4vL/S6/jp2RZdrWtukBAV+E+AhIPOMQbZQLEtzAjRjmzTlMwrOwlDyGM6hvqlGvp5Q4RVqIKHAaQ8Ur9j74VJXS5STmhSmV+AEDXcBMv6pSkPgo4lN9xVSbPUC1/e3niceP6EYPKs92NyM0+KxwrVilkqXSuFCmsNmXR3TMi04WtDtkVYsTy/jVdflOuxeMbEkvtpK3TRTNtpigvTjw8mxsyRsLc2TFaejTAFaTx7EFHlEsQaOGLUNqGRSXiXB9Yul9chbSvWEPIsMEQsFNl+yjRcJumzRKRwBu38Qq08zVZeZehpf3sEAZjy3JECKYvSlDx0D/izm+09adiuMRu8tRRzxiwDRonf3QhRDxkblgNAaw8VDPgjRInLWw34vGZcKaORzb3N5tSSC8OVAnLEulm5DpW82yK3Otbq/KeJhg66MpT+umG8Ls+sWny1WEkiGzl3F2bXqW6/aTaLruytplw0LWHmjge92QOEIwTRvAR+l2ZOu+HSYNqbLT4Xx9ef7ukHqrHJh8Q5yEp9Ihjb+EhDDUGlLuJB+yn2I8KAT/n4GybqNo0RspyNMaQaaradO9E7P3sZXey2Hd5gCRs9PH0F+ef39+7eI6kQmEUzH7X6F5AYXp73z7S6g/opcpBVXY4Gpn16qiWhgZH7mU0BM36ESaZ0WV7s3RDTvRQUGxbBuanR9UtFKpEbVYu5829gj/KFscbxIu5ktiW2ZvC2LjvwzrO8afi7bF1OTNfuPaZXzOtXCh1E3W/zz9jX75Y/2tS3w9tmHU2f8H4LkwFA==')).decode())\nCLIP ig-dgx-dub-1.mp3 t 0.0 gain 0.51 srms 0.147\nCLIP sync-s01.mp3 t 6.5 gain 0.49 srms 0.1536\nCLIP sync-s02.mp3 t 10.6 gain 0.47 srms 0.1594\nCLIP sync-s03.mp3 t 13.5 gain 2.79 srms 0.0269\nCLIP sync-s04.mp3 t 16.05 gain 0.51 srms 0.1473\nCLIP fix-s05a.mp3 t 19.72 gain 0.42 srms 0.177\nCLIP sync-s06.mp3 t 21.9 gain 0.45 srms 0.1679\nCLIP sync-s07.mp3 t 27.2 gain 0.49 srms 0.1524\nCLIP fix-s08a.mp3 t 32.3 gain 2.78 srms 0.027\nCLIP fix-s11.mp3 t 35.2 gain 0.5 srms 0.1498\nCLIP fix-s10a.mp3 t 44.1 gain 2.74 srms 0.0273\nCLIP fix-s10b.mp3 t 46.6 gain 2.83 srms 0.0265\nCLIP fix-s10c.mp3 t 48.92 gain 0.54 srms 0.1392\nCLIP fix-s10d.mp3 t 51.28 gain 0.52 srms 0.1447\nCLIP fix-s10e.mp3 t 52.9 gain 3.19 srms 0.0235\nWAV DONE 55.819\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-174651.log",
+    "duration_ms": 5922,
+    "success": true
+  }
+}
