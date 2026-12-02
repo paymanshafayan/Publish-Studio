@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-ass-test-001",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-ass-test-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:13:32.287871+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVksGO0zAQhu99Ct8cg5Om3V1YBWUl1BsSHFhuoVo5ySRYcpxo7KTN2zN2K1gEguUyGce/PeNvfj1MI3rm5nrCsQHnNlj+XGQ426TiXTdM0HPJ02+6hadaWQsYlp02HtDxo2zU5GeEp3H20+zLLziD9HC+ZOLdhNr6pDKsG5EZpi3DzPmW1JmbjPYJ/2q5YLpjnCnnKJLEMBJz6sZrb8Bd/h2r4u4o/qvLNQQz9gYWMJQD4hg3PIV9SDSFQ7H9oO3s0o/QarVVCFaluk/b/py61TbpcpM2BpTNhuk2HFo6itRsSRRIO0D5qzqjvaBrioU+Rtfn/Zt4cEJwEGrPxqPqlAt5quzzJh6VbevxvPXgfEoXxaKE+dSWv4n4y+jzzwcuMUMgqW3GFmScAdGo0n2e5wVhbaFjrlE26aSX9LRcFBv2V9bLc6Dhwc5j4sUFahc8goTGRQa7H9iohoFy/zYvbu9zSaYYlC97VHFUQYDqtNAUR0onPUGx+7PHxNVF1OR4cmWVrNLNQ7KLPqujz6r1VaiTrK93ImTH4LL6gV4sRJStUaZsDwk1I44bduX1eHj/iROHcGtz1comqqlYuKZ5uCc/3uRELlL7x/zkLsvF5juybx7+')).decode())\n[' .. ass               V->V       Render ASS subtitles onto input video using the libass library.', ' .. subtitles         V->V       Render text subtitles onto input video using the libass library.']\nRC 0 \nSCAN 1.0 [(106, 43), (107, 33), (108, 27), (109, 23), (110, 24), (111, 22), (112, 27), (113, 28), (114, 35), (115, 28), (116, 28), (117, 36), (118, 28), (159, 81), (160, 92), (161, 66), (162, 56), (163, 53), (164, 59), (165, 70), (166, 64), (167, 80), (168, 90), (169, 71), (170, 71), (171, 74), (213, 9), (219, 14), (220, 47), (221, 66)]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-144332.log",
+    "duration_ms": 2650,
+    "success": true
+  }
+}
