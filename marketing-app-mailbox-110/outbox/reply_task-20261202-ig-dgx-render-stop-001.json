@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-render-stop-001",
+  "replyTo": "task-20261202-ig-dgx-render-stop-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:43:18.698971+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnI9c3VicHJvY2Vzcy5ydW4oWyd0YXNra2lsbCcsJy9QSUQnLCc4NTk2JywnL0YnXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSk7cHJpbnQoci5zdGRvdXQsci5zdGRlcnIpO3A9UGF0aCgnQzovSmludXMtU2FuZGJveC9pZy1kZ3gtcmVwYWlyLXJlbmRlci5sb2cnKTtwcmludCgnbG9nIGJ5dGVzJyxwLnN0YXQoKS5zdF9zaXplKTtwLnVubGluayhtaXNzaW5nX29rPVRydWUp').decode())\nSUCCESS: The process with PID 8596 has been terminated.\n \nlog bytes 249926130\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-141318.log",
+    "duration_ms": 2188,
+    "success": true
+  }
+}
