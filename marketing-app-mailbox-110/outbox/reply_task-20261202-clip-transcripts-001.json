@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-clip-transcripts-001",
+  "replyTo": "task-20261202-clip-transcripts-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T15:01:18.039918+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNplkFFPwyAQx9/3KcheaGNb2qnb0qRPZi8+zsdlMbSw7swGCIfpon53Wec06PEAP+5/f46Do9EWiZWvXjp02YvTatIdwLhmM4U+F/2QC9/mVXE0t9Ns6k6qy135B2cx3sZ49407GALd8xjbWDyPcRGJl1FtVUVUxsmyjbGLUcQoR9xOdtqSjoAi4wzqCQmB9nQ5nMM211kVRjtM6B7R1IxVs0VRhlXVy8V8zrgB5tAL0EwKQG0ZWq5cZ6GVdJxy807fQEj9bDjuaU0favYIyrv8iSvR6oHRmy6jB656z3sZBGjpZ4ZwlNpjUy3L9Kcn0djibJn8XhkLCpNg8EEzq70SiSh6GdoV3nIErWhKwlfLbJaOmmsa5YCXFKVp4dCCSdJNXc3K7cVcDp00SFbjFnwId0TW/99drdc0k+kXGd22jA==')).decode())\nig-dgx-dub-1.mp3 | 13.56 | GTA 6'da araçlara nasıl kolayca erişebiliriz? Bunun için K-Kloner adlı bir cihaza ihtiyacımız var. Bu cihazı görev sıras\nsync-s01.mp3 | 4.21 | Bunun için K-Kloner adlı bir cihaza ihtiyacımız var.\nsync-s02.mp3 | 2.81 | Bu cihazı görev sırasında elde ediyorsunuz.\nsync-s03.mp3 | 2.81 | Daha önce Randy için bu aracı almıştınız.\nsync-s04.mp3 | 3.8 | Sonra yeni bir görev geliyor. Buraya gelmeniz gerekiyor.\nfix-s05a.mp3 | 2.22 | Haritayı yakınlaştırıyorum.\nfix-s05b.mp3 | 1.02 | Neresi?\nsync-s06.mp3 | 2.0 | Whistle County, Tambu bölge.\nsync-s07.mp3 | 3.45 | Anahtarsız araçları sadece bu yöntemle alabilirsiniz.\nfix-s08a.mp3 | 1.36 | Arabayı bulduk.\nfix-s11.mp3 | 3.02 | Yöntem şöyle. K cloner'ı kullanıyoruz.\nfix-s10a.mp3 | 0.98 | Araba açıldı.\nfix-s10b.mp3 | 1.61 | İşte bu kadar basit.\nfix-s10c.mp3 | 2.22 | Normalde bu aracı alamazsınız.\nfix-s10d.mp3 | 1.15 | Şimdi kaçın.\nfix-s10e.mp3 | 2.51 | Daha fazla ipucu için sayfayı takip edin.\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-183118.log",
+    "duration_ms": 32673,
+    "success": true
+  }
+}
