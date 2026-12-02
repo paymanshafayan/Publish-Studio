@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-pts-audit-002",
+  "replyTo": "task-20261202-pts-audit-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:43:55.894807+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVUtGq1DAQfd+vyFsbbHa7Xu+CqxVE7gXFq6C+lVKy7WQNtGmYpLX3752kZVdWEMxDmpmcOXNyprq3A3rmxpPFoQHnNi0oZr1LFT9uGC0srpdbHE1aJkpRfIIkS8REGyAOGAIHHTS+dh5B9o4yU8z+HH7VYDxqCDmFsoeCOtRe95FjULQ3bipskSeZqrJGWj8i1MPo7eiLHzhC5mFeTnzrfEs3URx9i7KKRzUgm5k2DLcItpMNpESbJSyhCttpn64PCsvj8zEUb6W1YNpUdYP06cz5BQFzA9YfmZXkSfQBSJMJRZvQSoVWZfLhuPukzejEE7Ra7iSCkUKfRXueBcmQGqEVTQfSiOnltrevSNG/atyzacR0WEr+A6+0kV3EV8srp2IZYgy0YmbwbLoaYFEbnyZfvj5+e//08D3JmOJvWDMYT50gwtqinEr9Yl8J+lTRXx39leYMaQcmnbjY88X9kyR4qjMcRrJzzu45XyqyOBMwYw8oPaQtD2rmd/k23x9eszC0t/F8vxCtwh4/fn4IotbRJbuEl2Jf8T8xjBmCLEIyliiNzlNiKvOKwk6u0d9lugXZ1QFQH3Jl6a9ki+7rq3aHPLsLrC1Ml+vIJW5Bt+SIcB47ias2coZ4aC+Ph1shzdjXS4Pg3aWLroReuW9tz7P1vXd5zonuN4iIIns=')).decode())\nFILE arena-ig-dgx-repaired-clean-v2.mp4\n  n 3348 first 0.0 last 55.783333\n  ideal_last_60fps 55.783 dev -0.0\n  irregular 0 []\n  cum_dev [(0, 0.0), (300, 0.0), (600, 0.0), (900, 0.0), (1200, 0.0), (1500, 0.0), (1800, 0.0), (2100, 0.0), (2400, 0.0), (2700, 0.0), (3000, 0.0), (3300, 0.0)]\nFILE arena-ig-dgx-sync-v6-clean.mp4\n  n 3348 first 0.0 last 55.783333\n  ideal_last_60fps 55.783 dev -0.0\n  irregular 0 []\n  cum_dev [(0, 0.0), (300, 0.0), (600, 0.0), (900, 0.0), (1200, 0.0), (1500, 0.0), (1800, 0.0), (2100, 0.0), (2400, 0.0), (2700, 0.0), (3000, 0.0), (3300, 0.0)]\nFILE arena-ig-dgx-sync-v6-final.mp4\n  n 3348 first 0.0 last 55.783333\n  ideal_last_60fps 55.783 dev -0.0\n  irregular 0 []\n  cum_dev [(0, 0.0), (300, 0.0), (600, 0.0), (900, 0.0), (1200, 0.0), (1500, 0.0), (1800, 0.0), (2100, 0.0), (2400, 0.0), (2700, 0.0), (3000, 0.0), (3300, 0.0)]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-181355.log",
+    "duration_ms": 43877,
+    "success": true
+  }
+}
