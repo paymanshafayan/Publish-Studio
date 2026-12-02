@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-burned-subs-audit-001",
+  "replyTo": "task-20261202-burned-subs-audit-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:45:16.892164+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNptUt9v0zAQfs9fYcSDk+GkSdexEuRJCKkPSGwS7K2qKjc5d0aJbZ2dtgPxv3NuJRAwP/jufP6++2lG7zCyMO08ug5CEApRPYtvwdlMS/6xnX0ydgrlZ+iNmikEq0qzL/v9qQzPtisPb0ttrBqq0S949po1BdOoRihV102oIiTuaOIAzCMEsB0wY1l8AhbhFNlO2Z7l6I6BNYtFXVXNzbJmTrPm3bwussQg5zXJo/yTZIWTzddc69HDngteHugCRIfJMFzo9KZJcu2D/JFYfooOnZdNvazb5qZu6aZ4InRqoAi3dXu9FNrhqKLcUwcSERFwCnwwPThSvfHQNnwjOuXjhLB1U/RTlI84QVGF2JOd6fA9sV1dLzMrB7A5ERSzGT1nVP9BrtQQ4D2LqGyQ601GIZlJHaGHPeS2aDNGR6Mk4NpcEbDNzZumSNrm7OuoE2PesATdJagmCs12d80tdSz9cFZ2d4v6rJPH2VcyBb9Qp3MOXynvwfY5dX8iYWapTWJeCP5wzy84BpQt4w+rFS+K3+hzIbQfHo2NOX/88uH+KxcsVXsmpq8XV9qiqp9GH/5xvDBKsnfw3yzDkztuwUY0EMgOEUGN0tgeTqJzPXTb+OxBhKgwbqMZQfRp64yzCe3SBHvQahqitEfZ0Ea8OD6RdvGvQZJA43PK+Bc9nwPI')).decode())\nTRANS 48\n[[0.1, \"ON\"], [3.4, \"OFF\"], [6.75, \"ON\"], [9.55, \"OFF\"], [9.6, \"ON\"], [12.05, \"OFF\"], [13.6, \"ON\"], [16.05, \"OFF\"], [16.15, \"ON\"], [17.85, \"OFF\"], [18.0, \"ON\"], [19.1, \"OFF\"], [19.9, \"ON\"], [21.9, \"OFF\"], [21.95, \"ON\"], [22.3, \"OFF\"], [22.55, \"ON\"], [23.5, \"OFF\"], [23.6, \"ON\"], [24.6, \"OFF\"], [24.9, \"ON\"], [25.0, \"OFF\"], [25.1, \"ON\"], [25.2, \"OFF\"], [25.3, \"ON\"], [25.4, \"OFF\"], [25.45, \"ON\"], [25.7, \"OFF\"], [27.4, \"ON\"], [30.95, \"OFF\"], [31.25, \"ON\"], [31.4, \"OFF\"], [32.45, \"ON\"], [33.4, \"OFF\"], [35.25, \"ON\"], [36.45, \"OFF\"], [36.55, \"ON\"], [37.85, \"OFF\"], [44.15, \"ON\"], [45.35, \"OFF\"], [46.65, \"ON\"], [48.05, \"OFF\"], [48.15, \"ON\"], [49.85, \"OFF\"], [50.75, \"ON\"], [51.4, \"OFF\"], [53.1, \"ON\"], [55.75, \"OFF\"]]\nindex=0\ncodec_type=video\nstart_time=0.000000\nduration=55.800000\nindex=1\ncodec_type=audio\nstart_time=0.000000\nduration=55.819002\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-181516.log",
+    "duration_ms": 11747,
+    "success": true
+  }
+}
