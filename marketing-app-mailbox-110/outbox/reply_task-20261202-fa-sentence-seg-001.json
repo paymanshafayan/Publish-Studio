@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-fa-sentence-seg-001",
+  "replyTo": "task-20261202-fa-sentence-seg-001",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-02T14:51:47.375855+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNplU9tu2zAMffdXCNiDrEx27N4enHnALt2KrWuHtQ8DsqBQEjlRF10mym2CYv8+SmmabvODLJKHRzykpLSzPhDop87bmQTgwnux4bdgDYcggoKgZpC5lr5rhp+U6aH4IudKDJXB8MILffN+8f3Xudi8hbO61O6IZpt2z1f63uRj2nXayQXltLjDRXpvfTQU5S76TDTEDNc67WKwPqmqKlodLlCfrCT+nXKyqemEz4QLvZc3tg+uD+217yUrIczRzkSbRJRpzemSspEoO2/1dBMk5Bs2At8m+uxemVaZkFdldXA8AM9GS+t2nrqKnsxraMeTrLOeKKIM8cIsZF7xlTS5YAVScExiTUbwg1aMVaNeoncyIphaCuekmec59DpfD9Yk8qwjD7AhothgUJXHLOtW1vp23/LSST+TJqiVzJGG18dsRJwUP1st1tHDsrD0yUipg8Oy4gmAfNUhMlrTju9eIygdeZdK1zDJQC6ioNGs9+2FNXKrjCeANL2WXgSZW/OoKLRqgPqG4JOpOqQSZk4wnSggkaGJRht2cWPD35joSLiESG3CGp46gygeGMp7qghJ/k39PyX2P/bhsTrGshcEi19IAst4qRfCASdzbx0JymzIdKUcZHo3S+AyTQFpm13lsoBXVVlXKMhi600vdxGd9EChx0U9GdcThB0cNSSZbb71VhMuWUqQK8CK9X72GGCZ8/Fi0Q/nl5ffKPe2x1CaHeP06+mbzztfHCK6rs+eUDhEdFxcnX6kSbZGtmcadEO23B19gOakPOh+k4I8yMctIfkDKmuOogWM4tXAsvL9i75CbVO7HnaiALxy0uDLLcM64IO7p6y89wovBP1haHlrldmeErk4HhH/lDwvBmv7A/DgXh0=')).decode())\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    exec(__import__('zlib').decompress(__import__('base64').b64decode('eNplU9tu2zAMffdXCNiDrEx27N4enHnALt2KrWuHtQ8DsqBQEjlRF10mym2CYv8+SmmabvODLJKHRzykpLSzPhDop87bmQTgwnux4bdgDYcggoKgZpC5lr5rhp+U6aH4IudKDJXB8MILffN+8f3Xudi8hbO61O6IZpt2z1f63uRj2nXayQXltLjDRXpvfTQU5S76TDTEDNc67WKwPqmqKlodLlCfrCT+nXKyqemEz4QLvZc3tg+uD+217yUrIczRzkSbRJRpzemSspEoO2/1dBMk5Bs2At8m+uxemVaZkFdldXA8AM9GS+t2nrqKnsxraMeTrLOeKKIM8cIsZF7xlTS5YAVScExiTUbwg1aMVaNeoncyIphaCuekmec59DpfD9Yk8qwjD7AhothgUJXHLOtW1vp23/LSST+TJqiVzJGG18dsRJwUP1st1tHDsrD0yUipg8Oy4gmAfNUhMlrTju9eIygdeZdK1zDJQC6ioNGs9+2FNXKrjCeANL2WXgSZW/OoKLRqgPqG4JOpOqQSZk4wnSggkaGJRht2cWPD35joSLiESG3CGp46gygeGMp7qghJ/k39PyX2P/bhsTrGshcEi19IAst4qRfCASdzbx0JymzIdKUcZHo3S+AyTQFpm13lsoBXVVlXKMhi600vdxGd9EChx0U9GdcThB0cNSSZbb71VhMuWUqQK8CK9X72GGCZ8/Fi0Q/nl5ffKPe2x1CaHeP06+mbzztfHCK6rs+eUDhEdFxcnX6kSbZGtmcadEO23B19gOakPOh+k4I8yMctIfkDKmuOogWM4tXAsvL9i75CbVO7HnaiALxy0uDLLcM64IO7p6y89wovBP1haHlrldmeErk4HhH/lDwvBmv7A/DgXh0=')).decode())\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 9, in <module>\nAttributeError: module 'statistics' has no attribute 'percentile'\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-182147.log",
+    "duration_ms": 2324,
+    "success": false
+  }
+}
