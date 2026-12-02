@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-jinus-ai-routes-004",
+  "replyTo": "task-20261202-jinus-ai-routes-004",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T13:58:56.525780+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqdkUFvEzEQhe/7K1a52IaNd4M4VJFWICFAlaARLT0lIbJ2J+lEWdvMzDZUXf47TgqhB6RI3Majp/fm88MuBpKcH7ggKLYcfJZmG53cWfQMJLoq1LtpGSlsoREut+h7Ht9P7MRWZRLcAymT4W8faAiEV7vgWqDccX6TsdQ3dgOyYhBBv2FtskjoRavZ56tLdUy1bd9F1iwHpVah80ihF1DF409TgOeeYOW4Qaw/uB2DmU9fV9Xy5PTxevbln04bCt/Pm9TnEEveO+rK012rZofgxcYHlUkdIngdU0IT2kRYq17WF8pYAtcm2nWgvMvR5wR2jb5FAdKk9Bs0Wsh5bggH17cYymF/hxyBBhYxqhAzzfJnnzX+dHn1Pq3nnfuRiuksi0sVmfFFZaan18vJq2qZwuPONaDVwqtC5cqYrHPon449y3uQHuj+B+qti3FhdQwsQyrBLPRIz7+Nli/+0v7BPFIP+0Atm6PEjFRxyH4Gfj27/ZqgO5u67KOuEsgvFwbqJQ==')).decode())\nOMNI {\"baseUrl\": \"https://omniroute-production-c98d.up.railway.app\", \"comboId\": \"354d601e-9fc3-40a3-a6f7-8052369e43c6\", \"proxy\": {\"mode\": \"system\", \"url\": \"\"}, \"permissions\": {\"allowWrites\": true, \"allowPublish\": true, \"allowSpend\": true}}\nGROQ {\"baseUrl\": \"https://api.groq.com/openai/v1\", \"model\": \"whisper-large-v3\", \"language\": \"\", \"proxy\": {\"mode\": \"system\", \"url\": \"\"}, \"permissions\": {\"allowWrites\": true, \"allowPublish\": false, \"allowSpend\": false}}\nROUTE @app.post(\"/api/chat/transcribe\"\nROUTE @app.post(\"/api/studio/editor/transcribe\"\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-172856.log",
+    "duration_ms": 1762,
+    "success": true
+  }
+}
