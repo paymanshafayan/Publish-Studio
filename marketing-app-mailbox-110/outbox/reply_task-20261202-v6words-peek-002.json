@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-v6words-peek-002",
+  "replyTo": "task-20261202-v6words-peek-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:59:30.160054+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNpNjE0LgkAQhu/+iqHLuNBqmERIQhBdutYhCA/WurJRM7auJUT/PaXPuczMy/O85lyxdXCsmTyV9is4ca58rgrycZGEK0NNLdc5qT234XUiS8uXoAdxWNCBlaEyxcbpKQqxwxtbVWPmVdaQ83Gz3G4SHAICBkc25LcvBDPQbKEFQ6CE+OCyGxiPZBwl+A0/qh7cv/Zj3t+1y63DLAki/ZB9UJB6v4O/fjC6K539hFkcCfEEJZVPYA==')).decode())\nTEXT: GTA 6'da araçlara nasıl kolayca erişebiliriz? Bunun için K-Kloner adlı bir cihaza ihtiyacımız var. Bu cihazı görev sırasında elde ediyorsunuz. Daha önce Randy için bu aracı almıştınız. Sonra yeni bir görev geliyor. Buraya gelmeniz gerekiyor. Haritayı yakınlaştırıyorum. Neresi? Whistle County. Tam bu bölge. Anahtarsız araçları sadece bu yöntemle alabilirsiniz. Arabayı bulduk. Yöntem şöyle. K-Kloner'ı kullanıyoruz. Araba açıldı. İşte bu kadar basit. Normalde bu aracı alamazsınız. Şimdi kaçın. Daha fazla ipucu için sayfayı takip edin.\n---- 30-42:\nArabayı@32.46-32.82 bulduk.@32.82-33.32 Yöntem@35.24-35.60 şöyle.@35.60-36.40 K-Kloner'ı@36.50-37.24 kullanıyoruz.@37.24-37.80\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-182930.log",
+    "duration_ms": 1543,
+    "success": true
+  }
+}
