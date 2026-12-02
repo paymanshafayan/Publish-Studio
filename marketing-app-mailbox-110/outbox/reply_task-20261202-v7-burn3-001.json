@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-v7-burn3-001",
+  "replyTo": "task-20261202-v7-burn3-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T15:11:22.601618+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNptU8FunDAQvfsrXPUATg0YliYVkXvprVJ6aW4IRd7FrLwBY40Nyf59x7shqapyMDPWvDfPfh4zuRkC9cvewXzQ3nMFoM785GdLnEx+NMVPYxefPejeqEKBtiozx6w/vmb+bA/ZepfhXq8hn1ydkKDgqIOXbUeGGaihxlJQ9qhTwatqV7GGUPzeynLlHIJTU9QiF4x8pvvFjD0dzBg0NNTrUR8CHUBN2lMVaC0G58lZfujNYbFpmwzD5PQx4Um24qIBZoiJSbiLewMmiJS14AeYnSzFN9FUtWhEU+5uBfcHNWpZ3YkGExQ+qSCPeA+RI2JBvaym1zOGzjjdlEnHD8qFBfTTvAS3BPkIi2a5Dz3mZIBIdnMr7q0ctU3PrCgGIA6MDWnyK+GWkQfZjsaH9NyamwGa1HwpGQYdo//cnGUd2Suvn0z/KtvIUOe3N7VgPMbV11y8J/EaY3IFbC6cPrgGeHNglR6N13360D537am7NH2OhVsrdn8JN4/WtuwYWdX4P3PtG2uPzkyp2nukNZE2ixT4vx7q9PdzGIDvGCtQUrFjV01IvrXrGZmUf5bt+r3EE17ga4THoo4EZPmfkJJvUsxAIwHK+CSvQVZ2Db0AtyYwL++vj1eMbQY9JvxSx0icg7xfJpdeNviMuPRjKn4r2+/n1wKnYL8AEsd6fCQvCZL9AScTD9k=')).decode())\nN 2232\nT [3.42, 3.77, 4.17, 4.35, 4.62, 5.1, 11.4, 11.62, 11.93, 12.72, 22.18, 22.4, 24.93, 25.93, 26.3, 26.62, 26.68, 27.73, 31.32, 32.98, 34.38, 34.98, 37.33, 37.38, 37.75, 45.52, 45.62, 45.77, 45.85, 45.88, 45.9, 45.92, 45.95, 46.05, 46.08, 46.4, 46.52, 46.55, 47.73, 47.75, 48.65, 48.88, 49.08, 51.27, 51.98, 52.23, 53.02, 53.17, 55.38]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-184122.log",
+    "duration_ms": 13343,
+    "success": true
+  }
+}
