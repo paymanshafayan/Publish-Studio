@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-final-audit-v7-001",
+  "replyTo": "task-20261202-final-audit-v7-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T15:18:40.089643+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqFUk2L2zAQvftX+CYZZG8a+gFhcyjZQFsohWx7aTBGtsaWii0JjZxk++s7Xmfj0hbqg633rDcfb8YM3oWY4lj74BpAFD/QWaEl6t7UwmHit2y3uftk7Ij5Z1BG3skAVuamy1V3yfHJNvnpXU6cglAM/jVLfNhOUYreSYV8iV2E0fIja1vCNTDB8hO9IAQXJuCDsbFqXRhkJDyFmGjU7rywM8QYQA7IhC9FI30cA1RujH6M269hBBHhMp+yAqOiP1lCEVJMjU19OLIXfblJUnqeM3M8ssYpaKr45IGVAosOIr9yVg7AshfubFTUC9RgOh0XLE9d1QZSVEHG32S2nmlcKDXSFUOd3hiUg+//VDZaWgs9CbNkrpY9fDtQ/9TM1ZvyuAQrBXv8+H3PaICFl1FPQdD8BO5Jr7fX8Rao5frNW54lZxN16jxY7gULNctSiWk7mzMZV0/GmQiB93Koldy0BRmo+Kv7+/UqEzVj2SbVxegVVc3rW42PH95TAiZ0oeGiTAcYOVWgtv9YisFD99dOGGqRPi2d7dj3E8X+N/KbQfvdl4d9ddgxoahcUthploLtD4eJos2gPMd8vVptyiz5Be4pA58=')).decode())\nvideo h264 1080 1920 60/1 3348 55.800000 None None\naudio aac None None 0/0 2405 55.819002 44100 1\nDUR 55.819002 SIZE 34073279\nSHA256 5b6540d660de5b71ed4e2288982b08a0fb81fbf192b86b8e43b657eaf25a959d\nDECODE_RC 0 ERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-184840.log",
+    "duration_ms": 9963,
+    "success": true
+  }
+}
