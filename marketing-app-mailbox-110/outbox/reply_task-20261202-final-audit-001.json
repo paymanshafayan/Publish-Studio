@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-final-audit-001",
+  "replyTo": "task-20261202-final-audit-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:36:13.527133+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqFUktr3DAQvvtXCHqQlcjOo+1StviQJoFSKIVsegph0VojS6ksuXrsOoT8946yeRxaqA6SRjOa75v5xoyTD4nEvJmC7yFGHoDfRe+4FlFbs6nekRNGJPReAuk19L/IIYkpgBhjpTp6vjz6ZlyOzXeQRhyJAE40ZmjkMDfx3vXNdtEo44Rtx+kDraZgXKrf4NqQXX1DlUJ7A5TTZosbhOBDMaL2uzW4FAxEtPe4XeHSr9P9BHxnZNJcgxl04mGtghhhHUQCLjMexruSxivcJSiRbercrjuhXN3yXkwpB1j7nKacuuuQgSeY9zfWxiTRg0cwU81YJbt/0B4nGP5ibTA9HgXUZWvLE/0f3HNn6MXl+Y+Ly/XVOeWyDYA/XCn31b/6enb6cUFf5GmjFmjXfgJXI2jYUIbfhETGrYZZmgFiKvTfkVNWdE4mWSDbSOIE0Osl6f04oWzkbLUiG+tR4JhESJHsTNJkCP432fkgX15LeE4giQp+JEkDidhzIrI0vhIxdk9U3uZiJZzc+PnoeSa2ixaDKIdSlnFDR3NSn15JV6gSSfXMlhXBpfnIYze3cbIGi19S9pnsm0JKNzQ7eL84Pj4s95EdLI4PlfUC54tVWGnsIs42yPoh1fYlBafs5uSWEeUDsZiEIJu9zxoHsWbEKILRT8WWDqAkRlg/ZED0xzcdfn5Zr67Prq5XlFssuOCxVy+n7Z03qAh9mJftqXqkT4BzAXyO/AOf7irj')).decode())\ncodec_type=video\nwidth=1080\nheight=1920\nr_frame_rate=60/1\nduration=55.800000\ncodec_type=audio\nr_frame_rate=0/0\nduration=55.819002\nDECODE_RC 0\nSHA256 49269d5d689ee01a217810578e8337defeac047d9ecee008afad1fc1795ba732\nSUB_STARTS 74\n0.10,0.68,1.20,1.74,2.16,2.74,6.72,6.92,7.22,7.96,8.16,8.40,8.72,9.22,9.58,9.78,10.20,10.84,11.22,11.46,13.58,13.78,14.08,14.46,14.66,14.84,15.10,16.12,16.40,16.72,16.84,17.12,18.00,18.18,18.66,19.90,20.24,21.96,22.52,22.70,23.58,23.74,23.86,27.40,28.00,28.56,29.04,29.30,29.78,32.46,32.86,35.24,35.60,36.52,37.24,44.16,44.44,46.62,46.88,47.30,47.46,48.12,48.60,48.76,49.10,50.74,51.00,53.08,53.24,53.62,54.00,54.22,54.66,55.06\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-180613.log",
+    "duration_ms": 11129,
+    "success": true
+  }
+}
