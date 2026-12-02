@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-compose-001",
+  "replyTo": "task-20261202-ig-dgx-compose-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:23:12.956988+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCnA9UGF0aCgnQzovSmludXMtU2FuZGJveC9pZy1kZ3gtdGl0bGUudHh0Jyk7cC53cml0ZV90ZXh0KCJHVEEgVkknREFcbkFSQcOHIMOHQUxNQSBUQUtUxLDEnsSwIixlbmNvZGluZz0ndXRmLTgnKQpmPSJbMDp2XXNjYWxlPTEwODA6MTkyMCxkcmF3Ym94PXg9MDp5PTMwMDp3PTEwODA6aD00MjA6Y29sb3I9YmxhY2s6dD1maWxsLGRyYXd0ZXh0PWZvbnRmaWxlPSdDXFw6L1dpbmRvd3MvRm9udHMvYXJpYWxiZC50dGYnOnRleHRmaWxlPSdDXFw6L0ppbnVzLVNhbmRib3gvaWctZGd4LXRpdGxlLnR4dCc6Zm9udGNvbG9yPXdoaXRlOmZvbnRzaXplPTc2OmxpbmVfc3BhY2luZz0yMDp4PSh3LXRleHRfdykvMjp5PTQyMFt2XTtbMTphXWFkZWxheT0xMDB8MTAwW2ExXTtbMjphXWFkZWxheT0xNTUwMHwxNTUwMFthMl07WzM6YV1hZGVsYXk9MzQwMDB8MzQwMDBbYTNdO1thMV1bYTJdW2EzXWFtaXg9aW5wdXRzPTM6ZHVyYXRpb249bG9uZ2VzdDpub3JtYWxpemU9MCxhcGFkW2FdIgphcmdzPVsnZmZtcGVnJywnLXknLCctaScsJ0M6L0ppbnVzLU1lZGlhL2luc3RhZ3JhbV9EZ1hxTGF5QnNIMS5tcDQnLCctaScsJ0M6L0ppbnVzLVNhbmRib3gvaWctZGd4LWR1Yi0xLm1wMycsJy1pJywnQzovSmludXMtU2FuZGJveC9pZy1kZ3gtZHViLTIubXAzJywnLWknLCdDOi9KaW51cy1TYW5kYm94L2lnLWRneC1kdWItMy5tcDMnLCctZmlsdGVyX2NvbXBsZXgnLGYsJy1tYXAnLCdbdl0nLCctbWFwJywnW2FdJywnLXQnLCc1NS44MTknLCctYzp2JywnbGlieDI2NCcsJy1wcmVzZXQnLCd1bHRyYWZhc3QnLCctY3JmJywnMTknLCctYzphJywnYWFjJywnLW1vdmZsYWdzJywnK2Zhc3RzdGFydCcsJ0M6L0ppbnVzLU1lZGlhL2FyZW5hLWlnLWRneC10dXJraXNoLWNsZWFuLm1wNCddCmxvZz1vcGVuKCdDOi9KaW51cy1TYW5kYm94L2lnLWRneC1yZW5kZXIubG9nJywndycpO3Byb2M9c3VicHJvY2Vzcy5Qb3BlbihhcmdzLHN0ZG91dD1sb2csc3RkZXJyPWxvZyxjcmVhdGlvbmZsYWdzPTB4MDAwMDAwMDgpO3ByaW50KCdQSUQnLHByb2MucGlkKQo=').decode())\nPID 12012\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-135312.log",
+    "duration_ms": 1505,
+    "success": true
+  }
+}
