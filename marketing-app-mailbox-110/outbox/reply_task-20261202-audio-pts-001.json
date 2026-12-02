@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-audio-pts-001",
+  "replyTo": "task-20261202-audio-pts-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:45:57.929599+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNpFUsFu3CAUvPsr6AmjgrOrrXKw5EpVmkvbNCutb45lEft5S2sDeuCN068v4GTLATGPmWF4oGZr0BO3PFs0PTjHfzujs7Gid+XNN6UXJx5gUPJGImgp1FkM51W4V92Ly60YlZZTMdtPNMPqv0eBi84bOo4BPwPlVFzCBIgGI3AwQe875xHk7EJFpuov89KB9qgg1qzs/4CvrHedVzPwYUHpldEbcupv8jVjmHt3qWy1o3xseS+tXxA6s3i7+KrGBbiHdVuxwvkh7GRoXlzVtNlokExKA1GaYIFgJ9lDTp9iTBrYdlI+QE1ZmZEw1Ei08UkSrFDZnJWkN9qHRkFi2KpZSbRdo+dG3Fw4ZVG/fqgobRPX42tJYpRCWgt6yPNxMtLnttm1jJN3sG+TcAKdW/Z5T6QeSKwSmByQXbFjLNnB2oP1JbHSucyi0uHQn8fvNeVRGs9hnI4Knac8oqY8tJxO8orFoWxZNlQNmiWkSTX1cd+GOGIDcclvWbqgSk2T+gz51V/sWWgqmjk0ZYqPHB7MEbX9sbvg6gHfox3rU3eq74/dw+PX+xPlb9v5wIrZON/1Zp6Nzg/hdm+K+rH+8iNmvaYTKRyPnH+oSOvc')).decode())\nNPKT 2405 first [(-0.02322, 0.02322), (0.0, 0.02322), (0.02322, 0.02322)] last [(55.751111, 0.02322), (55.774331, 0.02322), (55.797551, 0.021451)]\nPTS_STEP_MODES [(0.02322, 2295), (0.023219, 109)]\nTOTAL 55.798\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-181557.log",
+    "duration_ms": 1685,
+    "success": true
+  }
+}
