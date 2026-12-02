@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-oldlag-001",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-oldlag-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:23:25.005728+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqNUT1v2zAQ3fUruJFyKJqSZcV2qg79WIo0Gdqig2EUjHVyWMgkQVKJDfTH9ygbaMYu9/ju3pF3j/rorI8kjE/O2z2EwJX36sx/B2uyDnoyWNUxl28ycm7/qYQfDdvSvj86OFBOixcM4L31iWjKHYLaIylTQqV02UgpE+sxhLIZANFpB5uS7vheuTh6+GXH6MbYfvcj5CLEDnlGVDtNJabI6DPN75TovT0+nSMEds7vPGC3ISoLvp0emoa3JkBkikeZFtCtNpEd1YlJzBSlqPJZ8HlGXp/1AES/S2UW5Y0U66mCPSTAoVVbvdE3qSqFrFJlhxXdExbGIzvNTqS3npyINkmezwcwLB3y2Uws35eVlBtyHdDb0XRMz4PnVZ4uuWmv95aXWa66B2sgs0PXTv7Tj5v5F23GUHyFTqu58mBUoQ9FdzgVHpzSHrqi10YN4uhqtMfA63+0hrPZFy+Lt51ZWiWmVbZSlJw0omk4KRdiuUJoRFVxUuG4GEtRY6xEmeB2goUUK9QtKrHGWItFyjVoGid1LdYJGlGjYinFbYJKrOod+mzby1/hyjzi+FeKayDNiPPJJfp4/+nbjw+UR07V2Gn7mESUW047GKKi/GKvLSK6mz7IEhgCTG5y+oc8fP75ts/k2V+b7eTW')).decode())\nOLDSUB 0.1 audioOnset 0.18 delta 0.08 | NEWaudioOnset 0.17\nOLDSUB 6.66 audioOnset 6.64 delta -0.02 | NEWaudioOnset 6.52\nOLDSUB 13.58 audioOnset 13.54 delta -0.04 | NEWaudioOnset 12.38\nOLDSUB 16.22 audioOnset 15.02 delta -1.2 | NEWaudioOnset 16.59\nOLDSUB 20.0 audioOnset 18.84 delta -1.16 | NEWaudioOnset 18.8\nOLDSUB 21.4 audioOnset 20.2 delta -1.2 | NEWaudioOnset 20.54\nOLDSUB 22.14 audioOnset 20.94 delta -1.2 | NEWaudioOnset 20.99\nOLDSUB 27.14 audioOnset 27.09 delta -0.05 | NEWaudioOnset 27.23\nOLDSUB 30.88 audioOnset 29.68 delta -1.2 | NEWaudioOnset 29.68\nOLDSUB 32.9 audioOnset 32.86 delta -0.04 | NEWaudioOnset 32.82\nOLDSUB 34.34 audioOnset 33.14 delta -1.2 | NEWaudioOnset None\nOLDSUB 36.02 audioOnset 34.82 delta -1.2 | NEWaudioOnset 36.75\nOLDSUB 44.92 audioOnset 44.97 delta 0.05 | NEWaudioOnset 44.79\nOLDSUB 46.48 audioOnset 46.48 delta 0.0 | NEWaudioOnset 45.33\nOLDSUB 50.78 audioOnset 49.58 delta -1.2 | NEWaudioOnset 49.88\nOLDSUB 52.84 audioOnset 51.64 delta -1.2 | NEWaudioOnset 51.64\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-145325.log",
+    "duration_ms": 1915,
+    "success": true
+  }
+}
