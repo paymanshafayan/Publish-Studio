@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-align-availability-001",
+  "replyTo": "task-20261202-ig-dgx-align-availability-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:56:21.521026+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGltcG9ydGxpYi51dGlsCmZvciB1IGluIFsnaHR0cHM6Ly9odWdnaW5nZmFjZS5jbycsJ2h0dHBzOi8vaHVnZ2luZ2ZhY2UuY28vYXBpL21vZGVscy9YZW5vdmEvd2F2MnZlYzItbGFyZ2UteGxzci01My10dXJraXNoJywnaHR0cHM6Ly9weXBpLm9yZyddOgogdHJ5OgogIHI9dXJsbGliLnJlcXVlc3QudXJsb3Blbih1LHRpbWVvdXQ9MTIpO3ByaW50KHUsci5zdGF0dXMsci5yZWFkKDEwMCkuZGVjb2RlKGVycm9ycz0ncmVwbGFjZScpKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOnByaW50KHUsdHlwZShlKS5fX25hbWVfXyxzdHIoZSlbOjMwMF0pCmZvciBuIGluIFsnb25ueHJ1bnRpbWUnLCd0cmFuc2Zvcm1lcnMnLCd0b3JjaCcsJ3JlcXVlc3RzJywndm9zayddOnByaW50KG4sYm9vbChpbXBvcnRsaWIudXRpbC5maW5kX3NwZWMobikpKQo=').decode())\nhttps://huggingface.co 200 <!doctype html>\n<html class=\"\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<meta name=\"viewport\" content=\nhttps://huggingface.co/api/models/Xenova/wav2vec2-large-xlsr-53-turkish HTTPError HTTP Error 401: Unauthorized\nhttps://pypi.org 200 <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\nonnxruntime False\ntransformers False\ntorch False\nrequests True\nvosk False\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-142621.log",
+    "duration_ms": 3498,
+    "success": true
+  }
+}
