@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-key-002",
+  "replyTo": "task-20261202-ig-dgx-key-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:20:07.725337+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('ZnJvbSBjcnlwdG9ncmFwaHkuaGF6bWF0LnByaW1pdGl2ZXMuYXN5bW1ldHJpYyBpbXBvcnQgcnNhCmZyb20gY3J5cHRvZ3JhcGh5Lmhhem1hdC5wcmltaXRpdmVzIGltcG9ydCBzZXJpYWxpemF0aW9uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApwPVBhdGgoJ0M6L0ppbnVzLVNhbmRib3gvYXJlbmEtaWctZGd4LWtleS5wZW0nKQprPXJzYS5nZW5lcmF0ZV9wcml2YXRlX2tleShwdWJsaWNfZXhwb25lbnQ9NjU1Mzcsa2V5X3NpemU9MjA0OCkKcC53cml0ZV9ieXRlcyhrLnByaXZhdGVfYnl0ZXMoc2VyaWFsaXphdGlvbi5FbmNvZGluZy5QRU0sc2VyaWFsaXphdGlvbi5Qcml2YXRlRm9ybWF0LlBLQ1M4LHNlcmlhbGl6YXRpb24uTm9FbmNyeXB0aW9uKCkpKQpwcmludChrLnB1YmxpY19rZXkoKS5wdWJsaWNfYnl0ZXMoc2VyaWFsaXphdGlvbi5FbmNvZGluZy5QRU0sc2VyaWFsaXphdGlvbi5QdWJsaWNGb3JtYXQuU3ViamVjdFB1YmxpY0tleUluZm8pLmRlY29kZSgpKQo=').decode())\n-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuAUXkc1+ogWYirGibVPz\nrdUL7xQnnNOwDZ4gAyKUtHY7Kq8oYR1+ZYmyJ1CXcJA3FoQMb/m9w9sqBwmq07Y8\nXyIxKOWaWS9c2UJR2J/kwz9pQDbNXlot6ABrEi3oMrq8dOQmv40TkMs6RFh/1SS/\nNB7ZFvMp6JcRNCTOaqTD/4JT076GT644OHjiIZtl51smlrRDhavYyClWXBuoswfy\n5PbwF9H6KGmrChLSOR7uB6oqzo2ENKQyOQzAC7/ggjHHX7iNh2J8SzRVI8F15KLb\nOyWhVOpGUyquySaS60ngEOSK61gsbvsp65Pft5DGwin3FSEPZSJSfn82ikiy5ZoR\nMwIDAQAB\n-----END PUBLIC KEY-----\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-135007.log",
+    "duration_ms": 1958,
+    "success": true
+  }
+}
