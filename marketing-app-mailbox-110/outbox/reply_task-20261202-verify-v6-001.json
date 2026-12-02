@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-verify-v6-001",
+  "replyTo": "task-20261202-verify-v6-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:26:14.918304+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVkl1r2zAUhu/9K0R3IQtkO+m2tHj4IpR1bOtS9nEXQlAs2VaxJVUfcULX/76j9GuUwYgNso5knXPeR68cjLYeWXEbhPOO3jitqAsbY3UtnEts9bSVG+18ijvvTVkU09OzfALvtDw/m80KZmThfOBSF4JLr23hLVOutnIj8CFpdYe3kgu9Nsx3uMQXZfFFquCyb3CAFcwKxTLZZrzdZW6v6mw7yxqpWJ8P5h2muGeqDawVcNRbfE+9HIQOvno7mZCEVzaPRVLyYax43gpodNSWO0yQtmi5SoyVChY//bj+vr7+iunjTy7UUSYmFC8w7YVKR0KSN4hFKch5K9iAoG3lpd+jUfoO1b1gKpEP3Drmul5uEi4axAb+PjWkTBA8VvhgFXohmdug0iVumsGIFvRkWxiEtdrGQGJq4DMwA9GkZHGthqHWZh/nDQyQPk7xitbMQHaxBv0GEPyyQVAvdg8zkjvPYQc+VpqUPEmfry8/L+ZXmB76PJI/+SvNxdXH+eKYNAdiz2mqfzCBOPrkFRTX6XEN6K0UDuKH26hqzUW99nsj6Ci572gnZNt5yoNlXmoVT+rIC+6Ehd5XaqymEB4n+H+QH3GYV7BJEm2Y8zCYdKTagKFeCv9kim/0rtjODnWy1urbg22huxFToUCaVG2Fg2/OwZJCudgAc7WU1SXr3XNZ/BvnN1qqtDm52y2BDLMer8r8tLlHcSF6H6/uT1AD7t8hqdBIluX0dDJZkeQPWrZTDw==')).decode())\nGROQ_OK True N 74\nA_FINAL MD5=12baf5ef4705e6f64437a30fe589adff\nA_CLEAN MD5=12baf5ef4705e6f64437a30fe589adff\ncodec_type=video\nwidth=1080\nheight=1920\nduration=55.800000\ncodec_type=audio\nduration=55.819002\n0.10 GTA|0.68 6'da|1.20 araçlara|1.74 nasıl|2.16 kolayca|2.74 erişebiliriz?|6.72 Bunun|6.88 için|7.22 K-Kloner|7.96 adlı|8.16 bir|8.40 cihaza|8.70 ihtiyacımız|9.22 var.|9.10 Bu|9.60 cihazı|10.16 görev|10.80 sırasında|11.18 elde|11.44 ediyorsunuz.|13.58 Daha|13.78 önce|14.08 Randy|14.46 için|14.66 bu|14.84 aracı|15.10 almıştınız.|16.10 Sonra|16.38 yeni|16.70 bir|16.82 görev|17.10 geliyor.|18.00 Buraya|18.18 gelmeniz|18.66 gerekiyor.|19.90 Haritayı|20.24 yakınlaştırıyorum.|21.86 Neresi?|22.52 Whistle|22.70 County.|23.58 Tam|23.72 bu|23.82 bölge.|27.40 Anahtarsız|28.00 araçları|28.56 sadece|29.04 bu|29.30 yöntemle|29.78 alabilirsiniz.|32.46 Arabayı|32.82 bulduk.|35.24 Yöntem|35.60 şöyle.|36.50 K-Kloner'ı|37.24 kullanıyoruz.|44.16 Araba|44.42 açıldı.|46.62 İşte|46.86 bu|47.28 kadar|47.44 basit.|47.22 Normalde|48.58 bu|48.74 aracı|49.08 alamazsınız.|50.74 Şimdi|50.98 kaçın.|53.08 Daha|53.22 fazla|53.60 ipucu|53.98 için|54.20 sayfayı|54.64 takip|55.04 edin.\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-175614.log",
+    "duration_ms": 8780,
+    "success": true
+  }
+}
