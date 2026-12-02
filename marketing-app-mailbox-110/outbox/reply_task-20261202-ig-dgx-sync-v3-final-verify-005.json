@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-final-verify-005",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-final-verify-005",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:24:21.452404+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqNUE1PwzAMve9XcEsrpeVrcBjqAW2TEBJCGtzQVKWN00Zqk8hx9sGvx2WaOMCBi+3n+MXPz47BI13E1AT0LcQoexX7wTbSx5mpxHJx+WxdisULaKsuFYJThe0K3R2KeHRtsbstjHVqKMcwFzOsfn4qMbnsQxjDuAEhRbHjAIgeJxB7v6/BEVqIjCMhqLFqvYa2dmoEeSrpGEDuraZe9mC7niTWBvm9RkUgdeJkvVsYj6Oi6oxltJ8gG0vfY9M+bzhqMCoNVLl9dS2k2cpWBUoItU8UElXvmEASHE5V/hDQOsqwjKR5ghPakOX57NQXb0+PN3f34uxZGXvFOPMBXGakwEbkJZ+lmVL2cNC2g0gTX//l0xig+2WTZZmcJvEuDcPUEv+ULVbr5etqXW+WQmrWwQw3mSrFerOZWnwV7/ko5ldXi20++wJP0rSU')).decode())\ncodec_name=h264\ncodec_type=video\nwidth=1080\nheight=1920\nr_frame_rate=60/1\nduration=55.800000\ncodec_name=aac\ncodec_type=audio\nr_frame_rate=0/0\nduration=55.819002\nduration=55.819002\nsize=35977780\nbit_rate=5156348\nSHA256 940ff24b1da45ff03ca5f0e2d5f28ebd3a46b7ba3383e6f3de334535e61a0722\nDECODE_RC 0 ERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-145421.log",
+    "duration_ms": 9536,
+    "success": true
+  }
+}
