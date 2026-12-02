@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-download-001",
+  "replyTo": "task-20261202-ig-dgx-download-001",
+  "cmd": "instagram.download",
+  "ok": false,
+  "at": "2026-12-02T09:55:10.147440+00:00",
+  "result": {
+    "success": false,
+    "error": "perform, curl: (7) Failed to connect to www.instagram.com:443 after 2291 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by TransportError('Failed to perform, curl: (7) Failed to connect to www.instagram.com:443 after 2291 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.'))\n",
+    "post_id": "DgXqLayBsH1",
+    "post_url": "https://www.instagram.com/p/DgXqLayBsH1/",
+    "video_path": null,
+    "queue_video_path": null,
+    "cover_path": null,
+    "caption_path": null,
+    "audio_file": null,
+    "srt_path": null,
+    "transcript": "",
+    "transcript_language": "",
+    "has_srt": false,
+    "duration_ms": 8126,
+    "ok": false
+  }
+}
