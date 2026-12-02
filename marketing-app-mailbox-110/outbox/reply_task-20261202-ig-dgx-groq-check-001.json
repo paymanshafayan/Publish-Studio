@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-groq-check-001",
+  "replyTo": "task-20261202-ig-dgx-groq-check-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:29:49.480730+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVkd1u1DAQhe/zFL4be3G9CRIVihQhhBZUgVr+VKlKAyrJ7NbdXY8ZO1sq6LvXzkLVveTGkj0z53xzbLeeOAoKerWhH5qx8GxdlLA4PX+/uPgCul2LJbFYC+tSm0G3s0xO2KWAd5/PPkF+X5vRe2SpROqEs4+L09cnh4VOFUwUG3hTzz3TDfYxzG+sG8PRrjKVKaG4tjE0bVdkN5+HM5HJh8yjz2A+m81nxt9BwuxHDnaHzVceUdXFhONowO9bGsYNhsndTzhml5j391r05GJyxUJEvqtFbMijk16j62mwbtXAGJcvQSMzcWjArhwxgjKMV4NUhcBfPfr4VChbr5h+ThbRbOj2MYnbaxvS+oeVRCvyruYqReMG6dW/zN+efFikxHOxrasXKbPHLPZvx10a/n/mrLLNKoxmad1gY+JgkK+skpn8z19O1X67dN3vUlfPy3vQcULds3kT/MYmxoM/U+1R1WmoQW9NEhq9LFUiPy4T+gPw/cHe')).decode())\nENVKEYS ['OPENAI_API_KEY']\nFILES ['C:/projects/jinus-v1.1.0\\\\build182.py', 'C:/projects/jinus-v1.1.0\\\\combos170.py', 'C:/projects/jinus-v1.1.0\\\\list179.py', 'C:/projects/jinus-v1.1.0\\\\srv5090.py', 'C:/projects/jinus-v1.1.0\\\\val180.py', 'C:/projects/jinus-v1.1.0\\\\val181.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\main.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\media_processor.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\memory_manager.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\secrets_loader.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\structured_logger.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\video_recipes.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\swarm\\\\agent_tools.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\swarm\\\\omniroute_client.py', 'C:/projects/jinus-v1.1.0\\\\release\\\\win-unpacked\\\\resources\\\\app\\\\server\\\\swarm\\\\agents\\\\audio_engineer.py']\n\\build182.py : groq/openai/gpt-oss-120b', 'cohere/command-a-reasoning-08-2025', 'gemini/gemini-3.8-flash', 'groq/qwen/qwen3.8-27b']\n\\combos170.py : groq/qwen/qwen3.8-27b','openrouter/auto','nara/minimax-m3-free'],\n\\combos170.py : groq/qwen/qwen3.8-27b','huggingface/Qwen/Qwen3.8-27B','gemini/gemini-3.8-flash','sambanova/Meta-Llama-3.3-70B-Instruct','sil\n\\list179.py : whisper|guard|vision|ocr|rerank|-3b|-7b|-8b|-4b|-9b|-1b|distill', re.I)\n\\list179.py : groq', 'nvidia', 'gemini', 'cohere', 'oc', 'nara', 'aug', 'deepseek', 'friendliai', 'openrouter', 'codex', 'openai', 'dva', \n\\srv5090.py : whisper/tiny.pt', 'vae/diffusion_pytorch_model.safetensors']:\" + chr(10) + '    p = os.path.join(CK, name)' + chr(10) + \"    pr\n\\val180.py : groq/openai/gpt-oss-120b', 'nvidia/nvidia/llama-3.1-nemotron-ultra-253b-v1', 'oc/nemotron-3-ultra-free', 'openrouter/nvidia/\n\\val181.py : groq/openai/gpt-oss-120b', 'github/gpt-4o-2024-11-20', 'sambanova/DeepSeek-V3.2', 'sambanova/Meta-Llama-3.3-70B-Instruct', '\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-145949.log",
+    "duration_ms": 26596,
+    "success": true
+  }
+}
