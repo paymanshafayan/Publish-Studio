@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-visual-003",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-visual-003",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:12:47.580005+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVkEFrxCAQhe/5Fd7UVrPJdtkugSyUvRXaS3sLoRijqZAYGXW3+fc1odBeexnn4ffejJrJzRCQj52DWSrvs15p5KWwRLNAqwxB/XuZQ7SkwVpPTg2YYX5NRQHMsArvMfMBSKBJGMx0OjSISflq5crNoFNN8aOq949FdTgVTM8wiVAPIJaVWAEQt6vp1ZxaZ5yqStwyKVyIoD7mGFwM9TtERXMf+qTTkvPN1w1ZmI8TKVGKRB0yFkGz3K1zyHJf0rVrkdGoO++LgtINWzZM2EGRtAxtM/RpwhYlfwAmNyRNWL3yfEyMA2MDwW+Xp9f0zty70SS5w7ThZcsCSxlNdSxamm1fiS/V7tnY6PmL6o3YCVBWcDPwfvjifrGSXx+4NlaM+eQOmJ3y4j9OOSph/zi/AWFuksE=')).decode())\nSCAN arena-ig-dgx-sync-v3-final.mp4 8.0 [(106, 43), (107, 33), (108, 27), (109, 23), (110, 24), (111, 22), (112, 27), (113, 28), (114, 35), (115, 28), (116, 28), (117, 37), (118, 28), (156, 7), (159, 81), (160, 92), (161, 66), (162, 56), (163, 53), (164, 58), (165, 70), (166, 64), (167, 80), (168, 90), (169, 71), (170, 71), (171, 74), (220, 8), (221, 11), (222, 11), (223, 11), (224, 12), (228, 12), (229, 17), (230, 27), (231, 26), (232, 23), (233, 14), (234, 10), (235, 13), (236, 14), (237, 13), (238, 14), (239, 13), (245, 9), (246, 16), (247, 15), (248, 20), (249, 25), (250, 26), (251, 34), (252, 40), (253, 29), (254, 25), (255, 22), (256, 29), (257, 35), (258, 22), (259, 26), (260, 33)]\nSCAN arena-ig-dgx-sync-v3-clean.mp4 8.0 [(106, 43), (107, 33), (108, 27), (109, 23), (110, 24), (111, 22), (112, 27), (113, 28), (114, 35), (115, 28), (116, 28), (117, 37), (118, 28), (156, 7), (159, 81), (160, 92), (161, 66), (162, 56), (163, 53), (164, 58), (165, 70), (166, 64), (167, 80), (168, 90), (169, 71), (170, 71), (171, 74), (220, 8), (221, 11), (222, 11), (223, 11), (224, 12), (228, 12), (229, 17), (230, 28), (231, 26), (232, 22), (233, 14), (234, 10), (235, 14), (236, 15), (237, 13), (238, 13), (239, 13), (245, 10), (246, 18), (247, 15), (248, 22), (249, 26), (250, 26), (251, 34), (252, 41), (253, 30), (254, 27), (255, 22), (256, 29), (257, 35), (258, 22), (259, 26), (260, 33)]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-144247.log",
+    "duration_ms": 2526,
+    "success": true
+  }
+}
