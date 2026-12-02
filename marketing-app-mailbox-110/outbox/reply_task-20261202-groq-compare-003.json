@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-compare-003",
+  "replyTo": "task-20261202-groq-compare-003",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:08:56.968975+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqtj01qwzAUhPc+hXZPAkcBZ1MKXpTSTWkhEMjGeKFEclCrPLn6sUov0zP4Du69KhNo6S4pWb3hMcx8o4+9dYG8eIvFUNXz5cYKSW2vkML97fJRY/SLjUC5s+/Loeo0CrM4OPvGZzeUCvdWajzUEEN3A4w1kKyTHtoCVTojcnVJ5D66ukmks44kopEMFdEdSScDtNwHp3vKcmNSjrLZQmEXjYyvHEoQ5jiNX59hGnEaPziwtuidxkBhW5HN3fP66QHKhv7klVn5IFw4SYX5x37bM03LCmFM+gOVd1+LavUPqpknY30D0wSjlA==')).decode())\nV2 SAMPLE [('almıştınız.', 15.12, 16.22), ('bulduk.', 33.26, 34.34)]\nV3 SAMPLE [('almıştınız.', 15.24, 15.72), ('bulduk.', 33.08, 33.96)]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-173856.log",
+    "duration_ms": 1466,
+    "success": true
+  }
+}
