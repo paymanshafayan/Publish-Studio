@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-align-model-search-001",
+  "replyTo": "task-20261202-ig-dgx-align-model-search-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:57:00.404847+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGpzb24KZm9yIHEgaW4gWyd3YXYydmVjMiUyMHR1cmtpc2glMjBvbm54JywneGxzciUyMHR1cmtpc2glMjBvbm54Jywnd2F2MnZlYzItbGFyZ2UteGxzci10dXJraXNoJ106CiB1PSdodHRwczovL2h1Z2dpbmdmYWNlLmNvL2FwaS9tb2RlbHM/c2VhcmNoPScrcSsnJmxpbWl0PTE1JzsKIHRyeToKICBkPWpzb24ubG9hZCh1cmxsaWIucmVxdWVzdC51cmxvcGVuKHUsdGltZW91dD0xNSkpO3ByaW50KHEsW3guZ2V0KCdpZCcpIGZvciB4IGluIGRdKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOnByaW50KHEsc3RyKGUpKQo=').decode())\nwav2vec2%20turkish%20onnx ['onnx-community/wav2vec2-base-760-turkish-ONNX', 'onnx-community/wav2vec2-large-xlsr-turkish-ONNX', 'ysdede/wav2vec2-large-xlsr-turkish-onnx', 'ysdede/wav2vec2-xls-r-300m-cv7-turkish-onnx']\nxlsr%20turkish%20onnx ['onnx-community/wav2vec2-large-xlsr-turkish-ONNX', 'ysdede/wav2vec2-large-xlsr-turkish-onnx']\nwav2vec2-large-xlsr-turkish ['Arnold/wav2vec2-large-xlsr-turkish-demo-colab', 'Ayoola/wav2vec2-large-xlsr-turkish-demo-colab', 'CapitainData/wav2vec2-large-xlsr-turkish-demo-colab', 'FarisHijazi/wav2vec2-large-xlsr-turkish-demo-colab', 'Zelalem-Getahun/wav2vec2-large-xlsr-turkish-demo-colab', 'aniltrkkn/wav2vec2-large-xlsr-53-turkish', 'cahya/wav2vec2-large-xlsr-turkish-artificial-cv', 'cahya/wav2vec2-large-xlsr-turkish-artificial', 'cahya/wav2vec2-large-xlsr-turkish', 'ceyda/wav2vec2-large-xlsr-53-turkish', 'dundar/wav2vec2-large-xlsr-53-turkish', 'gorkemgoknar/wav2vec2-large-xlsr-53-turkish', 'ipekuyguner/wav2vec2-large-xlsr-turkish-demo-colab', 'kamalqureshi/wav2vec2-large-xlsr-turkish-demo-colab', 'm3hrdadfi/wav2vec2-large-xlsr-turkish']\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-142700.log",
+    "duration_ms": 2997,
+    "success": true
+  }
+}
