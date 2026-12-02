@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-verify-v7-audio-001",
+  "replyTo": "task-20261202-verify-v7-audio-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T15:08:35.254759+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNptVMtu2zAQvOsrCPQg0aFkyYlTVAp7SXIp+rikJ0MwGHvlMDUfIKnURtB/75KO4yCtDhR3ObscDkeSyhoXiB/vrTMr8J4J58SePXqjmYPM8vy6nX6RevTlN1hLMRUOtCjlplxvdqXf61X59LHE3BpcpexFnu35qVvlRl0s8mFQFjY5y8snHMA542Igc2bxJVYYNDEhYrq5rOs6RgMOvrncAr6ttNA2ec9WwobRwdKMwY6B37kRaOXDGuNM8ES+SmORP+S0E9XgjLrfB/DFnnbe8dQ++y01lzoUdVXP5hPvaPdg7DHT1DGTOeX5os8G44gkUhMn9AaKmm1BF4KW2IJhEW0zgo/nYiFbeYbZvsPKSliLohSFH1Wxm+xIbLOLbTydIohOJnU1p5l3M+7xCmBdYBXthq0xjmN2EcnErXBOEdvMad9ZEL/SYtn0XXhwXIldkUom51XN4jJC6/PYGDaRfrcaHf9uNBzOwZ4iBdCjAicCpD0PBwhcTvA4U+9SKAfy9Bl3IEKvCfYg0pPYpo0BD6+YK/4OpE04ABMkSYNMXuVAFAuUnmhhk/eV/1ZEHSLVF4aUZup4NZ5BUhVL2iMrKP0VKlYjWaMDmheOKypR9aWKCi6aHmGzi5akkBeHbN0zoKkAth7ZqNNd4gLNrItXk9/c3t1e393e5ImdwoU3dFRLDrAhf/btZTUb/pBnOExymn0gWzOuNX4hxIIjM5/F+Hik8NZt8zmbvVyRTAYNya6Paa6kLhAQztAi0bIvcicvPvbHQ0dhMftODcf/403Y0GkyHU4OFk3YyO5VhcCcGXEyqyfLpUw/kOWyyJUI+MVVW7Np6iL60rEGyk+UsoaeVPv642dUDPvR7C+/sGKt')).decode())\nDETECTED 15\n  0.16   3.42\n  5.15  11.39\n 12.84  15.17\n 16.43  17.93\n 18.51  20.31\n 20.75  22.92\n 23.50  24.09\n 27.77  30.91\n 32.94  33.69\n 35.15  35.89\n 36.42  37.82\n 45.51  46.23\n 46.62  49.45\n 51.23  51.93\n 53.13  55.15\nLOUD [(0, 67.0), (2, 62.2), (4, 63.7), (6, 66.5), (8, 64.6), (10, 62.9), (12, 64.8), (14, 60.7), (16, 65.7), (18, 64.8), (20, 64.1), (22, 63.3), (24, 38.5), (26, 58.5), (28, 66.5), (30, 57.3), (32, 61.6), (34, 62.4), (36, 63.5), (38, -180.0), (40, -180.0), (42, -180.0), (44, 59.5), (46, 65.1), (48, 63.2), (50, 61.7), (52, 63.3), (54, 63.9)]\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-183835.log",
+    "duration_ms": 2131,
+    "success": true
+  }
+}
