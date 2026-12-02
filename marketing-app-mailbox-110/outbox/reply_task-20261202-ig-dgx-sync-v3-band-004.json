@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-band-004",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-band-004",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:18:09.830483+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVUE1v1DAQvedX+Ga7ONndslWrbMMFqAC1RYLeVqvKScbBUmJb/kibf99xKFQcubyZyXvPmXl6ctZHElLrvO0ghKIHRbx9CkyJyOuCtM0bWflk2JEqNTkYqKDljADeW5+HEKgI0bPIcdBUKCzKywlCnXW71aAQQydHaM4vt/X+aiuU9ZOMzeDlkhVZ4OXTrHuw2DrtoN7Rk+iki8nDo03Rpdg8+AS8CrHHuSAekDOkLfAxEok2hF1VW7E7z3CJsL+o9vka2ay30Y/15ps2KZR30Gu5kR6MLPVQ9sNzGRbTlfP7Umkjx2pye4pJHNr/cHYjSPPHWRDTTNqwEQyTXOTScn5wXpvI6O3nexSJf8mCaEXMNSZ0hgnV5FX788v3Hw+UHzprIq4ABembI1tESBOTbWDyuJyh550+le3flpOcic6ZeGkGYPiZ880ml5Va3ij8GT8V5JeOzXH5TYo5031eaP6wu0D2dZlPX29u8uY0x0IFyyeikYtJPq8Nzx5sCIwByL01IGhnk4l0PXOVFC/YFsb3')).decode())\nLEN 8.0 129600 129600\nDIFF 8.0 rows (347, 378) count 25\nLEN 12.0 129600 129600\nDIFF 12.0 rows (347, 378) count 22\nLEN 17.0 129600 129600\nDIFF 17.0 rows (328, 378) count 32\nLEN 45.4 129600 129600\nDIFF 45.4 rows (347, 377) count 20\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-144809.log",
+    "duration_ms": 4921,
+    "success": true
+  }
+}
