@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-pts-audit-001",
+  "replyTo": "task-20261202-pts-audit-001",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-02T14:42:35.001330+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVUt+L1DAQft+/IuBDG0x2u5636GoFkTtQPAX1rZSSayc10CZlksa9/97pj7vTVQT7kGZmvsx8882YfnAYmB9vB3Q1eL9pQLMh+FQLm2f8uGH0Yf4I2OJo0yLRmuxbSEQiIx2A6HAyPHRQh8oHBNV78sTZ+939qMAGNDD5NKoecqpSBdPPOZyms/YxH/IsEboUtRrCiFC5MQxjyL/hCCLAabnxrQ8NRWZyMS9051RIT5xph+zEjGW49UNnQsqZ0exEcDRDysulG6DMlsXNhNYTukjeHXcfjB29vIHGqJ1CsEqaVjbtSSIMyiA0su5AWRmfbfvhOdH91xt/Z2sZD8uT/8BrY1U348vj2t08DD4b1It1gcUjG9DYkCafPl9/eXtz9ZUk469Y7WygArBg18kGFYwPpvazt8kLdKNt0liYp/tS0q8Ul4twZhZO2RbSDmwaudyvirVq8HmRGtEQ/K/ghs9KT/E32TbbH14yAk3m69m8XBKttK/ff7wiyuuMkl3CC7kv+a8QxmwiFhq0LwZ9SEQsslIknVruf74wDaiumuKV0dWBFmnp9bGd3SETF5SwgWhIF2fvIXM6eQ48z48I7dgprCZBFnrTjYvpLI4vVkJPWD32hAsmAnsoxTS6fuHIWjTNMg+g9U0fRlJKs1Y+Fzm7F+Miy3j5Oy+qVlGiCiLgHcUTQRbf/ASLFDXj')).decode())\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVUt+L1DAQft+/IuBDG0x2u5636GoFkTtQPAX1rZSSayc10CZlksa9/97pj7vTVQT7kGZmvsx8882YfnAYmB9vB3Q1eL9pQLMh+FQLm2f8uGH0Yf4I2OJo0yLRmuxbSEQiIx2A6HAyPHRQh8oHBNV78sTZ+939qMAGNDD5NKoecqpSBdPPOZyms/YxH/IsEboUtRrCiFC5MQxjyL/hCCLAabnxrQ8NRWZyMS9051RIT5xph+zEjGW49UNnQsqZ0exEcDRDysulG6DMlsXNhNYTukjeHXcfjB29vIHGqJ1CsEqaVjbtSSIMyiA0su5AWRmfbfvhOdH91xt/Z2sZD8uT/8BrY1U348vj2t08DD4b1It1gcUjG9DYkCafPl9/eXtz9ZUk469Y7WygArBg18kGFYwPpvazt8kLdKNt0liYp/tS0q8Ul4twZhZO2RbSDmwaudyvirVq8HmRGtEQ/K/ghs9KT/E32TbbH14yAk3m69m8XBKttK/ff7wiyuuMkl3CC7kv+a8QxmwiFhq0LwZ9SEQsslIknVruf74wDaiumuKV0dWBFmnp9bGd3SETF5SwgWhIF2fvIXM6eQ48z48I7dgprCZBFnrTjYvpLI4vVkJPWD32hAsmAnsoxTS6fuHIWjTNMg+g9U0fRlJKs1Y+Fzm7F+Miy3j5Oy+qVlGiCiLgHcUTQRbf/ASLFDXj')).decode())\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 7, in <module>\n  File \"<string>\", line 4, in pts\nValueError: could not convert string to float: '0.000000,'\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-181234.log",
+    "duration_ms": 11692,
+    "success": false
+  }
+}
