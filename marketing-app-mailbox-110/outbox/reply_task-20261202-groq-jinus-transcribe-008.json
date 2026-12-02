@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-jinus-transcribe-008",
+  "replyTo": "task-20261202-groq-jinus-transcribe-008",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:01:48.402594+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNptjlFrwjAQx9/9FHlLC1mrTlQyfNicD9tAoQoOREpsT82wSbxcpzL23VedOoQlDzny/93dTxfOIjGEbQmefI3wIGusOti7/EXOegr4msjJOG40O1G9ug3Z7bTbsXI69lTm2saQa7IYEyrjM9QL4OLDW9P74p86B5s6RWsueV/Gr9qU/m6sTL6w+3iFdnvn0C4gKlyLC75RZlWqFVTwUvFvQboAW1Kv2aqHJzeH2lRGk+RxOO4nL08DLjDypKj0aWZz+KXyHkZHgSB8ODeM3rjIoxVUpS+zDLznoeDD6Sh5HnOxAROc053FvMqYRTabV8ggSbjwhJccEC3yMJzJ+3p9fis1eJ/csAR7OqHNK7qs5u6YNuz/fTPZncvLvCkXu7AG+wwcscHp0dYw5RnIv51HPzo4CCCM0tSoAtL0JAFXxx+c2pof')).decode())\nTRANSCRIBE 200\nOK False NWORDS 0 ERR استخراج صوت از ویدیو ناموفق بود: tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      encoder         : Lavc63.1.101 libx264\nOutput #0, mp3, to 'C:\\Users\\payman\\AppData\\Local\\Temp\\tmp6rktknp3\\audio.mp3':\n[out#0/mp3 @ 000001b9ea3670c0] Output file does not contain any str\nTEXT None\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-173148.log",
+    "duration_ms": 2111,
+    "success": true
+  }
+}
