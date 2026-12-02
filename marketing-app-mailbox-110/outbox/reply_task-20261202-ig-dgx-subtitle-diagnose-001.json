@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-subtitle-diagnose-001",
+  "replyTo": "task-20261202-ig-dgx-subtitle-diagnose-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:49:45.721045+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxtUDFuwzAM3P0KbbYB2Vk6ufBUdCnQrVsQGLJFNyxsUSCpxvl95WRIC3Qhj9ThdEdcI7EaSWNkmkDE4m2z4NgmxaWYiU0wGMyxVOLpXNp7d8kj5eFyRonAD7RlKOrGBYbH2+xEgX8tsj6TuJ1LKfgZF8g4pDVey1NXGOVrZyJj0CrYkWip/vpqZwx+yGJTFeq6LgxsE0Q1r7eGFIwTAw8JUa4g82JfvnSHNwxJmnfw6A6OIbgGPxv/uTUM0SGDb7K8W9o1PpUF94/rtJxCdSznOc/j7rj5zgWYaQ/VyJkuAwRlBNlTE69O+3wN1kFxBesTu91dl/2AW/scAjY7kYdp0GsE+w/X7tMwOrn9R3OuX0KhtPFkJxc1MQyUNCbtPziBVdjuqH6+p+dW1GdGXfwA7wKxSA==')).decode())\ntorch False\ntorchaudio False\nwhisper False\nwhisperx False\nstable_whisper False\nfaster_whisper False\nlibrosa False\nsoundfile False\nnumpy True\n{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"index\": 0,\n            \"codec_type\": \"video\",\n            \"time_base\": \"1/15360\",\n            \"start_time\": \"0.000000\",\n            \"duration\": \"55.800000\"\n        },\n        {\n            \"index\": 1,\n            \"codec_type\": \"audio\",\n            \"time_base\": \"1/44100\",\n            \"start_time\": \"0.000000\",\n            \"duration\": \"55.819002\"\n        }\n    ],\n    \"format\": {\n        \"start_time\": \"0.000000\",\n        \"duration\": \"55.819002\"\n    }\n}\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-141945.log",
+    "duration_ms": 1749,
+    "success": true
+  }
+}
