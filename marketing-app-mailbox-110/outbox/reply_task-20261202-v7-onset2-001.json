@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-v7-onset2-001",
+  "replyTo": "task-20261202-v7-onset2-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T15:04:17.684837+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNplUz2T2yAQ7f0rGKeQ8CEMkuXP0TXpUqS56zyeGyRhm5wNGkA+ezL571mQ7lJExbP38fYLdtW1M9Yj19edNY10jghrxWPSyiMy2kmfekY8x9sJgu9R/RNS2+t0nxyP106eEpJkNwBprbHBcC4hzlvwxmD50eDZYCuQfN/Ofyjdu+xF6LY297k6Ze3pnrmHbrLbin6IEDATDSCP/0JgvmSMBesI4PjyIuG3U53c8uRAGtH53so30/uu99Wr7SWmzrdgx/pFFbujEdPknOCdoEdrrvXDS5c+8M7ZKqaI8g+lK6V9yijLZ87i3dl0nwQrAxNlUt+qPXT6pObOktT11/Q+u6OjseiOlEZir7bqCYId8BwQz2aMljieq3BuhT7JlJGL1KnAGUgIJMKHGLx7r67int6i/I3cggMkxDvkzzYelZSR7h1isnKoJyj9l3J4ufCpI7o9g9cWWQnXBIlNr9vUk2LwG9mfRsvJN5ReRC0vBDkpbHN+C7f0ZXiDEcoyJO+igeGR2kvdSFSHeMIq6VCQo7avUXcRevIC9zN1fErCxQEsYAqAyKdkQTeMlHQ5EMWUrOmakQ0tBmIxJTynK0Z4QflAlUAt4TzgGqhQOtBLAfyGlozkjOaDdFlPSc6DFnAzcCugcogVcDVQa6BWUALJ15+emykp8lBJUcRSxiScAV+GHgDHJji0tYgc4JiEh86WoAj4yUFzi1Xk1qAeOOiv5MEXcLwDDg2WReQKaAfGAKa3+v1nEp4V3oQIUoenfRke1lTDmgILMwHSPWgOldmhzoZRHT1gY54TYvBEDQv/yxm9i0jb/tql4EhMBwP4/17eVllMkdMgh3X7SDD+Cyn0K2o=')).decode())\ns1 0.0 0.4 -> 0.16\ns2 4.9 5.6 -> 5.16\ns3 8.8 9.3 -> 8.8\ns4 12.7 13.1 -> 12.835\ns5 16.3 16.8 -> 16.425\ns6a 19.5 20.2 -> 19.525\ns6b 21.3 21.9 -> 21.3\ns7 22.1 22.7 -> 22.1\ns8 27.6 28.2 -> 27.775\ns9 32.8 33.3 -> 32.94\ns10 35.0 35.4 -> 35.155\ns11 45.0 45.9 -> 45.515\ns12 46.4 46.9 -> 46.62\ns13 47.4 48.0 -> 47.4\ns14 51.0 51.6 -> 51.23\ns15 53.0 53.5 -> 53.13\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-183417.log",
+    "duration_ms": 3320,
+    "success": true
+  }
+}
