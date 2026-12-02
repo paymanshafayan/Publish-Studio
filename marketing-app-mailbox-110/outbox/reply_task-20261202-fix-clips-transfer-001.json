@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-fix-clips-transfer-001",
+  "replyTo": "task-20261202-fix-clips-transfer-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:15:30.112470+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqNkstu2zAQRff6Cu1EARLVpK0bqNDCDZL0gdQGvGthGCNxJA0sPkpSieWvLxPZQFJ0EW7I4cxcXh6SpNHWx6MdBqq5xT8jOp+Rzo5kWhowaq2WsQHfh3xMc/U6hHOisZPxurNg+on3cJTgubEkydMDunO9Q0sw0BE8aZX14Hp0b+nn4CYp0VtqzlIGhCDVvam7IdOjDSoI4ty/vNncXd9HdfX6xjyE2qBiSe+9cWVRWHjkHfl+rMdgv9HKo/K80bIwMElQrocWJlDFeqwHcn2+8aMgXXx63364EG1RWxId5qTM6F1BXS66Q97SIW8GMo6japLMk0Q9+mrxLg1GQLA02levYPFBg9gZlLtwrwfwuNvjxJ74s+S6LL6TGl2+ASVqfSjAooL8dFSo46EvmZV39eTRsTT7qRWmEVR7LvAZH6t/l5cfF9vsRJavljdrJru2Om/c391esPnR+ObrMhSzNM1g6LQNfGT1TyoboMahej4ojY7V6SPxX2Ruw8xI8y9PZr6t2PwYDNIXZoJGebm42mZhubgqt7PjoNRqG6uYVHzkCiQG5p6lZRSHYar/E0nSQn2ODX8MRvGE4DiTVkExIFWeJasfSfZSM43+AsweFwQ=')).decode())\nOK ['fix-s05a.mp3', 'fix-s05b.mp3', 'fix-s08a.mp3', 'fix-s08b.mp3', 'fix-s10a.mp3', 'fix-s10b.mp3', 'fix-s10c.mp3', 'fix-s10d.mp3', 'fix-s10e.mp3', 'fix-s11.mp3']\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-174530.log",
+    "duration_ms": 4759,
+    "success": true
+  }
+}
