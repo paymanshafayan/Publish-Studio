@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-v4-words-001",
+  "replyTo": "task-20261202-groq-v4-words-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:18:39.149787+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqFj7FuwjAURfd8RcTyEimxA0WAUmWq1KFV26EjQpWJnWAUbGM/k1SUf6+Dirq18mJb975znjwYbTG24uiFQ5ftnVaRrW5vYrTDBHaIpqR0OluSIpxpuVouFpQZSR16LjUVXKK2FC1TrrZyK+A6qTrDSXKhPwzDHZTwUNInqbzLX0KBUWaFYrlsc94OuftUdX6a53UnmCIHM4cMOqZaz1oRqmjhkqE8CO2xuiuKNOKVJSMkSe/7ipNWBNFeW+4gjbWN15tIG6GSX+g7U3yrBxogrdXHazlAesiEqjWXqq3AY7OClPRWokjGAOH+YFzCQ8Z5Kz6Yq6WsHlnnRJpGxkoVsG/PkP0YOF/XwgWHDF4h64JAH3JNx7CCLyB7LVXSTM7DGhwyi7Apyay5xOPHKA+byyRugv4QSxX36T875ONgggP+uccYurmO93U5nRfFJo2+AeuVqsA=')).decode())\nOK True N 73\n0.08 GTA|0.72 6'da|1.22 araçlara|1.74 nasıl|2.16 kolayca|2.74 erişebiliriz?|6.72 Bunun|6.92 için|7.38 K-Kloner|8.40 adlı|8.70 bir|8.96 cihaza|9.42 ihtiyacımız|10.14 var.|10.74 Bu|10.84 cihazı|11.38 görev|11.96 sırasında|12.32 elde|12.54 ediyorsunuz.|13.76 Daha|13.94 önce|14.22 Randy|14.64 için|14.86 bu|15.02 aracı|15.30 almıştınız.|16.38 Sonra|16.68 yeni|17.02 bir|17.16 görev|17.48 geliyor.|18.44 Buraya|18.64 gelmeniz|19.16 gerekiyor.|19.96 Haritayı|20.38 yakınlaştırıyorum.|22.04 Whistle|22.22 County.|23.16 Tam|23.28 bu|23.42 bölge.|27.36 Anahtarsız|27.96 araçları|28.52 sadece|28.98 bu|29.26 yöntemle|29.74 alabilirsiniz.|32.52 Arabayı|32.88 bulduk.|35.32 Yöntem|35.68 şöyle.|36.62 K-Kloner'ı|37.32 kullanıyoruz.|44.20 Araba|44.48 açıldı.|46.76 İşte|47.04 bu|47.52 kadar|47.70 basit.|49.16 Normalde|49.60 bu|49.72 aracı|50.04 alamazsınız.|50.20 Şimdi|51.74 kaçın.|53.08 Daha|53.24 fazla|53.62 ipucu|53.98 için|54.20 sayfayı|54.64 takip|55.04 edin.\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-174839.log",
+    "duration_ms": 5253,
+    "success": true
+  }
+}
