@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-mix-v5-001",
+  "replyTo": "task-20261202-mix-v5-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:19:57.286320+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp9Vltv2zYUfvevEAoUkmyK1sWKYwUqUHRFkaHNii0DBhhGQUuUrNmiBJLy5d/vkJRiJ7HnB4WX73znfpiqbhsuLdGtW95kVAhEOCcndCB7iv4VDRtxImk6mwW+/2A9pbzpWO7EMb4PFmN15Y6aTqZaCOuvYxc2WvrYX7njp9HP75+fUsWDdw3JhWMvlx+q0svLo5d3ay/AdRt9QBbAkRXhO2QFIIis5QdxYpkn/AFwh2cxsli32ylIEF1iwh6zwIsz5BVL1COCCEcXNH58CZoNoBjf3b8lKqojQGIyYBa3MeseEwZ4Ft4w6O6MWcQ3MPMBM8fRdVX3gzlRiMOrkGCIXxTj4AbEH1hmM4jIDczg1OwOx7cw2YCZ4/kNSN5D4gCHt2jogAnx/SvMynZHz5///Pb1OYV6mcejouEWIzVFEmWdRJJCMVsVs1TRJSMLfiRd2kVRt7S0ke3t4UM5b7jaVPD5kkx/r1gnvL8Iy9fNcWpPFN9Ky1aFBayJRSZA4kkbCckdOHFfro1CELXIWjh6BxXtu5/AvGAQLKqdpDwhoI5oSPoRR4X9Ua8NVQ8ERBGFO6qsIxl8A73iRrNuNmS3VUuTwDaCnBzSc+ti3jGHoIy0suP0F/RlC635zDuKsg3NtnrpYiFzuNLyp7eN6z5YJ1zwpl6fJBWg8+Bq4KFiacWkA46Fpu0frE3TDmdBPwoUtN2mNTk6jgrJ3rVUjvYqKadlksQrF1k5LUi3kyqHRkJu0nY79nEAE4Zkmbp4sDIGCH2tGCrFwAkrqeMjRe+jHWXOyfXAMheBKa5JuPoJWqanZZVUE7hcvRzzWqSO6GpnP96fzQKwO1UkY7AgfgFDdgH/SW7OtDpTWTZJr3JoiycpMI16Zb9ES2m2SR0QmsKl0aDLikmL7gRVY8+oLFNT2FPl21kWBdS7A+oyrSvmlGj2ErP6mDoK+y7K7rh0lQ4Tnl7NULD1EUrzfpFY5ThVi2l9NDlrRD/Z5ZBdplUaFvTkAcK9lg3mJhZU0xLuJ9VqouK+GpeGlKvqsL98f/xpI92mNjSRhK+qfNu0K7JLUjEbGe0lCqHEBQRgOLmIxQyu8o4PN8a0qTIXpNxRS8mNylP2Jcn8Xe1BQJQQhGQxM2nepmo9VafXnH3qnQUX0+2lj98ffzw+D4ZtUQTmHFL1hOKmBTPfz5n+CdSTfh9jgEKrH9aq/w5YUMmyDWEMkucEw5EgdXuocrlxwuGo4BBVFQAzHEYHfOCVpPpYOK9aewNvsgqOF4VzeLlUbtVqjpT9+7Feu+7roK1cLBszCFytMts1gjruaJ+ePfpB84pMCaeMeL1XnLak4jT3sh0lzNur93lmP1jN/4v1wTBSWmTE3063y2l+ujbS97cm+9WIezVp4Y+fXGwCPaq9TJ9lTXsyOz2/9VT21noTLMKt2kFN2+b/Ic3R7IsdKaF+7UlBhBSScEA0q6tjWdKjWUH5mkr68fc/UEeYU8CyrMkpbGBgg4tLL/T9ZPWC/O2Pp6/wIP4HB4PeWw==')).decode())\nCLIP ig-dgx-dub-1.mp3 t 0.0 tempo 1.0 gain 0.51 srms 0.147 dur 3.6\nCLIP sync-s01.mp3 t 6.45 tempo 1.13 gain 0.49 srms 0.1524 dur 3.69\nCLIP sync-s02.mp3 t 9.9 tempo 1.0 gain 0.47 srms 0.1594 dur 2.81\nCLIP sync-s03.mp3 t 13.35 tempo 1.05 gain 2.77 srms 0.0271 dur 2.65\nCLIP sync-s04.mp3 t 15.68 tempo 1.0 gain 0.51 srms 0.1473 dur 3.8\nCLIP fix-s05a.mp3 t 19.68 tempo 1.0 gain 0.42 srms 0.177 dur 2.22\nCLIP fix-s05b.mp3 t 21.42 tempo 1.0 gain 0.48 srms 0.1571 dur 1.02\nCLIP sync-s06.mp3 t 21.95 tempo 1.0 gain 0.45 srms 0.1679 dur 2.0\nCLIP sync-s07.mp3 t 27.3 tempo 1.0 gain 0.49 srms 0.1524 dur 3.45\nCLIP fix-s08a.mp3 t 32.2 tempo 1.0 gain 2.78 srms 0.027 dur 1.36\nCLIP fix-s11.mp3 t 35.12 tempo 1.0 gain 0.5 srms 0.1498 dur 3.02\nCLIP fix-s10a.mp3 t 44.05 tempo 1.0 gain 2.74 srms 0.0273 dur 0.98\nCLIP fix-s10b.mp3 t 46.55 tempo 1.0 gain 2.83 srms 0.0265 dur 1.61\nCLIP fix-s10c.mp3 t 47.7 tempo 1.0 gain 0.54 srms 0.1392 dur 2.22\nCLIP fix-s10d.mp3 t 51.25 tempo 1.0 gain 0.52 srms 0.1447 dur 1.15\nCLIP fix-s10e.mp3 t 52.85 tempo 1.0 gain 3.19 srms 0.0235 dur 2.51\nMUX 0 \nDONE\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-174957.log",
+    "duration_ms": 7472,
+    "success": true
+  }
+}
