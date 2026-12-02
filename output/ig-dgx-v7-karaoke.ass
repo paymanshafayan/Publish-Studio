@@ -1,0 +1,87 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Anton,78,&H00FFFFFF,&H00FFFFFF,&HCC202020,&HAA000000,-1,0,0,0,100,100,0,0,3,10,0,2,80,80,390,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.72,Default,,0,0,0,,{\c&H0000D7FF&}GTA{\c&H00FFFFFF&} 6'da araçlara nasıl
+Dialogue: 0,0:00:00.72,0:00:01.20,Default,,0,0,0,,GTA {\c&H0000D7FF&}6'da{\c&H00FFFFFF&} araçlara nasıl
+Dialogue: 0,0:00:01.20,0:00:01.74,Default,,0,0,0,,GTA 6'da {\c&H0000D7FF&}araçlara{\c&H00FFFFFF&} nasıl
+Dialogue: 0,0:00:01.74,0:00:02.16,Default,,0,0,0,,GTA 6'da araçlara {\c&H0000D7FF&}nasıl{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.16,0:00:02.74,Default,,0,0,0,,{\c&H0000D7FF&}kolayca{\c&H00FFFFFF&} erişebiliriz?
+Dialogue: 0,0:00:02.74,0:00:03.42,Default,,0,0,0,,kolayca {\c&H0000D7FF&}erişebiliriz?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.22,0:00:05.42,Default,,0,0,0,,{\c&H0000D7FF&}Bunun{\c&H00FFFFFF&} için K-Kloner adlı
+Dialogue: 0,0:00:05.42,0:00:05.86,Default,,0,0,0,,Bunun {\c&H0000D7FF&}için{\c&H00FFFFFF&} K-Kloner adlı
+Dialogue: 0,0:00:05.86,0:00:06.90,Default,,0,0,0,,Bunun için {\c&H0000D7FF&}K-Kloner{\c&H00FFFFFF&} adlı
+Dialogue: 0,0:00:06.90,0:00:07.18,Default,,0,0,0,,Bunun için K-Kloner {\c&H0000D7FF&}adlı{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.18,0:00:07.44,Default,,0,0,0,,{\c&H0000D7FF&}bir{\c&H00FFFFFF&} cihaza ihtiyacımız
+Dialogue: 0,0:00:07.44,0:00:07.90,Default,,0,0,0,,bir {\c&H0000D7FF&}cihaza{\c&H00FFFFFF&} ihtiyacımız
+Dialogue: 0,0:00:07.90,0:00:08.64,Default,,0,0,0,,bir cihaza {\c&H0000D7FF&}ihtiyacımız{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.64,0:00:09.08,Default,,0,0,0,,{\c&H0000D7FF&}var.{\c&H00FFFFFF&} Bu cihazı görev
+Dialogue: 0,0:00:09.08,0:00:09.14,Default,,0,0,0,,var. {\c&H0000D7FF&}Bu{\c&H00FFFFFF&} cihazı görev
+Dialogue: 0,0:00:09.14,0:00:09.68,Default,,0,0,0,,var. Bu {\c&H0000D7FF&}cihazı{\c&H00FFFFFF&} görev
+Dialogue: 0,0:00:09.68,0:00:10.26,Default,,0,0,0,,var. Bu cihazı {\c&H0000D7FF&}görev{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.26,0:00:10.60,Default,,0,0,0,,{\c&H0000D7FF&}sırasında{\c&H00FFFFFF&} elde
+Dialogue: 0,0:00:10.60,0:00:10.86,Default,,0,0,0,,sırasında {\c&H0000D7FF&}elde{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.86,0:00:11.40,Default,,0,0,0,,{\c&H0000D7FF&}ediyorsunuz.{\c&H00FFFFFF&} Daha önce
+Dialogue: 0,0:00:12.90,0:00:13.10,Default,,0,0,0,,ediyorsunuz. {\c&H0000D7FF&}Daha{\c&H00FFFFFF&} önce
+Dialogue: 0,0:00:13.10,0:00:13.40,Default,,0,0,0,,ediyorsunuz. Daha {\c&H0000D7FF&}önce{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.40,0:00:13.80,Default,,0,0,0,,{\c&H0000D7FF&}Randy{\c&H00FFFFFF&} için bu aracı
+Dialogue: 0,0:00:13.80,0:00:14.00,Default,,0,0,0,,Randy {\c&H0000D7FF&}için{\c&H00FFFFFF&} bu aracı
+Dialogue: 0,0:00:14.00,0:00:14.18,Default,,0,0,0,,Randy için {\c&H0000D7FF&}bu{\c&H00FFFFFF&} aracı
+Dialogue: 0,0:00:14.18,0:00:14.46,Default,,0,0,0,,Randy için bu {\c&H0000D7FF&}aracı{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.46,0:00:14.96,Default,,0,0,0,,{\c&H0000D7FF&}almıştınız.{\c&H00FFFFFF&} Sonra yeni
+Dialogue: 0,0:00:16.50,0:00:16.80,Default,,0,0,0,,almıştınız. {\c&H0000D7FF&}Sonra{\c&H00FFFFFF&} yeni
+Dialogue: 0,0:00:16.80,0:00:17.16,Default,,0,0,0,,almıştınız. Sonra {\c&H0000D7FF&}yeni{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.16,0:00:17.30,Default,,0,0,0,,{\c&H0000D7FF&}bir{\c&H00FFFFFF&} görev geliyor.
+Dialogue: 0,0:00:17.30,0:00:17.62,Default,,0,0,0,,bir {\c&H0000D7FF&}görev{\c&H00FFFFFF&} geliyor.
+Dialogue: 0,0:00:17.62,0:00:18.38,Default,,0,0,0,,bir görev {\c&H0000D7FF&}geliyor.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.60,0:00:18.78,Default,,0,0,0,,{\c&H0000D7FF&}Buraya{\c&H00FFFFFF&} gelmeniz
+Dialogue: 0,0:00:18.78,0:00:19.30,Default,,0,0,0,,Buraya {\c&H0000D7FF&}gelmeniz{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.30,0:00:19.80,Default,,0,0,0,,{\c&H0000D7FF&}gerekiyor.{\c&H00FFFFFF&} Haritayı
+Dialogue: 0,0:00:19.80,0:00:20.24,Default,,0,0,0,,gerekiyor. {\c&H0000D7FF&}Haritayı{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.24,0:00:21.76,Default,,0,0,0,,{\c&H0000D7FF&}yakınlaştırıyorum.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:22.16,Default,,0,0,0,,{\c&H0000D7FF&}Neresi?{\c&H00FFFFFF&} Whistle County.
+Dialogue: 0,0:00:22.40,0:00:22.58,Default,,0,0,0,,Neresi? {\c&H0000D7FF&}Whistle{\c&H00FFFFFF&} County.
+Dialogue: 0,0:00:22.58,0:00:23.38,Default,,0,0,0,,Neresi? Whistle {\c&H0000D7FF&}County.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.54,0:00:23.66,Default,,0,0,0,,{\c&H0000D7FF&}Tam{\c&H00FFFFFF&} bu bölge. Anahtarsız
+Dialogue: 0,0:00:23.66,0:00:23.78,Default,,0,0,0,,Tam {\c&H0000D7FF&}bu{\c&H00FFFFFF&} bölge. Anahtarsız
+Dialogue: 0,0:00:23.78,0:00:24.06,Default,,0,0,0,,Tam bu {\c&H0000D7FF&}bölge.{\c&H00FFFFFF&} Anahtarsız
+Dialogue: 0,0:00:27.80,0:00:28.40,Default,,0,0,0,,Tam bu bölge. {\c&H0000D7FF&}Anahtarsız{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.40,0:00:28.96,Default,,0,0,0,,{\c&H0000D7FF&}araçları{\c&H00FFFFFF&} sadece bu
+Dialogue: 0,0:00:28.96,0:00:29.42,Default,,0,0,0,,araçları {\c&H0000D7FF&}sadece{\c&H00FFFFFF&} bu
+Dialogue: 0,0:00:29.42,0:00:29.70,Default,,0,0,0,,araçları sadece {\c&H0000D7FF&}bu{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.70,0:00:30.18,Default,,0,0,0,,{\c&H0000D7FF&}yöntemle{\c&H00FFFFFF&} alabilirsiniz.
+Dialogue: 0,0:00:30.18,0:00:31.32,Default,,0,0,0,,yöntemle {\c&H0000D7FF&}alabilirsiniz.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.98,0:00:33.34,Default,,0,0,0,,{\c&H0000D7FF&}Arabayı{\c&H00FFFFFF&} bulduk. Yöntem
+Dialogue: 0,0:00:33.34,0:00:34.38,Default,,0,0,0,,Arabayı {\c&H0000D7FF&}bulduk.{\c&H00FFFFFF&} Yöntem
+Dialogue: 0,0:00:35.20,0:00:35.54,Default,,0,0,0,,Arabayı bulduk. {\c&H0000D7FF&}Yöntem{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.54,0:00:36.36,Default,,0,0,0,,{\c&H0000D7FF&}şöyle.{\c&H00FFFFFF&} K-Cloner'ı
+Dialogue: 0,0:00:36.44,0:00:37.18,Default,,0,0,0,,şöyle. {\c&H0000D7FF&}K-Cloner'ı{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.18,0:00:37.74,Default,,0,0,0,,{\c&H0000D7FF&}kullanıyoruz.{\c&H00FFFFFF&} Araba
+Dialogue: 0,0:00:45.52,0:00:45.78,Default,,0,0,0,,kullanıyoruz. {\c&H0000D7FF&}Araba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.78,0:00:46.66,Default,,0,0,0,,{\c&H0000D7FF&}açıldı.{\c&H00FFFFFF&} İşte bu kadar
+Dialogue: 0,0:00:46.66,0:00:46.88,Default,,0,0,0,,açıldı. {\c&H0000D7FF&}İşte{\c&H00FFFFFF&} bu kadar
+Dialogue: 0,0:00:46.88,0:00:47.38,Default,,0,0,0,,açıldı. İşte {\c&H0000D7FF&}bu{\c&H00FFFFFF&} kadar
+Dialogue: 0,0:00:47.38,0:00:47.58,Default,,0,0,0,,açıldı. İşte bu {\c&H0000D7FF&}kadar{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.58,0:00:47.72,Default,,0,0,0,,{\c&H0000D7FF&}basit.{\c&H00FFFFFF&} Normalde bu aracı
+Dialogue: 0,0:00:47.74,0:00:48.20,Default,,0,0,0,,basit. {\c&H0000D7FF&}Normalde{\c&H00FFFFFF&} bu aracı
+Dialogue: 0,0:00:48.20,0:00:48.32,Default,,0,0,0,,basit. Normalde {\c&H0000D7FF&}bu{\c&H00FFFFFF&} aracı
+Dialogue: 0,0:00:48.32,0:00:48.64,Default,,0,0,0,,basit. Normalde bu {\c&H0000D7FF&}aracı{\c&H00FFFFFF&}
+Dialogue: 0,0:00:48.64,0:00:49.26,Default,,0,0,0,,{\c&H0000D7FF&}alamazsınız.{\c&H00FFFFFF&} Şimdi
+Dialogue: 0,0:00:51.26,0:00:51.56,Default,,0,0,0,,alamazsınız. {\c&H0000D7FF&}Şimdi{\c&H00FFFFFF&}
+Dialogue: 0,0:00:51.56,0:00:51.96,Default,,0,0,0,,{\c&H0000D7FF&}kaçın.{\c&H00FFFFFF&} Daha fazla ipucu
+Dialogue: 0,0:00:53.16,0:00:53.28,Default,,0,0,0,,kaçın. {\c&H0000D7FF&}Daha{\c&H00FFFFFF&} fazla ipucu
+Dialogue: 0,0:00:53.28,0:00:53.68,Default,,0,0,0,,kaçın. Daha {\c&H0000D7FF&}fazla{\c&H00FFFFFF&} ipucu
+Dialogue: 0,0:00:53.68,0:00:54.06,Default,,0,0,0,,kaçın. Daha fazla {\c&H0000D7FF&}ipucu{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.06,0:00:54.28,Default,,0,0,0,,{\c&H0000D7FF&}için{\c&H00FFFFFF&} sayfayı takip edin.
+Dialogue: 0,0:00:54.28,0:00:54.72,Default,,0,0,0,,için {\c&H0000D7FF&}sayfayı{\c&H00FFFFFF&} takip edin.
+Dialogue: 0,0:00:54.72,0:00:55.08,Default,,0,0,0,,için sayfayı {\c&H0000D7FF&}takip{\c&H00FFFFFF&} edin.
+Dialogue: 0,0:00:55.08,0:00:55.36,Default,,0,0,0,,için sayfayı takip {\c&H0000D7FF&}edin.{\c&H00FFFFFF&}
