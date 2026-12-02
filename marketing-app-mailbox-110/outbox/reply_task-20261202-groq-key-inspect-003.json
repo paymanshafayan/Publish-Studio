@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-key-inspect-003",
+  "replyTo": "task-20261202-groq-key-inspect-003",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T13:58:11.550916+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNpVkVFv2yAUhd/9K/yGrVFwVk2aXPkha72partGTqtNiiKEnKuYxjYUrrO61f77rrMsU3mBC4fDdy6mc9ZjHMbAPTwPEDBEVAinsRGmD+AxyTi7zKXz9glqDPLJ9EM428/ETGSSBHvwLI3M0QhqDxhUa/UGfKxDvIy8/lUsxbSjdNuqoyRJo11BR2ILmLCtt89CO3MDI+OM/Jw3Pe1X8x9qUZVfr38yvlvls2zN2W35nfEW+mSXphH6MY9iGhuo6ZWhJ04kTrVxZEeSi/hodbWYL67V/Q3jJF3ln9cHD1qTC7zU4DAuD5Ox/QQO+fubZVUxjqODBFKhVK87UIoH9FQT2cdsTYlgJAhKdEz5Ptgp1bfyYVleVuXD/2wwnpBoTUhN8cbmAzbWm1c9MbGcfQHtqavsA0k4e6Tmn8230CMd3dlX07ZafhIZ+x354t9v/m1vg+hCLiWBiANRbTtpHfTayP1MdnYDbWC8genXQtFwNB3YAYvz7AR9d39V3i4Z9yKgxiGomm5RhfCCq/w8m/L/ARZ+xCc=')).decode())\nRAW_PREFIX gsk_2KYkGw LEN 56\nDPAPI_OK  0\nGETSECRET_PREFIX gsk_2KYk 56\nMODELS 403 {\"error\":{\"message\":\"Forbidden\"}}\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-172811.log",
+    "duration_ms": 3040,
+    "success": true
+  }
+}
