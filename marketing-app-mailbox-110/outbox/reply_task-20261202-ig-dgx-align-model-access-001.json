@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-align-model-access-001",
+  "replyTo": "task-20261202-ig-dgx-align-model-access-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:58:40.995646+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHVybGxpYi5yZXF1ZXN0LGpzb24KYmFzZT0naHR0cHM6Ly9odWdnaW5nZmFjZS5jby9vbm54LWNvbW11bml0eS93YXYydmVjMi1iYXNlLTc2MC10dXJraXNoLU9OTlgvcmVzb2x2ZS9tYWluLycKZm9yIGYgaW4gWyd2b2NhYi5qc29uJywnY29uZmlnLmpzb24nLCdvbm54L21vZGVsX3F1YW50aXplZC5vbm54J106CiB0cnk6CiAgcmVxPXVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoYmFzZStmLG1ldGhvZD0nSEVBRCcpO3I9dXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsdGltZW91dD0yMCk7cHJpbnQoZixyLnN0YXR1cyxyLmhlYWRlcnMuZ2V0KCdDb250ZW50LUxlbmd0aCcpLHIudXJsWzoxMDBdKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOnByaW50KGYsdHlwZShlKS5fX25hbWVfXyxzdHIoZSlbOjUwMF0pCg==').decode())\nvocab.json 200 443 https://huggingface.co/api/resolve-cache/models/onnx-community/wav2vec2-base-760-turkish-ONNX/3b2c54\nconfig.json 200 2032 https://huggingface.co/api/resolve-cache/models/onnx-community/wav2vec2-base-760-turkish-ONNX/3b2c54\nonnx/model_quantized.onnx URLError <urlopen error _ssl.c:1063: The handshake operation timed out>\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-142840.log",
+    "duration_ms": 23496,
+    "success": true
+  }
+}
