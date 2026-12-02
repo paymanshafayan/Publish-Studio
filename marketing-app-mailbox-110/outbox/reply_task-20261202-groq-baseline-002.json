@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-baseline-002",
+  "replyTo": "task-20261202-groq-baseline-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:08:19.237223+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqNUttq3DAQfc9XmLyMDb7tUjbB4IdeCL2k7UNfCmlYFGusTFhL2pGUdVn23yN7N00ppXQEQjOaOefMSDRYwz5h3AZ03uUPzugziX3iObX5RmiVe6Gy5iyJxu1zXmmN8ynce2+bqlosL8o6rkVzebFaVcJS5XyQZCqU5A1XnoV2HdMdwszQ7uGRJJq1Ff4eGpvDxBSEQmim0yH3NKAJvl3VdTZzy5bLqTQ9utQnslQYNbjQdegcnDROZizqtIe3TfWRdHDFN6HlnRmrfWzlMKNADjvIUXdGklYtBN9fQlbumDymU0Ipw2BdKmOOC4xr4Tqi9kpsHGbZLyI/+hZ+aCgfDEXG8/14A84L9nDblMv+UEwB1PLkJpO7Mxz9w3nSG07GhHQij0EHt9l/thB5/9lBvH+Bskw6zunrJ5ieMocvkG8i+G+sx1yMvTV/Vl29/nB9rHPxR5xGjsyGIctummVdR9Hx5kXp5/jmohKMWhSkCqnGgtEKYpRFT1psysG+iuo9x+1xOYcKxWYLfwUiHQeqWAzrd+r79lr8fOPeL04QvZi3wpnAHT6DPAHETuXQ')).decode())\nOK v2final-groq N 81\nOK fa-source-groq N 123\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-173819.log",
+    "duration_ms": 10776,
+    "success": true
+  }
+}
