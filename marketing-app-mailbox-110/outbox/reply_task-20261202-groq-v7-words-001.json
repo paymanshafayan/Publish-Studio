@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-groq-v7-words-001",
+  "replyTo": "task-20261202-groq-v7-words-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:54:29.926138+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNpFj9FrwjAQxt/9K4ov10LaqBsqHX0abDDYxrZHEYnNtUY0ibnEOpz/+9KhjHu67+6++31qb43zicNDQPLEtmQ0o7C2ztRINHDVbVRYQz6Fjfe25Hw8mRWjWONyPptOubCKkw9SGY5SeeO4d0JT7dQa4c+0OsNRSTQrK/wGSngs+YvSgfLXeCC4cKhFrtpctqecvnWdH2d5vUOhi729BwY7odsgWoyn3sGFebVHE3x1NxplA1m5on+SZg9dJYsWI2hnnCTIEuOSxXJgndJRfP58/wB23aBQ9xkhY/AGbIc67bJs0PsUMuxt2jFjo/iP+iW0XJsTj2itM4e/lxGtA4a6NlLptoLgm3l0RE3B4UpQrVT1JHaE2Y3hB4qtUTpthufTAsgL52FZFpPmkvcCanltk77tY8DyMkyaGOSUKJ30kL8+95OW')).decode())\nGROQ True N 74\n0.10-0.72 GTA|0.72-1.20 6'da|1.20-1.74 araçlara|1.74-2.16 nasıl|2.16-2.74 kolayca|2.74-3.42 erişebiliriz?|5.22-5.42 Bunun|5.42-5.86 için|5.86-6.90 K-Kloner|6.90-7.18 adlı|7.18-7.44 bir|7.44-7.90 cihaza|7.90-8.64 ihtiyacımız|8.64-9.08 var.|8.54-9.14 Bu|9.14-9.68 cihazı|9.68-10.26 görev|10.26-10.60 sırasında|10.60-10.86 elde|10.86-11.40 ediyorsunuz.|12.90-13.10 Daha|13.10-13.40 önce|13.40-13.80 Randy|13.80-14.00 için|14.00-14.18 bu|14.18-14.46 aracı|14.46-14.96 almıştınız.|16.50-16.80 Sonra|16.80-17.16 yeni|17.16-17.30 bir|17.30-17.62 görev|17.62-18.38 geliyor.|18.60-18.78 Buraya|18.78-19.30 gelmeniz|19.30-19.80 gerekiyor.|19.80-20.24 Haritayı|20.24-22.08 yakınlaştırıyorum.|21.76-22.16 Neresi?|22.40-22.58 Whistle|22.58-23.38 County.|23.54-23.66 Tam|23.66-23.78 bu|23.78-24.06 bölge.|27.80-28.40 Anahtarsız|28.40-28.96 araçları|28.96-29.42 sadece|29.42-29.70 bu|29.70-30.18 yöntemle|30.18-31.32 alabilirsiniz.|32.98-33.34 Arabayı|33.34-34.38 bulduk.|35.20-35.54 Yöntem|35.54-36.36 şöyle.|36.44-37.18 K-Cloner'ı|37.18-37.74 kullanıyoruz.|45.52-45.78 Araba|45.78-46.66 açıldı.|46.66-46.88 İşte|46.88-47.38 bu|47.38-47.58 kadar|47.58-47.72 basit.|47.74-48.20 Normalde|48.20-48.32 bu|48.32-48.64 aracı|48.64-49.26 alamazsınız.|51.26-51.56 Şimdi|51.56-51.96 kaçın.|53.16-53.28 Daha|53.28-53.68 fazla|53.68-54.06 ipucu|54.06-54.28 için|54.28-54.72 sayfayı|54.72-55.08 takip|55.08-55.36 edin.\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-182429.log",
+    "duration_ms": 5522,
+    "success": true
+  }
+}
