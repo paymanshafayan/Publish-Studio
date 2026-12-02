@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ping-008",
+  "replyTo": "task-20261202-ping-008",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T13:53:39.702805+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c print(\"pong8\")\npong8\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-172339.log",
+    "duration_ms": 348,
+    "success": true
+  }
+}
