@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-asr-openai-001",
+  "replyTo": "task-20261202-ig-dgx-asr-openai-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T13:52:32.643339+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVlN9vmzAQx9/zVyDtwaAZSJpuqpB4yFYmdVt/KIm0TVGEHDjAa7A92+RHp/7vO9O0qfaQaS9nDs4fn+++B2+V1NaThv40UlDTrZSWBRhDNfzqwFgzuId9Kk0EYsO1FFEN1ie3d9nN5Cqf3F3lX7IfhBISDJTmAj+h/zW7IXQNwsetQTCwep8MPJ0+E58QjbXKJHHMFI+kAsF4VMg23oziVpawNoQ2wErQJv1NJp1tpOYPzHIpSEI+ANOgPfIWD3iklrcgO5uevQsG3iGL69vL7OuMUB0Zy2xn8gKh6FnY2UVyNhwugwHsClDWy/oFwR4zHiQHwE02z6ZTQu1egQ9BlOeCtZDn1FiN/jPjjYdAzQrrtVJIr1VjT1aebcDbjL2KC7YeHGsa6U74C1JVrYIaixbundmgAa2ldg5H8zGJP3PRmfAaSs5ivKpgIa/Dst6FZi+KcDMOe3TUqvOeIJxlBdpR/+RQo/fD4dB5q4Thcn5x/xo9Y6JcyV2MKGY0gsZkSYsGivt0rjt46eb13ZhQ7L5itnF9M/wB/JOYl4ZvuW0819nT8ZToFQlc7Svc9FomSpqTOmFdyWWM1Rem0Lxv4X+opuJrcFFuJYlPXqdUUfIE7xsVPNKSWYaxvTKRtG24UaBDV+01E3XHamQQ6+quwShMBPJK6pZZfL0BvZL4wk0YBji5oihbldeYerdmmlsOZrF0YKlLclT06GJ4lPRkNv1Lz/itTHXkuD4+n6714fQtoSBwMxd1SjpbXZAg2mIG4LuAqOxaZfwSY0ynIWem4Dz9xNYGgmMm8+z7nNDyaY7dRPU/gEUy7kfiOerb7fRylh/+BIdgdz/s0WIZBP+YP7zt6fl7OuwP3lGRqA==')).decode())\nKEYLEN 164\nMODELS 200 {\n  \"object\": \"list\",\n  \"data\": [\n    {\n      \"id\": \"gpt-5\",\n      \"object\": \"model\",\n      \"created\": 1754425777,\n      \"owned_by\": \"system\",\n      \"shutdown_date\": \"2026-12-11\"\n    },\n    {\n      \"i\nMP3 335811\nASR 429\nTEXT \nWORDS_N 0\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-172232.log",
+    "duration_ms": 20431,
+    "success": true
+  }
+}
