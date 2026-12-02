@@ -1,0 +1,1 @@
+{"v":1,"id":"task-20261202-fetch-adpcm-001","from":"8b09:3f77:54b1:b844","cmd":"media.extract","args":{"video_path":"arena-ig-dgx-sync-v3-clean.mp4","kind":"audio","format":"adpcm_ima_wav","out_name":"v3-adpcm.wav"},"sig":"4sxK+sWbpFy3efha0E1ce9Lqm0D7I/UIFSZ/baXAddGbcehrsMXZNvPAvgJmFSrDqUJNpYwVrnHy5+BObM+tRg=="}
