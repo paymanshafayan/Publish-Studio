@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-v3-jpeg-001",
+  "replyTo": "task-20261202-ig-dgx-sync-v3-jpeg-001",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-02T11:14:10.074175+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp1jz1vwjAQQPf8imy2RWKCiBCKxFRVlZiQ6IYYbOcMAWK7dwmi/x47HbrA8nSfT3ddHzwOOY06oDdAVGhFsKqz/4rE0fEDs7YPcGIFK38T7hGA6DElRJFrWaW4i/ho5tvOjVTulWu1f8wHoKFU0dWHOg1ZVD1QkySLyWYjyagbbJZV1ZRT8Wfqr1/5LMpLOLFjYc5grptvHEFkATs3cLbdfX7l8Ziczf5+kXpVgzO+Be4DOP5WVzDUTEgE1XIhZAvTjhDZE2DkWss=')).decode())\n",
+    "stderr": "[mjpeg @ 000001f1848bec40] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.\n[mjpeg @ 000001f1822188c0] ff_frame_thread_encoder_init failed\n[vost#0:0/mjpeg @ 000001f18408ea80] [enc:mjpeg @ 000001f1821d14c0] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.\n[vf#0:0 @ 000001f182218c40] Error sending frames to consumers: Invalid argument\n[vf#0:0 @ 000001f182218c40] Task finished with error code: -22 (Invalid argument)\n[vf#0:0 @ 000001f182218c40] Terminating thread with return code -22 (Invalid argument)\n[vost#0:0/mjpeg @ 000001f18408ea80] [enc:mjpeg @ 000001f1821d14c0] Could not open encoder before EOF\n[vost#0:0/mjpeg @ 000001f18408ea80] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/mjpeg @ 000001f18408ea80] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2 @ 000001f182206cc0] Nothing was written into output file, because at least one of its streams received no packets.\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp1jz1vwjAQQPf8imy2RWKCiBCKxFRVlZiQ6IYYbOcMAWK7dwmi/x47HbrA8nSfT3ddHzwOOY06oDdAVGhFsKqz/4rE0fEDs7YPcGIFK38T7hGA6DElRJFrWaW4i/ho5tvOjVTulWu1f8wHoKFU0dWHOg1ZVD1QkySLyWYjyagbbJZV1ZRT8Wfqr1/5LMpLOLFjYc5grptvHEFkATs3cLbdfX7l8Ziczf5+kXpVgzO+Be4DOP5WVzDUTEgE1XIhZAvTjhDZE2DkWss=')).decode())\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 2, in <module>\n  File \"C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-ss', '8.0', '-i', 'C:/Jinus-Sandbox/test-ass.mp4', '-frames:v', '1', '-vf', 'scale=300:-1', '-q:v', '8', 'C:/Jinus-Sandbox/fr.jpg']' returned non-zero exit status 4294967274.\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-144410.log",
+    "duration_ms": 1920,
+    "success": false
+  }
+}
