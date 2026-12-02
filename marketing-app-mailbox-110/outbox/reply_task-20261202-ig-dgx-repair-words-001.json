@@ -1,0 +1,424 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-repair-words-001",
+  "replyTo": "task-20261202-ig-dgx-repair-words-001",
+  "cmd": "media.words",
+  "ok": true,
+  "at": "2026-12-02T10:45:34.179627+00:00",
+  "result": {
+    "success": true,
+    "video_path": "C:\\Jinus-Media\\arena-ig-dgx-repaired-clean-v2.mp4",
+    "text": "GTA 6'da araçlara nasıl kolayca erişebiliriz? Bunun için K-Cloner adlı bir cihaza ihtiyacımız var. Bu cihazı görev sırasında elde ediyorsunuz. Daha önce Randy için bu aracı almıştınız. Ardından bir görev geliyor ve buraya gelmeniz gerekiyor. Haritayı yakınlaştırıyorum. Neresi? Whistle County tarafı, tam bu bölge. Anahtarsız arabaları sadece bu yöntemle alabileceğimizi söylüyor. Arabayı bulduk. Şimdi nasıl yapıldığını görelim. Key Cloner'ı kullanıyoruz. Araba açıldı. İşte bu kadar basit. Normalde bu arabayı alamazsınız. Şimdi kaçmanız gerekiyor. Daha fazla oyun ipucu için sayfayı takip edin.",
+    "language": "Turkish",
+    "duration": 55.819001856,
+    "words": [
+      {
+        "word": "GTA",
+        "start": 0.1,
+        "end": 0.72
+      },
+      {
+        "word": "6'da",
+        "start": 0.72,
+        "end": 1.22
+      },
+      {
+        "word": "araçlara",
+        "start": 1.22,
+        "end": 1.76
+      },
+      {
+        "word": "nasıl",
+        "start": 1.76,
+        "end": 2.18
+      },
+      {
+        "word": "kolayca",
+        "start": 2.18,
+        "end": 2.74
+      },
+      {
+        "word": "erişebiliriz?",
+        "start": 2.74,
+        "end": 3.42
+      },
+      {
+        "word": "Bunun",
+        "start": 6.66,
+        "end": 6.84
+      },
+      {
+        "word": "için",
+        "start": 6.84,
+        "end": 7.22
+      },
+      {
+        "word": "K-Cloner",
+        "start": 7.22,
+        "end": 7.9
+      },
+      {
+        "word": "adlı",
+        "start": 7.9,
+        "end": 8.32
+      },
+      {
+        "word": "bir",
+        "start": 8.32,
+        "end": 8.58
+      },
+      {
+        "word": "cihaza",
+        "start": 8.58,
+        "end": 8.9
+      },
+      {
+        "word": "ihtiyacımız",
+        "start": 8.9,
+        "end": 9.56
+      },
+      {
+        "word": "var.",
+        "start": 9.56,
+        "end": 10.18
+      },
+      {
+        "word": "Bu",
+        "start": 10.18,
+        "end": 10.3
+      },
+      {
+        "word": "cihazı",
+        "start": 10.3,
+        "end": 10.8
+      },
+      {
+        "word": "görev",
+        "start": 10.8,
+        "end": 11.24
+      },
+      {
+        "word": "sırasında",
+        "start": 11.24,
+        "end": 11.66
+      },
+      {
+        "word": "elde",
+        "start": 11.66,
+        "end": 11.94
+      },
+      {
+        "word": "ediyorsunuz.",
+        "start": 11.94,
+        "end": 12.58
+      },
+      {
+        "word": "Daha",
+        "start": 13.58,
+        "end": 13.74
+      },
+      {
+        "word": "önce",
+        "start": 13.74,
+        "end": 14.04
+      },
+      {
+        "word": "Randy",
+        "start": 14.04,
+        "end": 14.44
+      },
+      {
+        "word": "için",
+        "start": 14.44,
+        "end": 14.66
+      },
+      {
+        "word": "bu",
+        "start": 14.66,
+        "end": 14.86
+      },
+      {
+        "word": "aracı",
+        "start": 14.86,
+        "end": 15.12
+      },
+      {
+        "word": "almıştınız.",
+        "start": 15.12,
+        "end": 16.22
+      },
+      {
+        "word": "Ardından",
+        "start": 16.22,
+        "end": 16.58
+      },
+      {
+        "word": "bir",
+        "start": 16.58,
+        "end": 16.78
+      },
+      {
+        "word": "görev",
+        "start": 16.78,
+        "end": 17.16
+      },
+      {
+        "word": "geliyor",
+        "start": 17.16,
+        "end": 17.44
+      },
+      {
+        "word": "ve",
+        "start": 17.44,
+        "end": 17.7
+      },
+      {
+        "word": "buraya",
+        "start": 17.7,
+        "end": 18.12
+      },
+      {
+        "word": "gelmeniz",
+        "start": 18.12,
+        "end": 18.8
+      },
+      {
+        "word": "gerekiyor.",
+        "start": 18.8,
+        "end": 19.82
+      },
+      {
+        "word": "Haritayı",
+        "start": 20.0,
+        "end": 20.3
+      },
+      {
+        "word": "yakınlaştırıyorum.",
+        "start": 20.3,
+        "end": 21.4
+      },
+      {
+        "word": "Neresi?",
+        "start": 21.4,
+        "end": 21.8
+      },
+      {
+        "word": "Whistle",
+        "start": 22.14,
+        "end": 22.46
+      },
+      {
+        "word": "County",
+        "start": 22.46,
+        "end": 22.96
+      },
+      {
+        "word": "tarafı,",
+        "start": 22.96,
+        "end": 23.58
+      },
+      {
+        "word": "tam",
+        "start": 23.58,
+        "end": 23.76
+      },
+      {
+        "word": "bu",
+        "start": 23.76,
+        "end": 23.94
+      },
+      {
+        "word": "bölge.",
+        "start": 23.94,
+        "end": 24.84
+      },
+      {
+        "word": "Anahtarsız",
+        "start": 27.14,
+        "end": 27.88
+      },
+      {
+        "word": "arabaları",
+        "start": 27.88,
+        "end": 28.5
+      },
+      {
+        "word": "sadece",
+        "start": 28.5,
+        "end": 28.98
+      },
+      {
+        "word": "bu",
+        "start": 28.98,
+        "end": 29.36
+      },
+      {
+        "word": "yöntemle",
+        "start": 29.36,
+        "end": 29.94
+      },
+      {
+        "word": "alabileceğimizi",
+        "start": 29.94,
+        "end": 30.88
+      },
+      {
+        "word": "söylüyor.",
+        "start": 30.88,
+        "end": 31.84
+      },
+      {
+        "word": "Arabayı",
+        "start": 32.9,
+        "end": 33.26
+      },
+      {
+        "word": "bulduk.",
+        "start": 33.26,
+        "end": 34.34
+      },
+      {
+        "word": "Şimdi",
+        "start": 34.34,
+        "end": 34.36
+      },
+      {
+        "word": "nasıl",
+        "start": 34.36,
+        "end": 34.64
+      },
+      {
+        "word": "yapıldığını",
+        "start": 34.64,
+        "end": 35.1
+      },
+      {
+        "word": "görelim.",
+        "start": 35.1,
+        "end": 35.98
+      },
+      {
+        "word": "Key",
+        "start": 36.02,
+        "end": 36.26
+      },
+      {
+        "word": "Cloner'ı",
+        "start": 36.26,
+        "end": 36.72
+      },
+      {
+        "word": "kullanıyoruz.",
+        "start": 36.72,
+        "end": 37.24
+      },
+      {
+        "word": "Araba",
+        "start": 44.92,
+        "end": 45.26
+      },
+      {
+        "word": "açıldı.",
+        "start": 45.26,
+        "end": 45.64
+      },
+      {
+        "word": "İşte",
+        "start": 46.48,
+        "end": 46.72
+      },
+      {
+        "word": "bu",
+        "start": 46.72,
+        "end": 47.08
+      },
+      {
+        "word": "kadar",
+        "start": 47.08,
+        "end": 47.3
+      },
+      {
+        "word": "basit.",
+        "start": 47.3,
+        "end": 48.08
+      },
+      {
+        "word": "Normalde",
+        "start": 48.08,
+        "end": 48.5
+      },
+      {
+        "word": "bu",
+        "start": 48.5,
+        "end": 48.86
+      },
+      {
+        "word": "arabayı",
+        "start": 48.86,
+        "end": 49.28
+      },
+      {
+        "word": "alamazsınız.",
+        "start": 49.28,
+        "end": 49.98
+      },
+      {
+        "word": "Şimdi",
+        "start": 50.78,
+        "end": 51.1
+      },
+      {
+        "word": "kaçmanız",
+        "start": 51.1,
+        "end": 51.8
+      },
+      {
+        "word": "gerekiyor.",
+        "start": 51.8,
+        "end": 52.24
+      },
+      {
+        "word": "Daha",
+        "start": 52.84,
+        "end": 52.98
+      },
+      {
+        "word": "fazla",
+        "start": 52.98,
+        "end": 53.36
+      },
+      {
+        "word": "oyun",
+        "start": 53.36,
+        "end": 53.76
+      },
+      {
+        "word": "ipucu",
+        "start": 53.76,
+        "end": 54.04
+      },
+      {
+        "word": "için",
+        "start": 54.04,
+        "end": 54.32
+      },
+      {
+        "word": "sayfayı",
+        "start": 54.32,
+        "end": 54.9
+      },
+      {
+        "word": "takip",
+        "start": 54.9,
+        "end": 55.24
+      },
+      {
+        "word": "edin.",
+        "start": 55.24,
+        "end": 55.52
+      }
+    ],
+    "duration_ms": 3090,
+    "ok": true
+  }
+}
