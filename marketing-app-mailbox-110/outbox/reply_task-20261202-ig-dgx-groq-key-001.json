@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-groq-key-001",
+  "replyTo": "task-20261202-ig-dgx-groq-key-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T11:31:02.916607+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqFkl1v2yAUhu/9K7jDZBQ3kyZNnnxRTd4UbUq7rppUpZFF7BOP1AYKhyz59wOn6tqb5Yav83LO+xxQozUOifG8H8yG77zRPLhhUBvh4CmAx6yVuvPVap1tjSNWIlGarOjnsrDO7KBFX+yUDv5iPxdzcVnMZsVMpDyUnxGB3v9Pcy4+5TjKcTgrwgPSdZmRieRdlUhFGvJIwx20wXm1h+rOBWCRMujuBTfBTtfidbUlUh/zQzqzJIWnZU616aAZTRcG8NGM2J+cOxhAenh4+KP0RdBWto/QUcZK0hqN0SVkBN2xJFgZCzq3HHRrOqX7igbcfqQcnDPOV1T12jigLL6J7HKWETi0YPF1omiOfr29/kGTJRTBWnA5I9Ek7f1jczqOEGTiEzLGdZfHmkOsjIyxzDqlMaff6vsvi+/1T8on5aqcX67Z1IxwevnfiNaXRSGtEr0zT6I1Y5EApCr28yL2AQY/9TvBxYquevujRNxOwIGjGsEErOYf2Kfn+sv6jvLAnfAoMfgXWFJPkzKaSE+gfCvHo4UcmGgaLUdoGu7RxX10/z7ZfxZf39TLq0VTL39RvjFmyI1Pv0w5o0UP/wRXN4sm9oGmtvwFGxgF3A==')).decode())\nKEYFILES [('C:/projects/jinus-v1.1.0\\\\package-lock.json', 196236), ('C:/projects/jinus-v1.1.0\\\\server\\\\BazinoMarketing\\\\settings.json', 2769), ('C:/projects/jinus-v1.1.0\\\\server\\\\data\\\\jinus_v1_secrets.json', 4513), ('C:/projects/jinus-v1.1.0\\\\server\\\\data\\\\jinus_v1_settings.json', 4598), ('C:/projects/jinus-v1.1.0\\\\server\\\\data\\\\memory\\\\insights.json', 1676)]\nNET https://api.groq.com/openai/v1/models HTTPError HTTP Error 403: Forbidden\nOPENAI_ENV True\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-150102.log",
+    "duration_ms": 6141,
+    "success": true
+  }
+}
