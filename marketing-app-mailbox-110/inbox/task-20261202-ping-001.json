@@ -1,1 +1,0 @@
-{"v":1,"id":"task-20261202-ping-001","from":"8b09:3f77:54b1:b844","cmd":"os.run","args":{"command":"python -c print('pong')"},"sig":"MLdFvS6zBibhn/mNnQj60Ke4wURVFl9RUYOkvdg/xC9OWSa9kNWIr6kmw2XdPk9ehQAllxd/vKFSOdMndxu8gw=="}
