@@ -1,0 +1,19 @@
+{
+  "job_id": "arena-e84d42e4-family-status-20261201-001",
+  "updated_at": "2026-12-02T08:27:09+0000",
+  "status": "completed",
+  "services": {
+    "wangp": "active",
+    "freevideo-api": "active",
+    "cloudflared-wangp-web": "active",
+    "cloudflared-wangp-mcp": "active",
+    "cloudflared-tunnel": "active",
+    "repo-bridge": "active"
+  },
+  "tunnels": {
+    "cloudflared-wangp-web": "https://library-louisiana-treasure-custody.trycloudflare.com",
+    "cloudflared-wangp-mcp": "https://pork-pairs-pad-affair.trycloudflare.com",
+    "cloudflared-tunnel": "https://divide-coleman-applicable-twiki.trycloudflare.com"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090, 1 MiB, 32607 MiB, 0 %"
+}
