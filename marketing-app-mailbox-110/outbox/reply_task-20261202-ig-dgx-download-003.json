@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-download-003",
+  "replyTo": "task-20261202-ig-dgx-download-003",
+  "cmd": "instagram.download",
+  "ok": true,
+  "at": "2026-12-02T10:15:56.758109+00:00",
+  "result": {
+    "success": true,
+    "error": null,
+    "post_id": "DgXqLayBsH1",
+    "post_url": "https://www.instagram.com/p/DgXqLayBsH1/",
+    "video_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1.mp4",
+    "queue_video_path": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\media\\instagram_DgXqLayBsH1.mp4",
+    "cover_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1-cover.jpg",
+    "caption_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1-caption.txt",
+    "audio_file": "C:\\Jinus-Media\\instagram_DgXqLayBsH1.mp3",
+    "srt_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1.srt",
+    "transcript": " چجوری هر ماشینی توی جی تیه شیش رو بتونیم راحت سرغت کنیم یا بدوزیم یه چیزی باید داشته باشیم به اسم کی کلونر که توی این معمولیت باید شما به دستش بیارید شما قبلا برای رندی این ماشین سرغت کردید بعدش یه معمولیت بتونیده که باید بیاد اینجا این مرد زوم موس میکنم کجا؟ سمت وایستل کانتی این قسمتش خب میگه ماشین هایی که کیلس هستن فقط از این طریق باید سلقت شون بکنید خب ماشین رو پیدا کردیم حالا روش دوزدیش این شکلیه از کیلونه رو استفاده میکنیم ماشین باز شد به همین سادگی تو حالت عادی شما نمیتونید این ماشین رو بدوستید و حالا باید فرار کنید ترفنده به بعدی حتما پیجو فالو کنید برای برنامه دیگر",
+    "transcript_language": "Persian",
+    "has_srt": true,
+    "duration_ms": 9069,
+    "ok": true
+  }
+}
