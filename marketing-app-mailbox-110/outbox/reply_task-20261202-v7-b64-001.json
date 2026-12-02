@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-v7-b64-001",
+  "replyTo": "task-20261202-v7-b64-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T14:48:31.655004+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNrLzC3ILypRSEosTjUz0anKyUziSrLNL0jN01B3ttL3yswrLdYNTsxLScqv0M9M1y0z183NrNBLzUtW11EvSlLX1CtKTUzR0OQiqCXJzASopRyoo7wosyRVA2IjSBhoWH4KUEBTLyUVzNLU5Cooyswr0VB3AmnKAZqMRTVQFQDf7DvK')).decode())\nB64 6564752\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-181831.log",
+    "duration_ms": 1611,
+    "success": true
+  }
+}
