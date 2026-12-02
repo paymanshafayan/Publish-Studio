@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261202-ig-dgx-sync-001",
+  "replyTo": "task-20261202-ig-dgx-sync-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-02T10:27:29.791990+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('base64').b64decode('aW1wb3J0IHN1YnByb2Nlc3MKZj0nWzE6YV1hZGVsYXk9MTAwfDEwMFthMV07WzI6YV1hZGVsYXk9MTU1MDB8MTU1MDBbYTJdO1szOmFdYXNwbGl0PTJbeF1beV07W3hdYXRyaW09MDo1LjIsYXNldHB0cz1QVFMtU1RBUlRQVFMsYWRlbGF5PTM0MDAwfDM0MDAwW2EzXTtbeV1hdHJpbT1zdGFydD01LjIsYXNldHB0cz1QVFMtU1RBUlRQVFMsYWRlbGF5PTQ2MDAwfDQ2MDAwW2E0XTtbYTFdW2EyXVthM11bYTRdYW1peD1pbnB1dHM9NDpkdXJhdGlvbj1sb25nZXN0Om5vcm1hbGl6ZT0wLGFwYWRbYV0nCmE9WydmZm1wZWcnLCcteScsJy1pJywnQzovSmludXMtTWVkaWEvYXJlbmEtaWctZGd4LXR1cmtpc2gtY2xlYW4ubXA0JywnLWknLCdDOi9KaW51cy1TYW5kYm94L2lnLWRneC1kdWItMS5tcDMnLCctaScsJ0M6L0ppbnVzLVNhbmRib3gvaWctZGd4LWR1Yi0yLm1wMycsJy1pJywnQzovSmludXMtU2FuZGJveC9pZy1kZ3gtZHViLTMubXAzJywnLWZpbHRlcl9jb21wbGV4JyxmLCctbWFwJywnMDp2JywnLW1hcCcsJ1thXScsJy1jOnYnLCdjb3B5JywnLWM6YScsJ2FhYycsJy10JywnNTUuODE5JywnLW1vdmZsYWdzJywnK2Zhc3RzdGFydCcsJ0M6L0ppbnVzLU1lZGlhL2FyZW5hLWlnLWRneC10dXJraXNoLXN5bmMubXA0J10Kcj1zdWJwcm9jZXNzLnJ1bihhLGNhcHR1cmVfb3V0cHV0PVRydWUsdGV4dD1UcnVlLHRpbWVvdXQ9OTApO3ByaW50KCdFWElUJyxyLnJldHVybmNvZGUsci5zdGRlcnJbLTEwMDA6XSk7YXNzZXJ0IHIucmV0dXJuY29kZT09MAo=').decode())\nEXIT 0    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf63.1.101\n  Stream #0:0(und): Video: h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, q=2-31, 10118 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      encoder         : Lavc63.1.101 libx264\n  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, mono, fltp, 69 kb/s\n    Metadata:\n      encoder         : Lavc63.1.101 aac\nframe= 1433 fps=0.0 q=-1.0 size=   32512KiB time=00:00:23.88 bitrate=11151.7kbits/s speed=46.6x elapsed=0:00:00.51    \n[mp4 @ 0000028b9d473080] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0000028b9b656400] video:68924KiB audio:345KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.093575%\nframe= 3348 fps=3092 q=-1.0 Lsize=   69333KiB time=00:00:55.81 bitrate=10175.4kbits/s speed=51.6x elapsed=0:00:01.08    \n[aac @ 0000028b9d474680] Qavg: 21614.045\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261202-135729.log",
+    "duration_ms": 2717,
+    "success": true
+  }
+}
