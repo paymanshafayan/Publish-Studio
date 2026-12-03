@@ -1,0 +1,8 @@
+{
+  "job_id": "arena-e84d42e4-mona-i2v-probe-20261203-004",
+  "updated_at": "2026-12-03T09:04:14+0000",
+  "status": "queued",
+  "render_job_id": "wg_20261203_090414_a59e23",
+  "queue_size": 1,
+  "ack_seconds": 0.6
+}
