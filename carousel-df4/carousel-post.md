@@ -56,19 +56,16 @@
 
 ## Instagram açıklaması (kopyala-yapıştır)
 
+> Tam set (4 varyant + hashtag) için: [`captions-tr.md`](captions-tr.md)
+
 ```
-GTA'da 28 hile kodu — hepsi tek listede 🎮🔥
+Her gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮
 
-1️⃣ Silah ve can: 1–7
-2️⃣ Polis ve araç: 8–14
-3️⃣ Araçlar: 15–21
-4️⃣ Dünya ve hareket: 22–28
+Bir daha unutmamak için gönderiyi kaydet 🔖
 
-Detaylı liste için kaydır 👉 ve mutlaka KAYDET, bir gün lazım olacak.
+28 hile kodunun tamamı kaydırınca seni bekliyor 👉
 
-Her hafta yeni GTA hileleri için @bazinopro'yu takip et.
-
-#GTA #GTA6 #GTAHileleri #HileKodları #OyunHileleri #Gaming #PlayStation #Bazino #Oyun #Gamer
+#GTA #GTA6 #GTAHileleri #HileKodları #OyunTüyoları #Gaming #PlayStation #Bazino #Oyun #Gamer #GTAV #TürkçeOyun
 ```
 
 ---
