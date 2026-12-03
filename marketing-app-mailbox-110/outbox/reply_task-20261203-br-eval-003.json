@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "id": "task-20261203-br-eval-003",
+  "replyTo": "task-20261203-br-eval-003",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-12-03T09:10:01.221712+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "play": [],
+      "files": [],
+      "xmlFiles": [],
+      "poster": ""
+    },
+    "type": "object",
+    "duration_ms": 587,
+    "ok": true
+  }
+}
