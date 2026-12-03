@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "id": "task-20261203-dlswap-001",
+  "replyTo": "task-20261203-dlswap-001",
+  "cmd": "media.download_github",
+  "ok": true,
+  "at": "2026-12-03T09:45:13.240827+00:00",
+  "result": {
+    "ok": true,
+    "success": true,
+    "filename": "swap-016.mp4",
+    "path": "C:\\Jinus-Media\\swap-016.mp4",
+    "preview_url": "/media/swap-016.mp4",
+    "size_bytes": 4029621,
+    "size_mb": 3.84,
+    "download_mode": "github_api_authenticated",
+    "asset_id": 826496920,
+    "source_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-swap-verify-20261203-016/arena-e84d42e4-swap-verify-20261203-016.mp4",
+    "duration_ms": 8789,
+    "duration_sec": 3.75,
+    "width": 576,
+    "height": 1024,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  }
+}
