@@ -1,0 +1,8 @@
+{
+  "job_id": "arena-e84d42e4-i2v-576-20261203-011",
+  "updated_at": "2026-12-03T09:17:18+0000",
+  "status": "queued",
+  "render_job_id": "wg_20261203_091718_9d75e3",
+  "queue_size": 1,
+  "ack_seconds": 0.61
+}
