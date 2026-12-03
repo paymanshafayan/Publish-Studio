@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "id": "task-20261203-br-eval-002",
+  "replyTo": "task-20261203-br-eval-002",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-12-03T09:09:21.660139+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "entries": [],
+      "perf": [
+        "https://static.cdninstagram.com/rsrc.php/v5/yv/l/0,cross/tELmPIpYhu4Nl3UcwSygzBHxOwOSBCQT5cmNHI_RnZ5Gqhj2K6RnmvHF8momuZ_hrPfgQe914iiBfONMKn3YhINqU49pVNahkCks97xFZK--hB.css",
+        "https://static.cdninstagram.com/rsrc.php/v4/yV/r/4TIaCUipoyD.js",
+        "https://static.cdninstagram.com/rsrc.php/v4iDeN4/yx/l/en_US-j/alQ_BNZ4fChYHo3H4cjG8c-vnJlkudFndJvBW_JJiBq2KWJWT_1lbbK2n7XzoaCtdYXG6DuCYABEsdMtcT1N1Si70_uye9hpj8kxm4prcwGjCn59Pydat_XdOC6V9WFq-lqWU4DrzboiS03Xg2UuH0rHBPQJTkIcBTKhFB9Mrzyri-nmnOJmFNN1IS_l89zcCCFncPe0qnL2dG90HCOTcOskYm7A7qjHOOO5kST-Qx8lcabVTDOwgx-s7CoHn42DHgaRwGYmCK-32US51M8RWjhB3uyP1jAdmh5DEndjkKeHWrECl3_n2Jc9FVqcd252S-KrBJoNka.js",
+        "https://static.cdninstagram.com/rsrc.php/v4iK5P4/yL/l/en_US-j/kUVWD9Viaf3W5HWtaolm2rAoCzZIzWx1plk8wuHWN_4c4vASjz9tyI-9S0fnLVZoHQmhZndUCaSoPC_GObXIkqHmq0x0zSZV_rs.js",
+        "https://static.cdninstagram.com/rsrc.php/v4ilUB4/yq/l/en_US-j/z50pqO7XKTI.js"
+      ],
+      "blobs": 0
+    },
+    "type": "object",
+    "duration_ms": 463,
+    "ok": true
+  }
+}
