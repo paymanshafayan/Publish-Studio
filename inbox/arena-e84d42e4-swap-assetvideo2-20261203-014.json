@@ -1,0 +1,12 @@
+{
+  "type": "render",
+  "mode": "v2v",
+  "model": "minimax-h3",
+  "v2v_type": "swap",
+  "video_url": "https://www.instagram.com/p/DgP-twlPPjY/",
+  "image": "assets://mona/mona-bazino-character-sheet.jpg",
+  "prompt": "Replace the woman in the video with the woman from the reference image, preserving the original motion, framing and audio.",
+  "resolution": "576x1024",
+  "length": 121,
+  "audio": true
+}
