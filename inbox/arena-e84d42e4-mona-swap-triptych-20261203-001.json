@@ -1,0 +1,12 @@
+{
+  "type": "render",
+  "mode": "v2v",
+  "model": "minimax-h3",
+  "v2v_type": "swap",
+  "video_url": "https://www.instagram.com/p/DgDRCzjItx1/",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+  "prompt": "Full character replacement driven by the reference video. Use the reference video as the complete motion, camera and performance guide: preserve its framing, camera movement, body motion, gestures, head movement and timing exactly, one continuous shot with no new cuts. Replace the visible lead performer with the person in the reference image and keep that identity perfectly consistent in every frame, front view and profile. Preserve the original speaking behaviour and lip-sync timing from the reference video and keep its original audio untouched, including music and room sound. Natural photorealistic skin, hair and lighting matching the reference image. No scene changes, no added text, no style drift.",
+  "resolution": "576x1024",
+  "length": 243,
+  "audio": true
+}
