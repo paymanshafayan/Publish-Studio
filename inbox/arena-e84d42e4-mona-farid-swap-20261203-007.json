@@ -1,0 +1,12 @@
+{
+  "type": "render",
+  "mode": "v2v",
+  "model": "minimax-h3",
+  "v2v_type": "swap",
+  "video_url": "https://www.instagram.com/p/DgP-twlPPjY/",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+  "prompt": "Two-character identity replacement driven by the reference video. Keep the reference video as the complete motion, camera, timing and audio guide: same framing, same camera movement, same body motion, gestures and lip-sync timing, one continuous shot, no new cuts. Replace the female lead with the woman whose identity comes from the reference image, and replace the male lead with the man whose identity comes from the second reference image. Keep each identity consistent and anchored to its own performer in every frame, including profile and wide shots. Male performer stays male, female stays female; never mix or swap their faces, clothing, hair or body proportions. Preserve the original audio untouched. Photorealistic skin, hair and lighting matching both references. No text, no scene changes, no style drift.",
+  "resolution": "576x1024",
+  "length": 243,
+  "audio": true
+}
