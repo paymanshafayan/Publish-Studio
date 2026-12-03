@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "id": "task-20261129-ig-df4-download-001",
+  "replyTo": "task-20261129-ig-df4-download-001",
+  "cmd": "instagram.download",
+  "ok": true,
+  "at": "2026-12-03T06:59:54.614728+00:00",
+  "result": {
+    "success": true,
+    "error": null,
+    "post_id": "Df4FlsNMKVr",
+    "post_url": "https://www.instagram.com/p/Df4FlsNMKVr/",
+    "video_path": "C:\\Jinus-Media\\instagram_Df4FlsNMKVr.mp4",
+    "queue_video_path": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\media\\instagram_Df4FlsNMKVr.mp4",
+    "cover_path": "C:\\Jinus-Media\\instagram_Df4FlsNMKVr-cover.jpg",
+    "caption_path": "C:\\Jinus-Media\\instagram_Df4FlsNMKVr-caption.txt",
+    "audio_file": "C:\\Jinus-Media\\instagram_Df4FlsNMKVr.mp3",
+    "srt_path": "C:\\Jinus-Media\\instagram_Df4FlsNMKVr.srt",
+    "transcript": " It was a girl",
+    "transcript_language": "English",
+    "has_srt": true,
+    "duration_ms": 81621,
+    "ok": true
+  }
+}
