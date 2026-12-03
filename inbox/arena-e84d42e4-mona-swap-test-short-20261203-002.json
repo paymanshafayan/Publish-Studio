@@ -1,0 +1,12 @@
+{
+  "type": "render",
+  "mode": "v2v",
+  "model": "minimax-h3",
+  "v2v_type": "swap",
+  "video_url": "https://www.instagram.com/p/DgDRCzjItx1/",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+  "prompt": "Character replacement guided by the reference video; preserve its motion, framing and timing, keep the original audio.",
+  "resolution": "704x1280",
+  "length": 49,
+  "audio": true
+}
