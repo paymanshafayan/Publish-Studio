@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-i2v-576-20261203-011",
-  "updated_at": "2026-12-03T09:17:18+0000",
-  "status": "queued",
+  "updated_at": "2026-12-03T09:19:55+0000",
+  "status": "completed",
   "render_job_id": "wg_20261203_091718_9d75e3",
-  "queue_size": 1,
-  "ack_seconds": 0.61
+  "render_seconds": 153.91,
+  "size_bytes": 7331933,
+  "sha256": "70fec0c691aa5c4bdcf01ef63f6d6739df8cda9721f7c4d9b354cabcdfe169af",
+  "total_seconds": 157.27,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-i2v-576-20261203-011",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-i2v-576-20261203-011/arena-e84d42e4-i2v-576-20261203-011.mp4"
 }
