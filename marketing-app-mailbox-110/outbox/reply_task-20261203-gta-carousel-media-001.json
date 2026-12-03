@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261203-gta-carousel-media-001",
+  "replyTo": "task-20261203-gta-carousel-media-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-03T08:33:41.906442+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqVkstOwzAQRff9iuwchyRtJNhE6go2LACB2NUVcuJJ6zaJjccuFV9PnLbpg4eEZXlxNZ57j8ey0crYQGG8qFUxqpQJCo4QyDaYGXKbM23UCkqLbCVbh8kmS7N0whou60Jts2zCtCtqicvk3YEDEo+C0/VHCwM1dE7sQ7aJazUv1yA6EZUzJSDjWg/1iQBcW6UZgtmAYYJbfuE7z3tjWXUoqeZ2mUoU0oQehuZDKM+HrujxSANCchKTNB3vdt8q2cnz/IxEc8RBaKYHk5WSbe8R77vRoUgb2dqQ3N2/kPik4g22Ei2S+DxnQ483v0E09DyMp6g8A3azAxH60aX+CJsrMo5EdR0RSvNDhIejmQ/S8gbCig7aAizKTy/tIkCNkF9iPD4NILT/JSVvhY9w9P5j1lHETt82NlA6g3ID01fjgM7ym/1z792eu8jeYBfod1xf8xNxEPyD+Qv0lfEW')).decode())\nDIR C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue media_exists True\nM df4-carousel-slide-01.jpg 401839\nM df4-carousel-slide-02.jpg 377132\nM df4-carousel-slide-03.jpg 375886\nM df4-carousel-slide-04.jpg 335668\nM df4-carousel-slide-05.jpg 329119\nM df4-carousel-slide-06.jpg 416372\nM instagram_Df4FlsNMKVr-cover.jpg 218284\nM instagram_Df4FlsNMKVr.mp4 802131\nNODIR C:\\projects\\jinus-v1.1.0\\release\\win-unpacked\\resources\\app\\jinus-v1-desktop\\server\\data\\publish-queue\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261203-120341.log",
+    "duration_ms": 1974,
+    "success": true
+  }
+}
