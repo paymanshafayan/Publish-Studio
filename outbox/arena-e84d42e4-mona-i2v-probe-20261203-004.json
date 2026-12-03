@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-mona-i2v-probe-20261203-004",
-  "updated_at": "2026-12-03T09:04:14+0000",
-  "status": "queued",
+  "updated_at": "2026-12-03T09:05:23+0000",
+  "status": "completed",
   "render_job_id": "wg_20261203_090414_a59e23",
-  "queue_size": 1,
-  "ack_seconds": 0.6
+  "render_seconds": 66.83,
+  "size_bytes": 3503977,
+  "sha256": "0b42ce6b96d44614a32b197930f5c7f3a11a46d4991754525e3b4fd6d80d3d70",
+  "total_seconds": 70.09,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-mona-i2v-probe-20261203-004",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-i2v-probe-20261203-004/arena-e84d42e4-mona-i2v-probe-20261203-004.mp4"
 }
