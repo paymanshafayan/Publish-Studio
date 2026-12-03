@@ -1,0 +1,19 @@
+{
+  "job_id": "arena-e84d42e4-status-20261203-001",
+  "updated_at": "2026-12-03T08:59:15+0000",
+  "status": "completed",
+  "services": {
+    "wangp": "active",
+    "freevideo-api": "active",
+    "cloudflared-wangp-web": "active",
+    "cloudflared-wangp-mcp": "active",
+    "cloudflared-tunnel": "active",
+    "repo-bridge": "active"
+  },
+  "tunnels": {
+    "cloudflared-wangp-web": "https://kodak-unlikely-translation-national.trycloudflare.com",
+    "cloudflared-wangp-mcp": "https://grade-populations-television-nitrogen.trycloudflare.com",
+    "cloudflared-tunnel": "https://donate-seem-changed-sorts.trycloudflare.com"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090, 516 MiB, 32607 MiB, 0 %"
+}
