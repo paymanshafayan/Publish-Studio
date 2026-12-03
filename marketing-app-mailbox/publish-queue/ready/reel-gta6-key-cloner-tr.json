@@ -16,7 +16,7 @@
   ],
   "ScheduledAt": "2026-12-03T17:00:00+03:00",
   "scheduled_at": "2026-12-03T17:00:00+03:00",
-  "timezone": "Asia/Nicosia (+03:00)",
+  "timezone": "Europe/Nicosia",
   "platforms": [
     "instagram",
     "youtube_shorts",
@@ -28,5 +28,7 @@
   "Caption": "GTA 6’da anahtarsız arabaları saniyeler içinde çalmanın gizli yolu! 🚗🔑\n\nBu görevde Key Cloner cihazını aldıktan sonra kilitli ve anahtarsız tüm araçların kapısını tek hamlede açıp kaçabilirsiniz. Normal şartlarda çalamadığınız arabalar artık elinizin altında!\n\nHer gün yeni bir taktik öğrenmek için Bazino sayfasını takip etmeyi unutma. Unutmamak için bu gönderiyi mutlaka kaydet! 💾🔥\n\n#GTA6 #GTAVITurkiye #OyunTaktikleri #Bazino #GTATips",
   "caption": "GTA 6’da anahtarsız arabaları saniyeler içinde çalmanın gizli yolu! 🚗🔑\n\nBu görevde Key Cloner cihazını aldıktan sonra kilitli ve anahtarsız tüm araçların kapısını tek hamlede açıp kaçabilirsiniz. Normal şartlarda çalamadığınız arabalar artık elinizin altında!\n\nHer gün yeni bir taktik öğrenmek için Bazino sayfasını takip etmeyi unutma. Unutmamak için bu gönderiyi mutlaka kaydet! 💾🔥\n\n#GTA6 #GTAVITurkiye #OyunTaktikleri #Bazino #GTATips",
   "status": "ready",
-  "cover_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg"
+  "cover_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg",
+  "scheduledFor": "2026-12-03T17:00:00+03:00",
+  "publishAt": "2026-12-03T17:00:00+03:00"
 }
