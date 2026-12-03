@@ -19,8 +19,8 @@
   "scheduledFor": "2026-12-03T18:00:00+03:00",
   "scheduled_at": "2026-12-03T18:00:00+03:00",
   "timezone": "Europe/Istanbul",
-  "Caption": "GTA'da 28 hile kodu — hepsi tek listede 🎮🔥\n\n1️⃣ Silah ve can: 1–7\n2️⃣ Polis ve araç: 8–14\n3️⃣ Araçlar: 15–21\n4️⃣ Dünya ve hareket: 22–28\n\nHer gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮\nBir daha unutmamak için gönderiyi kaydet 🔖\n\n28 hile kodunun tamamı kaydırınca seni bekliyor 👉",
-  "caption": "GTA'da 28 hile kodu — hepsi tek listede 🎮🔥\n\n1️⃣ Silah ve can: 1–7\n2️⃣ Polis ve araç: 8–14\n3️⃣ Araçlar: 15–21\n4️⃣ Dünya ve hareket: 22–28\n\nHer gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮\nBir daha unutmamak için gönderiyi kaydet 🔖\n\n28 hile kodunun tamamı kaydırınca seni bekliyor 👉",
+  "Caption": "GTA için 28 hile kodu — ikonlar, tuşlar ve yönlerle tek rehber 🎮🔥\n\n1️⃣ Her kod artık 4 parçadan oluşuyor: sayı, ikon, butonlar ve yön sembolleri\n2️⃣ PlayStation kolunda ekrandaki sırayla bas\n3️⃣ 28 kodun tamamı tek gönderide — kaydır, kaydet, bir daha aramana gerek yok\n\nHer gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮\nBir daha unutmamak için gönderiyi kaydet 🔖",
+  "caption": "GTA için 28 hile kodu — ikonlar, tuşlar ve yönlerle tek rehber 🎮🔥\n\n1️⃣ Her kod artık 4 parçadan oluşuyor: sayı, ikon, butonlar ve yön sembolleri\n2️⃣ PlayStation kolunda ekrandaki sırayla bas\n3️⃣ 28 kodun tamamı tek gönderide — kaydır, kaydet, bir daha aramana gerek yok\n\nHer gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮\nBir daha unutmamak için gönderiyi kaydet 🔖",
   "Hashtags": "#GTA #GTA6 #GTAHileleri #HileKodları #OyunTüyoları #Gaming #PlayStation #Bazino #Oyun #Gamer #GTAV #TürkçeOyun",
   "cta": "Kaydet + takip et (@bazinopro)",
   "productionStatus": "final",
@@ -36,62 +36,63 @@
     "url": "https://www.instagram.com/p/Df4FlsNMKVr/",
     "note": "28 kodlu menü listesi referans reelden birebir okundu; kod adları İngilizce, açıklamalar Türkçe."
   },
-  "slideCount": 6,
+  "slideCount": 9,
   "media": [
     {
-      "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-01.jpg",
-      "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-01.jpg",
+      "path": "carousel-df4/slides/slide-01-cover.jpg",
+      "previewPath": "carousel-df4/slides/slide-01-cover.jpg",
       "type": "image",
-      "slide": 1,
-      "slideType": "cover",
-      "slideTitle": "28 HİLE KODU",
-      "role": "Kapak"
+      "slide": 1
     },
     {
-      "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-02.jpg",
-      "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-02.jpg",
+      "path": "carousel-df4/slides/slide-02-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-02-codes.jpg",
       "type": "image",
-      "slide": 2,
-      "slideType": "list",
-      "slideTitle": "KOD 1–7",
-      "role": "Bölüm 1 — Silah ve can"
+      "slide": 2
     },
     {
-      "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-03.jpg",
-      "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-03.jpg",
+      "path": "carousel-df4/slides/slide-03-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-03-codes.jpg",
       "type": "image",
-      "slide": 3,
-      "slideType": "list",
-      "slideTitle": "KOD 8–14",
-      "role": "Bölüm 2 — Polis ve araç"
+      "slide": 3
     },
     {
-      "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-04.jpg",
-      "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-04.jpg",
+      "path": "carousel-df4/slides/slide-04-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-04-codes.jpg",
       "type": "image",
-      "slide": 4,
-      "slideType": "list",
-      "slideTitle": "KOD 15–21",
-      "role": "Bölüm 3 — Araçlar"
+      "slide": 4
     },
     {
-      "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-05.jpg",
-      "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-05.jpg",
+      "path": "carousel-df4/slides/slide-05-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-05-codes.jpg",
       "type": "image",
-      "slide": 5,
-      "slideType": "list",
-      "slideTitle": "KOD 22–28",
-      "role": "Bölüm 4 — Dünya ve hareket"
+      "slide": 5
     },
     {
-      "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-06.jpg",
-      "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-06.jpg",
+      "path": "carousel-df4/slides/slide-06-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-06-codes.jpg",
       "type": "image",
-      "slide": 6,
-      "slideType": "closing",
-      "slideTitle": "KAYDET + TAKİP ET",
-      "role": "Kapanış"
+      "slide": 6
+    },
+    {
+      "path": "carousel-df4/slides/slide-07-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-07-codes.jpg",
+      "type": "image",
+      "slide": 7
+    },
+    {
+      "path": "carousel-df4/slides/slide-08-codes.jpg",
+      "previewPath": "carousel-df4/slides/slide-08-codes.jpg",
+      "type": "image",
+      "slide": 8
+    },
+    {
+      "path": "carousel-df4/slides/slide-09-closing.jpg",
+      "previewPath": "carousel-df4/slides/slide-09-closing.jpg",
+      "type": "image",
+      "slide": 9
     }
   ],
-  "notes": "Carousel 6 slayt (2–10 aralığında) · 1080x1351 · TR metin · BAZINO v2 şablonu · yayın saati Kıbrıs (+03:00)."
+  "notes": "9 slayt · 1080x1351 · her satir: sayi + ikon + R1/R2/L1/L2 + yon sembolleri · kaynak gorsel referansindan okundu",
+  "SlideCount": 9
 }

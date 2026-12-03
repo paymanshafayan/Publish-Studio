@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "file": "carousel-df4/slides/slide-01-cover.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-02-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-03-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-04-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-05-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-06-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-07-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-08-codes.jpg",
+      "w": 1080,
+      "h": 1351
+    },
+    {
+      "file": "carousel-df4/slides/slide-09-closing.jpg",
+      "w": 1080,
+      "h": 1351
+    }
+  ],
+  "total": 9,
+  "codes": 28
+}
