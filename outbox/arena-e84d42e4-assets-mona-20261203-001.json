@@ -1,0 +1,16 @@
+{
+  "job_id": "arena-e84d42e4-assets-mona-20261203-001",
+  "updated_at": "2026-12-03T08:59:15+0000",
+  "status": "completed",
+  "count": 8,
+  "files": [
+    "assets://mona/CHARACTER_PROMPT.md",
+    "assets://mona/character_spec.json",
+    "assets://mona/mona-bazino-character-sheet.jpg",
+    "assets://mona/mona-faceref-closeup-01-NEEDS-FIX.png",
+    "assets://mona/voice_ref_en.mp3",
+    "assets://mona/voice_ref_fa.mp3",
+    "assets://mona/voice_ref_original.wav",
+    "assets://mona/voice_ref_tr.mp3"
+  ]
+}
