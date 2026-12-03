@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261129-ig-df4-inspect-001",
+  "replyTo": "task-20261129-ig-df4-inspect-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-03T07:01:39.935903+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNqdUsFunEAMve9XcDNILFlVqVStxCFNUmlbJa022xy6QmgAA1PBzGhskrRfXxPKokg9JOWA5j17np891r2zngMaCudtiUTxT7ImtrRyKVxuzz5rM9D6BiutzrQhVo1XfX5Vn3/q6Pbmy71PencOK+e14RDudj+uQS4nTnGbNMikf2PookgS0lE46ayqKFzKJX4w4RHqWnCBEMP6QX7ovfUjeNbNa+t7xYJHiZGm1j4u7ASJPaqeIHZZXCrHg8fcDuwGTg9+wJjxaTpFCXElkWh2ffV9L7e8uJgUsyNUg1espVgWw8fdYX9xuH6ZMjYXQqE5l0QE6VAiAQXaBGPabCbbrgL5pkJ0hNJWWOb8y6Eo0yQycUb1IjNzj7ridoEt6qblBfu8lmfAv7VnVj00/+RNMdEk1NgZzIFTl8IXC710FQMtNKnedSdtKNtTpGyVMdgRRKeZpmka3O1394EcYGatQxO+bqvIy8uikdlo06QwcL3+IMS4F5SCR9epUmwkMuYqjI7bd+83m+xF9cuLb4fd19v/NLAeV0hGk/DTG41sno38Af+JHpI=')).decode())\nSIZE 802131\nDUR 3.667302 BITRATE 1749800\nvideo vp9 1440 2560 24/1 24/1 88 dur 3.666667 br 1686778 sr None ch None\naudio aac None None 0/0 0/0 82 dur 3.667302 br 55202 sr 44100 ch 2\n=== SRIV ===\n1\n00:00:00,000 --> 00:00:03,000\nIt was a girl\n\n=== CAPTION ===\nپست منتخب بازینو پرو استخراج‌شده از اینستاگرام (https://www.instagram.com/p/Df4FlsNMKVr/)\n\nمتن پیاده‌شده گفتار:\n It was a girl\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261203-103139.log",
+    "duration_ms": 50068,
+    "success": true
+  }
+}
