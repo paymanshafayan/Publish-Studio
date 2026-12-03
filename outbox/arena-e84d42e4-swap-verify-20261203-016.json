@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-swap-verify-20261203-016",
-  "updated_at": "2026-12-03T09:32:10+0000",
-  "status": "queued",
+  "updated_at": "2026-12-03T09:34:23+0000",
+  "status": "completed",
   "render_job_id": "wg_20261203_093208_a9d4d5",
-  "queue_size": 1,
-  "ack_seconds": 2.79
+  "render_seconds": 131.51,
+  "size_bytes": 4029621,
+  "sha256": "62782c98117bcd6d3baef8b16f958900c7f8fd720a0b7d4eafe5f5e2910703f9",
+  "total_seconds": 136.53,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-swap-verify-20261203-016",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-swap-verify-20261203-016/arena-e84d42e4-swap-verify-20261203-016.mp4"
 }
