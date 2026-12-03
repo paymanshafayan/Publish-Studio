@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "task-20261203-br-eval-001",
+  "replyTo": "task-20261203-br-eval-001",
+  "cmd": "browser.eval",
+  "ok": true,
+  "at": "2026-12-03T09:08:42.332820+00:00",
+  "result": {
+    "success": true,
+    "value": {
+      "og": null,
+      "videoSrc": "blob:https://www.instagram.com/05352684-1889-4a27-b3a5-57f8bf27bcbc",
+      "dur": 18.713831,
+      "w": 1080,
+      "h": 1920,
+      "ld": ""
+    },
+    "type": "object",
+    "duration_ms": 437,
+    "ok": true
+  }
+}
