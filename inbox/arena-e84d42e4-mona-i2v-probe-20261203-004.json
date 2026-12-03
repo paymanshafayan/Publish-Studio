@@ -1,0 +1,10 @@
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "ltx-2.5",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+  "prompt": "The person in the reference stands calm and looks toward the camera with a subtle smile, gentle natural head movement, steady camera, soft neutral studio light.",
+  "resolution": "576x1024",
+  "length": 49,
+  "audio": false
+}
