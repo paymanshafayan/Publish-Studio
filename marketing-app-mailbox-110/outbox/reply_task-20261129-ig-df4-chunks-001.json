@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261129-ig-df4-chunks-001",
+  "replyTo": "task-20261129-ig-df4-chunks-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-03T07:22:45.760047+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp9kk1v3CAQhu/+FSNVK+wuaxvL+5GtfGpVVY2SS9pcoijCNtho10ABZ+P8+kKs3b1lDi/wzAwMA2LQyjiwY62Napi1WNlIV+j7Pvst5GhXd6wVNBPSOtoZOrz84OXPo72/u3006aBLFH2BB30UDlzPwNH6yMCwTigJQjoFG+iVEe9KOnqEph/lwWJgtOnB0lfWArUgnAV1klBvSuDC55+E62GU4t/IQNKB2UjZdKAHX4mx8bW0ByrbWr1lLS+zeWuE2Zuw7kUdqj9mZElk1MlWTzEhu3xJdlv8MSm3RYJnVu5uZrbLt2e2K/KZEUI2Z0hIsT7T9Y0PT54jUeURVwamHE/EXxfCafsIvAWsqW9soFR2LC6S2ROsr+KJrKY8ybLiAmk15cuQ87X/BnVFl/3FxavPLp01izbVskMLccm4vmdqRhk/Ic4HzTqE0WoK8uqFGaNMWFjfN0TSdZgLhLUfuAl934cw8hHPvTZG6YqUeb5ftPsiKFrE9YpimmD+jJueNee+n+vQxv8C/2S//t7fIiz850o1dX3aMWfFO4t5co0Vy4pE/wGeLL2m')).decode())\nCHUNK 0 143333\nCHUNK 1 136061\nCHUNK 2 156723\nCHUNK 3 159034\nCHUNK 4 159527\nCHUNK 5 155943\nCHUNK 6 57451\nCHUNK 7 62077\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261203-105245.log",
+    "duration_ms": 4668,
+    "success": true
+  }
+}
