@@ -1,0 +1,128 @@
+{
+  "id": "bazino-carousel-gta-hile-kodlari-tr-01",
+  "title": "GTA'da 28 Hile Kodu — Hepsi Tek Listede",
+  "mediaFormat": "carousel",
+  "contentType": "carousel",
+  "topic": "game-cheats-list",
+  "guideVersion": "1.1.0",
+  "language": "tr",
+  "sourceReference": {
+    "url": "https://www.instagram.com/p/Df4FlsNMKVr/",
+    "note": "Referans reeldeki 28 kodlu menü listesi; kod adları ekran görüntüsünden birebir okundu."
+  },
+  "targetPlatform": "instagram",
+  "targetAccountId": "6ab391ba8d284ffb21332381",
+  "targetHandle": "@bazinopro",
+  "timeZoneId": "Turkey Standard Time",
+  "location": "Gazimağusa / KKTC",
+  "template": {
+    "version": "v2",
+    "sheet": "BAZINO-carousel-template-sheet-v2.jpg",
+    "dimensions": [1080, 1351],
+    "aspectRatio": "4:5",
+    "lockup": "bazino-lockup-top.png",
+    "palette": {
+      "navy": "#050814",
+      "yellow": "#F5D000",
+      "cyan": "#00E5FF",
+      "white": "#F5F8FF",
+      "magenta": "#B14AFF"
+    },
+    "fonts": {
+      "title": "Archivo Black",
+      "subtitle": "Poppins ExtraBold",
+      "body": "Poppins Bold",
+      "rows": "Montserrat Bold",
+      "numeric": "Bebas Neue"
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "type": "cover",
+      "file": "slides/slide-01-cover.jpg",
+      "pill": "TÜM KODLAR",
+      "brandMark": "GTA VI",
+      "title": "28 HİLE KODU",
+      "subtitle": "Hepsi tek listede, Türkçe açıklamalı",
+      "swipeHint": "KAYDIR"
+    },
+    {
+      "index": 2,
+      "type": "list",
+      "file": "slides/slide-02-codes.jpg",
+      "kicker": "BÖLÜM 1 — SİLAH VE CAN",
+      "title": "KOD 1–7",
+      "items": [
+        {"no": 1, "code": "Weapon Set 1 — Melee", "tr": "Yakın dövüş silahları"},
+        {"no": 2, "code": "Weapon Set 2 — Professional", "tr": "Profesyonel silah seti"},
+        {"no": 3, "code": "Weapon Set 3 — Nutter", "tr": "Çılgın silah seti"},
+        {"no": 4, "code": "Health, Armor & $250K", "tr": "Can, zırh ve 250 bin dolar"},
+        {"no": 5, "code": "Full Health & Armor", "tr": "Tam can ve zırh"},
+        {"no": 6, "code": "Infinite Ammo", "tr": "Sonsuz mermi"},
+        {"no": 7, "code": "Raise Wanted Level", "tr": "Aranma seviyesini yükselt"}
+      ]
+    },
+    {
+      "index": 3,
+      "type": "list",
+      "file": "slides/slide-03-codes.jpg",
+      "kicker": "BÖLÜM 2 — POLİS VE ARAÇ",
+      "title": "KOD 8–14",
+      "items": [
+        {"no": 8, "code": "Lower Wanted Level", "tr": "Aranma seviyesini düşür"},
+        {"no": 9, "code": "Clear Wanted Level", "tr": "Aranmayı sıfırla"},
+        {"no": 10, "code": "Clear Wanted Level", "tr": "Aranmayı sıfırla"},
+        {"no": 11, "code": "Police Disappear", "tr": "Polisleri yok et"},
+        {"no": 12, "code": "Spawn Buzzard", "tr": "Buzzard helikopter çağır"},
+        {"no": 13, "code": "Spawn Comet", "tr": "Comet araba çağır"},
+        {"no": 14, "code": "Spawn PCJ-600", "tr": "PCJ-600 motor çağır"}
+      ]
+    },
+    {
+      "index": 4,
+      "type": "list",
+      "file": "slides/slide-04-codes.jpg",
+      "kicker": "BÖLÜM 3 — ARAÇLAR",
+      "title": "KOD 15–21",
+      "items": [
+        {"no": 15, "code": "Spawn Sanchez", "tr": "Sanchez motor çağır"},
+        {"no": 16, "code": "Spawn Tank", "tr": "Tank çağır"},
+        {"no": 17, "code": "Spawn Jetpack", "tr": "Jetpack çağır"},
+        {"no": 18, "code": "Get a Helicopter", "tr": "Helikopter al"},
+        {"no": 19, "code": "Get a Boat", "tr": "Tekne al"},
+        {"no": 20, "code": "Get a Garbage Truck", "tr": "Çöp kamyonu al"},
+        {"no": 21, "code": "Get a Stretch Limo", "tr": "Limuzin al"}
+      ]
+    },
+    {
+      "index": 5,
+      "type": "list",
+      "file": "slides/slide-05-codes.jpg",
+      "kicker": "BÖLÜM 4 — DÜNYA VE HAREKET",
+      "title": "KOD 22–28",
+      "items": [
+        {"no": 22, "code": "Get a Caddy", "tr": "Golf arabası al"},
+        {"no": 23, "code": "Change Weather", "tr": "Havayı değiştir"},
+        {"no": 24, "code": "Thunderstorm", "tr": "Fırtına"},
+        {"no": 25, "code": "Slow Motion", "tr": "Ağır çekim"},
+        {"no": 26, "code": "Fast Swim", "tr": "Hızlı yüzme"},
+        {"no": 27, "code": "Super Jump", "tr": "Süper zıplama"},
+        {"no": 28, "code": "Nitrous Oxide", "tr": "Nitro"}
+      ]
+    },
+    {
+      "index": 6,
+      "type": "closing",
+      "file": "slides/slide-06-closing.jpg",
+      "pill": "KAYDET",
+      "question": "BU LİSTEYİ KAYBETME",
+      "lines": ["28 kodun tamamı açıklamada", "Kaydet, arkadaşına gönder"],
+      "handle": "@bazinopro",
+      "followLine": "Her hafta yeni GTA hileleri",
+      "cta": "KAYDET + TAKİP ET"
+    }
+  ],
+  "qcStatus": "passed",
+  "republishToConnectedPlatforms": true
+}
