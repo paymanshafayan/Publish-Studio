@@ -1,0 +1,760 @@
+{
+  "v": 1,
+  "id": "task-20261203-gta-carousel-verify-001",
+  "replyTo": "task-20261203-gta-carousel-verify-001",
+  "cmd": "queue.list",
+  "ok": true,
+  "at": "2026-12-03T08:31:20.283589+00:00",
+  "result": {
+    "items": [
+      {
+        "id": "bazino-gta-hile-kodlari-tr-20261203",
+        "PostId": "bazino-gta-hile-kodlari-tr-20261203",
+        "title": "GTA'da 28 Hile Kodu — Hepsi Tek Listede",
+        "mediaFormat": "carousel",
+        "contentType": "carousel",
+        "Format": "Carousel",
+        "topic": "daily-didactic",
+        "guideVersion": "2026-10-02",
+        "topicCycle": "2026-12-03",
+        "contentSlot": "18:00-gta-hile-kodlari",
+        "language": "tr",
+        "targetPlatform": "instagram",
+        "targetAccountId": "6ab391ba8d284ffb21332381",
+        "TargetAccount": "@bazinopro",
+        "Location": "Gazimağusa / KKTC",
+        "timeZoneId": "Turkey Standard Time",
+        "publishAt": "2026-12-03T18:00:00+03:00",
+        "scheduledFor": "2026-12-03T18:00:00+03:00",
+        "scheduled_at": "2026-12-03T18:00:00+03:00",
+        "timezone": "Europe/Istanbul",
+        "Caption": "GTA'da 28 hile kodu — hepsi tek listede 🎮🔥\n\n1️⃣ Silah ve can: 1–7\n2️⃣ Polis ve araç: 8–14\n3️⃣ Araçlar: 15–21\n4️⃣ Dünya ve hareket: 22–28\n\nHer gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮\nBir daha unutmamak için gönderiyi kaydet 🔖\n\n28 hile kodunun tamamı kaydırınca seni bekliyor 👉",
+        "caption": "GTA'da 28 hile kodu — hepsi tek listede 🎮🔥\n\n1️⃣ Silah ve can: 1–7\n2️⃣ Polis ve araç: 8–14\n3️⃣ Araçlar: 15–21\n4️⃣ Dünya ve hareket: 22–28\n\nHer gün yeni bir GTA tüyosu öğrenmek için Bazino'yu takip et 🎮\nBir daha unutmamak için gönderiyi kaydet 🔖\n\n28 hile kodunun tamamı kaydırınca seni bekliyor 👉",
+        "Hashtags": "#GTA #GTA6 #GTAHileleri #HileKodları #OyunTüyoları #Gaming #PlayStation #Bazino #Oyun #Gamer #GTAV #TürkçeOyun",
+        "cta": "Kaydet + takip et (@bazinopro)",
+        "productionStatus": "final",
+        "previewReviewed": true,
+        "republishToConnectedPlatforms": false,
+        "platforms": [
+          "instagram"
+        ],
+        "Status": "Ready",
+        "state": "ready",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "sourceReference": {
+          "url": "https://www.instagram.com/p/Df4FlsNMKVr/",
+          "note": "28 kodlu menü listesi referans reelden birebir okundu; kod adları İngilizce, açıklamalar Türkçe."
+        },
+        "slideCount": 6,
+        "media": [
+          {
+            "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-01.jpg",
+            "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-01.jpg",
+            "type": "image",
+            "slide": 1,
+            "slideType": "cover",
+            "slideTitle": "28 HİLE KODU",
+            "role": "Kapak"
+          },
+          {
+            "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-02.jpg",
+            "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-02.jpg",
+            "type": "image",
+            "slide": 2,
+            "slideType": "list",
+            "slideTitle": "KOD 1–7",
+            "role": "Bölüm 1 — Silah ve can"
+          },
+          {
+            "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-03.jpg",
+            "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-03.jpg",
+            "type": "image",
+            "slide": 3,
+            "slideType": "list",
+            "slideTitle": "KOD 8–14",
+            "role": "Bölüm 2 — Polis ve araç"
+          },
+          {
+            "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-04.jpg",
+            "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-04.jpg",
+            "type": "image",
+            "slide": 4,
+            "slideType": "list",
+            "slideTitle": "KOD 15–21",
+            "role": "Bölüm 3 — Araçlar"
+          },
+          {
+            "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-05.jpg",
+            "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-05.jpg",
+            "type": "image",
+            "slide": 5,
+            "slideType": "list",
+            "slideTitle": "KOD 22–28",
+            "role": "Bölüm 4 — Dünya ve hareket"
+          },
+          {
+            "path": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-06.jpg",
+            "previewPath": "marketing-app-mailbox-110/publish-queue/media/df4-carousel-slide-06.jpg",
+            "type": "image",
+            "slide": 6,
+            "slideType": "closing",
+            "slideTitle": "KAYDET + TAKİP ET",
+            "role": "Kapanış"
+          }
+        ],
+        "notes": "Carousel 6 slayt (2–10 aralığında) · 1080x1351 · TR metin · BAZINO v2 şablonu · yayın saati Kıbrıs (+03:00).",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-gta-hile-kodlari-tr-20261203.json",
+          "sha": "d88d88d5f2d3f88eaad31f5c4ce3cf40299e0220",
+          "syncedAt": "2026-12-03T08:30:47.548111+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\ready\\bazino-gta-hile-kodlari-tr-20261203.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/df4-carousel-slide-01.jpg",
+            "previewUrl": "/queue-media/df4-carousel-slide-01.jpg",
+            "type": "image",
+            "transcript": ""
+          },
+          {
+            "url": "/queue-media/df4-carousel-slide-02.jpg",
+            "previewUrl": "/queue-media/df4-carousel-slide-02.jpg",
+            "type": "image",
+            "transcript": ""
+          },
+          {
+            "url": "/queue-media/df4-carousel-slide-03.jpg",
+            "previewUrl": "/queue-media/df4-carousel-slide-03.jpg",
+            "type": "image",
+            "transcript": ""
+          },
+          {
+            "url": "/queue-media/df4-carousel-slide-04.jpg",
+            "previewUrl": "/queue-media/df4-carousel-slide-04.jpg",
+            "type": "image",
+            "transcript": ""
+          },
+          {
+            "url": "/queue-media/df4-carousel-slide-05.jpg",
+            "previewUrl": "/queue-media/df4-carousel-slide-05.jpg",
+            "type": "image",
+            "transcript": ""
+          },
+          {
+            "url": "/queue-media/df4-carousel-slide-06.jpg",
+            "previewUrl": "/queue-media/df4-carousel-slide-06.jpg",
+            "type": "image",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": true
+      },
+      {
+        "id": "reel-gta6-key-cloner-tr",
+        "PostId": "reel-gta6-key-cloner-tr",
+        "Title": "GTA 6 Anahtarsız Araç Çalma Taktiği (Key Cloner)",
+        "title": "GTA 6 Anahtarsız Araç Çalma Taktiği (Key Cloner)",
+        "type": "reel",
+        "language": "tr",
+        "VideoUrl": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino.mp4",
+        "CoverImage": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg",
+        "media": [
+          {
+            "type": "video",
+            "path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino.mp4",
+            "previewPath": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg"
+          }
+        ],
+        "ScheduledAt": "2026-12-03T17:00:00+03:00",
+        "scheduled_at": "2026-12-03T17:00:00+03:00",
+        "timezone": "Europe/Nicosia",
+        "platforms": [
+          "instagram"
+        ],
+        "Caption": "GTA 6’da anahtarsız arabaları saniyeler içinde çalmanın gizli yolu! 🚗🔑\n\nBu görevde Key Cloner cihazını aldıktan sonra kilitli ve anahtarsız tüm araçların kapısını tek hamlede açıp kaçabilirsiniz. Normal şartlarda çalamadığınız arabalar artık elinizin altında!\n\nHer gün yeni bir taktik öğrenmek için Bazino sayfasını takip etmeyi unutma. Unutmamak için bu gönderiyi mutlaka kaydet! 💾🔥\n\n#GTA6 #GTAVITurkiye #OyunTaktikleri #Bazino #GTATips",
+        "caption": "GTA 6’da anahtarsız arabaları saniyeler içinde çalmanın gizli yolu! 🚗🔑\n\nBu görevde Key Cloner cihazını aldıktan sonra kilitli ve anahtarsız tüm araçların kapısını tek hamlede açıp kaçabilirsiniz. Normal şartlarda çalamadığınız arabalar artık elinizin altında!\n\nHer gün yeni bir taktik öğrenmek için Bazino sayfasını takip etmeyi unutma. Unutmamak için bu gönderiyi mutlaka kaydet! 💾🔥\n\n#GTA6 #GTAVITurkiye #OyunTaktikleri #Bazino #GTATips",
+        "status": "ready",
+        "cover_path": "C:\\Jinus-Media\\instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg",
+        "scheduledFor": "2026-12-03T17:00:00+03:00",
+        "publishAt": "2026-12-03T17:00:00+03:00",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/reel-gta6-key-cloner-tr.json",
+          "sha": "23860d645858a1d3a1b51df586e12154af5d2892",
+          "syncedAt": "2026-12-03T08:28:31.793222+00:00"
+        },
+        "state": "approved",
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\approved\\reel-gta6-key-cloner-tr.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/instagram_DgXqLayBsH1_tr_dubbed_bazino.mp4",
+            "previewUrl": "/queue-media/instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": false,
+        "Status": "Approved",
+        "approvedAt": "2026-12-03T08:28:57.295500+00:00"
+      },
+      {
+        "id": "bazino-edited-arena-mona-bazino-brand-final-6248",
+        "PostId": "bazino-edited-arena-mona-bazino-brand-final-6248",
+        "title": "Lucia ve GTA 6 — Bazino",
+        "Caption": "Lucia artık bütün kızların kuması oldu!\nGTA 6’yı güven ve huzur içinde oynamak istiyorsan, kalk gel Bazino’ya! 🎮",
+        "Hashtags": "#GTA6 #Lucia #Bazino #KKTCGaming #Gazimağusa",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "TargetAccount": "@bazinopro",
+        "Status": "Trial",
+        "state": "published",
+        "Source": "JinusMediaStudioEditor",
+        "CoverImage": "/queue-media/arena-mona-bazino-brand-final_cover.jpg",
+        "VideoUrl": "/queue-media/arena-mona-bazino-brand-final.mp4",
+        "Transcript": "",
+        "media": [
+          {
+            "path": "/queue-media/arena-mona-bazino-brand-final.mp4",
+            "previewPath": "/queue-media/arena-mona-bazino-brand-final_cover.jpg",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "scheduledFor": "2026-12-01T17:00:00+02:00",
+        "timezone": "Asia/Famagusta",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-edited-arena-mona-bazino-brand-final-6248.json",
+          "sha": "a51034b6a839c84f1585def57a6f81e82bf4a0b9",
+          "syncedAt": "2026-12-01T06:07:33.288059+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\published\\bazino-edited-arena-mona-bazino-brand-final-6248.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/arena-mona-bazino-brand-final.mp4",
+            "previewUrl": "/queue-media/arena-mona-bazino-brand-final_cover.jpg",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": false,
+        "approvedAt": "2026-12-01T08:47:35.027305+00:00",
+        "zernioPostId": null,
+        "publishedAtReal": "2026-12-01T13:43:32.038236+00:00",
+        "publishedAccount": "@bazinopro",
+        "trialStatus": "trial_active",
+        "trialStartedAt": "2026-12-01T13:43:32.038236+00:00",
+        "trialExpiresAt": "2026-12-01T15:43:32.038236+00:00"
+      },
+      {
+        "id": "bazino-gta-skyline-20261201",
+        "PostId": "bazino-gta-skyline-20261201",
+        "title": "GTA’da 3 Gizli Skyline",
+        "Caption": "Her gün yeni bir ipucu öğrenmek için BAZINO sayfasını takip et! 🎮\nUnutmamak için gönderiyi kaydet. 🔖",
+        "Hashtags": "#GTA #NissanSkyline #GTR #OyunTüyoları #Bazino",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "Language": "tr",
+        "TargetAccount": "@bazinopro",
+        "Status": "Trial",
+        "state": "published",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "VideoUrl": "/queue-media/arena-e84d42e4-gtr-turkish-hook.mp4",
+        "media": [
+          {
+            "path": "/queue-media/arena-e84d42e4-gtr-turkish-hook.mp4",
+            "type": "video"
+          }
+        ],
+        "scheduledFor": "2026-12-01T19:00:00+02:00",
+        "timezone": "Asia/Famagusta",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-gta-skyline-20261201.json",
+          "sha": "f274ffdadc69163032fbd24fcb945ef02d8116b6",
+          "syncedAt": "2026-12-01T08:19:05.107268+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\published\\bazino-gta-skyline-20261201.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/arena-e84d42e4-gtr-turkish-hook.mp4",
+            "previewUrl": "/queue-media/arena-e84d42e4-gtr-turkish-hook.mp4",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": false,
+        "approvedAt": "2026-12-01T08:48:00.140567+00:00",
+        "zernioPostId": null,
+        "publishedAtReal": "2026-12-01T13:45:23.044852+00:00",
+        "publishedAccount": "@bazinopro",
+        "trialStatus": "trial_active",
+        "trialStartedAt": "2026-12-01T13:45:23.044852+00:00",
+        "trialExpiresAt": "2026-12-01T15:45:23.044852+00:00"
+      },
+      {
+        "id": "bazino-gunluk-ipucu-20261201",
+        "PostId": "bazino-gunluk-ipucu-20261201",
+        "title": "Her gün yeni bir ipucu",
+        "Caption": "Her gün yeni bir ipucu öğrenmek için BAZINO sayfasını takip et! 🎮\nUnutmamak için gönderiyi kaydet. 🔖",
+        "Hashtags": "",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "Language": "tr",
+        "TargetAccount": "@bazinopro",
+        "Status": "Trial",
+        "state": "published",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "VideoUrl": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+        "media": [
+          {
+            "path": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+            "type": "video"
+          }
+        ],
+        "scheduledFor": "2026-12-01T18:30:00+02:00",
+        "timezone": "Asia/Famagusta",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-gunluk-ipucu-20261201.json",
+          "sha": "d97c1b1d315427b44d8d28abae70536967d5b79e",
+          "syncedAt": "2026-12-01T07:05:19.862873+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\published\\bazino-gunluk-ipucu-20261201.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+            "previewUrl": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": false,
+        "approvedAt": "2026-12-01T08:47:43.665276+00:00",
+        "zernioPostId": null,
+        "publishedAtReal": "2026-12-01T13:44:11.670732+00:00",
+        "publishedAccount": "@bazinopro",
+        "trialStatus": "trial_active",
+        "trialStartedAt": "2026-12-01T13:44:11.670732+00:00",
+        "trialExpiresAt": "2026-12-01T15:44:11.670732+00:00"
+      },
+      {
+        "id": "bazino-mona-yeni-yil-2027",
+        "PostId": "bazino-mona-yeni-yil-2027",
+        "title": "Yeni yıla BAZINO ile başla",
+        "Caption": "Yeni yıla BAZINO ile başlayın! 🎉\nTatiller, arkadaşlarla BAZINO’da çok daha keyifli! 🎮✨",
+        "Hashtags": "#YeniYıl #MutluYıllar #Bazino #Gazimağusa #KKTCGaming",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "Language": "tr",
+        "TargetAccount": "@bazinopro",
+        "Status": "Trial",
+        "state": "published",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "VideoUrl": "/queue-media/BAZINO_Mona_2027.mp4",
+        "media": [
+          {
+            "path": "/queue-media/BAZINO_Mona_2027.mp4",
+            "type": "video"
+          }
+        ],
+        "scheduledFor": "2026-12-01T18:00:00+02:00",
+        "timezone": "Asia/Famagusta",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-mona-yeni-yil-2027.json",
+          "sha": "224c1ea1b6c7993e303165af73fa5617803e3ad6",
+          "syncedAt": "2026-12-01T06:36:49.143502+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\published\\bazino-mona-yeni-yil-2027.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/BAZINO_Mona_2027.mp4",
+            "previewUrl": "/queue-media/BAZINO_Mona_2027.mp4",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": false,
+        "approvedAt": "2026-12-01T08:47:52.240978+00:00",
+        "zernioPostId": null,
+        "publishedAtReal": "2026-12-01T13:43:58.792754+00:00",
+        "publishedAccount": "@bazinopro",
+        "trialStatus": "trial_active",
+        "trialStartedAt": "2026-12-01T13:43:58.792754+00:00",
+        "trialExpiresAt": "2026-12-01T15:43:58.792754+00:00"
+      },
+      {
+        "id": "bazino-reel-viral01-paralysis-tr",
+        "PostId": "bazino-reel-viral01-paralysis-tr",
+        "title": "Konsol Oyunla Dolu Ama Oynayamıyor Musun? (Seçim Felci)",
+        "Caption": "Onlarca oyun var ama oynayacak hiçbir şey yok! 🎮🤦‍♀️\nGamer dünyasında buna \"Seçim Felci\" deniyor. Bu döngüye kapılan kaç kişiyiz?\n\n👇 Yorumlarda yaz: Şu an kütüphanende kaç oyun var ve en son hangisini bitirdin?\n✨ KKTC'nin 1 numaralı espor ve konsol dünyasını kaçırmamak için @bazinopro hesabını takip etmeyi unutma!\n📌 Bu derdi yaşayan o kankana videoyu hemen gönder ve kaydet!",
+        "Hashtags": "#kktcoyun #gazimagusa #ps5turkiye #oyuntavsiyesi #bazinopro #gamerturkiye",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "Topic": "daily-reels",
+        "Language": "tr",
+        "TargetAccount": "@bazinopro",
+        "Location": "Gazimağusa / KKTC",
+        "Status": "Trial",
+        "state": "published",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "CoverImage": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_cover.jpg",
+        "VideoUrl": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_reel.mp4",
+        "Transcript": "Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?",
+        "media": [
+          {
+            "path": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_reel.mp4",
+            "previewPath": "ig-reel/viral-01-paralysis-pack/viral01_paralysis_cover.jpg",
+            "type": "video",
+            "transcript": "Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?"
+          }
+        ],
+        "scheduledFor": "2026-12-01T17:10:00+02:00",
+        "timezone": "Asia/Famagusta",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-reel-viral01-paralysis-tr.json",
+          "sha": "cdc303794bffb0635ebf69d9714bd465025f5427",
+          "syncedAt": "2026-12-01T06:07:33.698139+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\published\\bazino-reel-viral01-paralysis-tr.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/viral01_paralysis_reel.mp4",
+            "previewUrl": "/queue-media/viral01_paralysis_cover.jpg",
+            "type": "video",
+            "transcript": "Konsolun onlarca oyunla dolu ama her açtığında saatlerce menüde gezip hiçbir şey oynamadan kapatıyor musun?"
+          }
+        ],
+        "isCarousel": false,
+        "approvedAt": "2026-12-01T08:48:13.066183+00:00",
+        "zernioPostId": null,
+        "publishedAtReal": "2026-12-01T13:43:48.218762+00:00",
+        "publishedAccount": "@bazinopro",
+        "trialStatus": "trial_active",
+        "trialStartedAt": "2026-12-01T13:43:48.218762+00:00",
+        "trialExpiresAt": "2026-12-01T15:43:48.218762+00:00"
+      },
+      {
+        "id": "reel-gta6-nov18-disappearance",
+        "PostId": "reel-gta6-nov18-disappearance",
+        "title": "GTA 6 — 18 Kasım: Herkes Nereye Kayboldu?",
+        "Caption": "18 Kasım 2026 saat 23:59:57'de bütün erkekler aynı anda nereye kayboldu? 👀🎮\n\nSokakta yürürken, restoranda yemek yerken saat tam 23:59:57'yi vurduğunda herkes bir anda ortadan kayboldu... Çünkü geri sayım BAZINO Gaming Lounge koltuklarında çoktan başlamıştı: Three, two, one! 🔥\n\nGece yarısı efsane başladığında koltuğun hazır olsun istiyorsan yorumlara \"BAZINO\" yaz, yerini şimdiden ayırt! 👇\n\n---\n🇮🇷 ۱۸ نوامبر ۲۰۲۶ ساعت ۲۳:۵۹:۵۷ همه مردها ناگهان کجا غیبشان زد؟ درست ۳ ثانیه قبل از نیمه‌شب، خیابان‌ها و رستوران‌ها خالی شد چون شمارش معکوس روی مبل‌های گیم‌نت بازی نو (BAZINO) در فاماگوستا شروع شده بود! برای رزرو صندلی VIP خودت کلمه \"BAZINO\" را کامنت کن.\n\n🇬🇧 Where did every guy vanish on 18 November 2026 at 23:59:57? Straight onto the sofas at BAZINO Gaming Lounge in Famagusta for the final 3-second launch countdown! Comment \"BAZINO\" to book your spot.\n\nGazimağusa PS5 oyun salonu, Kıbrıs GTA 6 gece yarısı lansmanı, Famagusta gaming lounge",
+        "Hashtags": "#bazino #gta6 #gazimagusa",
+        "Format": "Reels",
+        "mediaFormat": "reel",
+        "contentType": "reels",
+        "Language": "tr",
+        "TargetAccount": "@bazinopro",
+        "Status": "Trial",
+        "state": "published",
+        "Source": "Publish-Studio@arena/e84d42e4-publish-studio",
+        "VideoUrl": "/queue-media/reel-gta6-nov18-disappearance.mp4",
+        "media": [
+          {
+            "path": "/queue-media/reel-gta6-nov18-disappearance.mp4",
+            "type": "video"
+          }
+        ],
+        "scheduledFor": "2026-12-01T16:30:00+02:00",
+        "timezone": "Asia/Famagusta",
+        "_remoteSource": {
+          "repo": "paymanshafayan/Publish-Studio",
+          "branch": "arena/e84d42e4-publish-studio",
+          "mbPath": "marketing-app-mailbox-110",
+          "remotePath": "marketing-app-mailbox-110/publish-queue/ready/reel-gta6-nov18-disappearance.json",
+          "sha": "99ccb3928867fe7379a1c2932f621997ee6cb09b",
+          "syncedAt": "2026-12-01T06:17:34.414078+00:00"
+        },
+        "filePath": "C:\\projects\\jinus-v1.1.0\\mailbox110\\publish-queue\\published\\reel-gta6-nov18-disappearance.json",
+        "mediaUrls": [
+          {
+            "url": "/queue-media/reel-gta6-nov18-disappearance.mp4",
+            "previewUrl": "/queue-media/reel-gta6-nov18-disappearance.mp4",
+            "type": "video",
+            "transcript": ""
+          }
+        ],
+        "isCarousel": false,
+        "approvedAt": "2026-12-01T08:48:22.634485+00:00",
+        "zernioPostId": null,
+        "publishedAtReal": "2026-12-01T13:43:22.793964+00:00",
+        "publishedAccount": "@bazinopro",
+        "trialStatus": "trial_active",
+        "trialStartedAt": "2026-12-01T13:43:22.793964+00:00",
+        "trialExpiresAt": "2026-12-01T15:43:22.793964+00:00"
+      }
+    ],
+    "counts": {
+      "ready": 1,
+      "approved": 1,
+      "feedback": 0,
+      "published": 6,
+      "failed": 0,
+      "attempted": 0
+    },
+    "total": 8,
+    "media_files": [
+      {
+        "name": "arena-e84d42e4-gtr-turkish-hook.mp4",
+        "url": "/queue-media/arena-e84d42e4-gtr-turkish-hook.mp4",
+        "size": 41526625,
+        "type": "video"
+      },
+      {
+        "name": "arena-mona-bazino-brand-final.mp4",
+        "url": "/queue-media/arena-mona-bazino-brand-final.mp4",
+        "size": 3486157,
+        "type": "video"
+      },
+      {
+        "name": "arena-mona-bazino-brand-final_cover.jpg",
+        "url": "/queue-media/arena-mona-bazino-brand-final_cover.jpg",
+        "size": 219798,
+        "type": "image"
+      },
+      {
+        "name": "bazino-gunluk-ipucu-20261201.mp4",
+        "url": "/queue-media/bazino-gunluk-ipucu-20261201.mp4",
+        "size": 4577460,
+        "type": "video"
+      },
+      {
+        "name": "BAZINO_Mona_2027.mp4",
+        "url": "/queue-media/BAZINO_Mona_2027.mp4",
+        "size": 3361133,
+        "type": "video"
+      },
+      {
+        "name": "df4-carousel-slide-01.jpg",
+        "url": "/queue-media/df4-carousel-slide-01.jpg",
+        "size": 401839,
+        "type": "image"
+      },
+      {
+        "name": "df4-carousel-slide-02.jpg",
+        "url": "/queue-media/df4-carousel-slide-02.jpg",
+        "size": 377132,
+        "type": "image"
+      },
+      {
+        "name": "df4-carousel-slide-03.jpg",
+        "url": "/queue-media/df4-carousel-slide-03.jpg",
+        "size": 375886,
+        "type": "image"
+      },
+      {
+        "name": "df4-carousel-slide-04.jpg",
+        "url": "/queue-media/df4-carousel-slide-04.jpg",
+        "size": 335668,
+        "type": "image"
+      },
+      {
+        "name": "df4-carousel-slide-05.jpg",
+        "url": "/queue-media/df4-carousel-slide-05.jpg",
+        "size": 329119,
+        "type": "image"
+      },
+      {
+        "name": "df4-carousel-slide-06.jpg",
+        "url": "/queue-media/df4-carousel-slide-06.jpg",
+        "size": 416372,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DavHxsBNDzp-cover.jpg",
+        "url": "/queue-media/instagram_DavHxsBNDzp-cover.jpg",
+        "size": 140713,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DavHxsBNDzp.mp4",
+        "url": "/queue-media/instagram_DavHxsBNDzp.mp4",
+        "size": 3108473,
+        "type": "video"
+      },
+      {
+        "name": "instagram_Deguqs0OGnt-cover.jpg",
+        "url": "/queue-media/instagram_Deguqs0OGnt-cover.jpg",
+        "size": 81774,
+        "type": "image"
+      },
+      {
+        "name": "instagram_Deguqs0OGnt.mp4",
+        "url": "/queue-media/instagram_Deguqs0OGnt.mp4",
+        "size": 2952847,
+        "type": "video"
+      },
+      {
+        "name": "instagram_Dehecygxsaz-cover.jpg",
+        "url": "/queue-media/instagram_Dehecygxsaz-cover.jpg",
+        "size": 81573,
+        "type": "image"
+      },
+      {
+        "name": "instagram_Dehecygxsaz.mp4",
+        "url": "/queue-media/instagram_Dehecygxsaz.mp4",
+        "size": 5073493,
+        "type": "video"
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m-cover.jpg",
+        "url": "/queue-media/instagram_DeZ64sWBD2m-cover.jpg",
+        "size": 78407,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DeZ64sWBD2m.mp4",
+        "url": "/queue-media/instagram_DeZ64sWBD2m.mp4",
+        "size": 4486684,
+        "type": "video"
+      },
+      {
+        "name": "instagram_Df4FlsNMKVr-cover.jpg",
+        "url": "/queue-media/instagram_Df4FlsNMKVr-cover.jpg",
+        "size": 218284,
+        "type": "image"
+      },
+      {
+        "name": "instagram_Df4FlsNMKVr.mp4",
+        "url": "/queue-media/instagram_Df4FlsNMKVr.mp4",
+        "size": 802131,
+        "type": "video"
+      },
+      {
+        "name": "instagram_Df7k7BJlKrV-cover.jpg",
+        "url": "/queue-media/instagram_Df7k7BJlKrV-cover.jpg",
+        "size": 30085,
+        "type": "image"
+      },
+      {
+        "name": "instagram_Df7k7BJlKrV.mp4",
+        "url": "/queue-media/instagram_Df7k7BJlKrV.mp4",
+        "size": 8177437,
+        "type": "video"
+      },
+      {
+        "name": "instagram_DfuBxDwxFdb-cover.jpg",
+        "url": "/queue-media/instagram_DfuBxDwxFdb-cover.jpg",
+        "size": 114501,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DfuBxDwxFdb.mp4",
+        "url": "/queue-media/instagram_DfuBxDwxFdb.mp4",
+        "size": 10302937,
+        "type": "video"
+      },
+      {
+        "name": "instagram_DgPXhTHTbTo-cover.jpg",
+        "url": "/queue-media/instagram_DgPXhTHTbTo-cover.jpg",
+        "size": 151975,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DgPXhTHTbTo.mp4",
+        "url": "/queue-media/instagram_DgPXhTHTbTo.mp4",
+        "size": 26055409,
+        "type": "video"
+      },
+      {
+        "name": "instagram_DgXqLayBsH1-cover.jpg",
+        "url": "/queue-media/instagram_DgXqLayBsH1-cover.jpg",
+        "size": 106980,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DgXqLayBsH1.mp4",
+        "url": "/queue-media/instagram_DgXqLayBsH1.mp4",
+        "size": 13926697,
+        "type": "video"
+      },
+      {
+        "name": "instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg",
+        "url": "/queue-media/instagram_DgXqLayBsH1_tr_dubbed_bazino-cover.jpg",
+        "size": 240977,
+        "type": "image"
+      },
+      {
+        "name": "instagram_DgXqLayBsH1_tr_dubbed_bazino.mp4",
+        "url": "/queue-media/instagram_DgXqLayBsH1_tr_dubbed_bazino.mp4",
+        "size": 59018315,
+        "type": "video"
+      },
+      {
+        "name": "kling_AYcpSBB4QRzRvY3dGiAY5OmoxiKoJP8HVnijl9HuCupRRuZrD507V6771iYchODFrFnqCXm-_20261020_125618.mp4",
+        "url": "/queue-media/kling_AYcpSBB4QRzRvY3dGiAY5OmoxiKoJP8HVnijl9HuCupRRuZrD507V6771iYchODFrFnqCXm-_20261020_125618.mp4",
+        "size": 4739666,
+        "type": "video"
+      },
+      {
+        "name": "reel-gta6-nov18-disappearance.mp4",
+        "url": "/queue-media/reel-gta6-nov18-disappearance.mp4",
+        "size": 32392103,
+        "type": "video"
+      },
+      {
+        "name": "studio_reel_20261129_150223.mp4",
+        "url": "/queue-media/studio_reel_20261129_150223.mp4",
+        "size": 1090636,
+        "type": "video"
+      },
+      {
+        "name": "studio_reel_20261129_150223_cover.jpg",
+        "url": "/queue-media/studio_reel_20261129_150223_cover.jpg",
+        "size": 46863,
+        "type": "image"
+      },
+      {
+        "name": "viral01_paralysis_cover.jpg",
+        "url": "/queue-media/viral01_paralysis_cover.jpg",
+        "size": 499534,
+        "type": "image"
+      },
+      {
+        "name": "viral01_paralysis_reel.mp4",
+        "url": "/queue-media/viral01_paralysis_reel.mp4",
+        "size": 11002030,
+        "type": "video"
+      }
+    ],
+    "state_info": {
+      "v": 1,
+      "listening": true,
+      "status": "active",
+      "session": "6ad6147a",
+      "agent": "4323:8fc6:8c68:d05c",
+      "agentLabel": "Antigravity & Jinus Swarm Agent",
+      "appFingerprint": "56cf:8ce5:270d:9498",
+      "from": "56cf:8ce5:270d:9498",
+      "app": "1.1.0",
+      "updatedAt": "2026-12-03T08:28:45.704567+00:00",
+      "mailboxPath": "C:\\projects\\jinus-v1.1.0\\mailbox110",
+      "sig": "ullTzFESpwTxgYXTT67Nfmcr/134x+HPDFXbM0W0ituak6NFwgafXlpelkqYW4/XvvuoU+6ig4X9JFd6uh1fLg=="
+    },
+    "duration_ms": 15,
+    "ok": true,
+    "success": true
+  }
+}
