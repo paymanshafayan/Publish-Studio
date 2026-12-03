@@ -1,0 +1,14 @@
+{
+  "job_id": "arena-e84d42e4-assets-farid-20261203-005",
+  "updated_at": "2026-12-03T09:13:40+0000",
+  "status": "completed",
+  "count": 6,
+  "files": [
+    "assets://farid/CHARACTER_PROMPT.md",
+    "assets://farid/character_spec.json",
+    "assets://farid/farid-character-sheet.jpg",
+    "assets://farid/voice_ref_en.mp3",
+    "assets://farid/voice_ref_fa.mp3",
+    "assets://farid/voice_ref_tr.mp3"
+  ]
+}
