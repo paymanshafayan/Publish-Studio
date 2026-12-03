@@ -1,0 +1,32 @@
+{
+  "job_id": "arena-e84d42e4-assets-animated-20261203-006",
+  "updated_at": "2026-12-03T09:13:40+0000",
+  "status": "completed",
+  "count": 24,
+  "files": [
+    "assets://animated-family/boy_bazino/CHARACTER_PROMPT.md",
+    "assets://animated-family/boy_bazino/boy-bazino-avatar-01.png",
+    "assets://animated-family/boy_bazino/boy-bazino-character-sheet.jpg",
+    "assets://animated-family/boy_bazino/boy-bazino-studio-sheet.jpg",
+    "assets://animated-family/boy_bazino/character_spec.json",
+    "assets://animated-family/boy_bazino/voice_ref_en.mp3",
+    "assets://animated-family/boy_bazino/voice_ref_fa.mp3",
+    "assets://animated-family/boy_bazino/voice_ref_tr.mp3",
+    "assets://animated-family/father_bazino/CHARACTER_PROMPT.md",
+    "assets://animated-family/father_bazino/character_spec.json",
+    "assets://animated-family/father_bazino/father-avatar-01.png",
+    "assets://animated-family/father_bazino/father-character-sheet.jpg",
+    "assets://animated-family/father_bazino/father-studio-sheet.jpg",
+    "assets://animated-family/father_bazino/voice_ref_en.mp3",
+    "assets://animated-family/father_bazino/voice_ref_fa.mp3",
+    "assets://animated-family/father_bazino/voice_ref_tr.mp3",
+    "assets://animated-family/mother_bazino/CHARACTER_PROMPT.md",
+    "assets://animated-family/mother_bazino/character_spec.json",
+    "assets://animated-family/mother_bazino/mother-avatar-01.png",
+    "assets://animated-family/mother_bazino/mother-character-sheet.jpg",
+    "assets://animated-family/mother_bazino/mother-studio-sheet.jpg",
+    "assets://animated-family/mother_bazino/voice_ref_en.mp3",
+    "assets://animated-family/mother_bazino/voice_ref_fa.mp3",
+    "assets://animated-family/mother_bazino/voice_ref_tr.mp3"
+  ]
+}
