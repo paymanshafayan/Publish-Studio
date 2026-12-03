@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "id": "task-20261203-dlgh-probe",
+  "replyTo": "task-20261203-dlgh-probe",
+  "cmd": "media.download_github",
+  "ok": true,
+  "at": "2026-12-03T09:16:11.774861+00:00",
+  "result": {
+    "ok": true,
+    "success": true,
+    "filename": "arena-e84d42e4-mona-i2v-probe-20261203-004.mp4",
+    "path": "C:\\Jinus-Media\\arena-e84d42e4-mona-i2v-probe-20261203-004.mp4",
+    "preview_url": "/media/arena-e84d42e4-mona-i2v-probe-20261203-004.mp4",
+    "size_bytes": 3503977,
+    "size_mb": 3.34,
+    "download_mode": "github_api_authenticated",
+    "asset_id": 826397038,
+    "source_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-mona-i2v-probe-20261203-004/arena-e84d42e4-mona-i2v-probe-20261203-004.mp4",
+    "duration_ms": 13779,
+    "duration_sec": 2.042,
+    "width": 640,
+    "height": 960,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  }
+}
