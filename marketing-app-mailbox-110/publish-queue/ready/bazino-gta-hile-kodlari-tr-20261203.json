@@ -25,7 +25,7 @@
   "cta": "Kaydet + takip et (@bazinopro)",
   "productionStatus": "final",
   "previewReviewed": true,
-  "republishToConnectedPlatforms": false,
+  "republishToConnectedPlatforms": true,
   "platforms": [
     "instagram"
   ],
