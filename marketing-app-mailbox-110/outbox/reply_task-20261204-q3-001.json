@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-q3-001",
+  "replyTo": "task-20261204-q3-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:33:58.993632+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxVU+tu0zAU/p+nOAqT1kpxLm472kpBoFHYtGlMZRugdUSu47ZmiR1sp125vDsnawollpJz8/m+c4kny0obB7aeV0ZzYa03vb2CFIzv+97F5Et61LFb60TJXQF2pTdgRKXJ3Mh8KUIrzFpyAaSCiVpLo1UplAP6KsrFOlJ1UcAvcAaOmzNTx6gt8T58fTedTO7O304+ZG+uz7MGB128dkDyFMiCdj3BVxr8R7HNFrpWeXr08wWG/fZbR5qm8E3PwTrmaguo+h6vTQHEPgIhJXsiTpYCaAzkDPzPBHHIhdiO4QjT+LByrrLjKEroyzDGk0QbppZVhDlttFlmNKYnCY37WdKntEezORcx5UhyJVgOhEMyiONnLgeEllW9Y4K9yCUjtpTI5XstzJagL62dLOQP5qRWIepBKUpttmFtRb6XnXYMiyALbUrmUm7XgdINpjCHbT0AVWIjrANdu6p2bScKC6RgDiKjtYs+MfX+OtoH7Evoe45JhOq1UQdz3ckJGwo66g0Y4/lwPsxjNudD0T+J2uEXevkfpWZjcrEAa1cdy42sXADNDBA4xVZ2xx7gY3C5/m1baGrVuffxih/4RPqB8U/Hs1vcKzur2LZkahaicybzTOR0MEhGTZzG10dnJHdn2jqc6ulK8EeplqnSe/+pVkpwd9MSoDHamjpfJ6N+OOqF/WGY0IEfwI7qAwoulyo94PZ2cnd1e3kZAGeVq43Idi1Mb0wtsDTx9FdsQdpv97nQykjlOibEtGi7H/fiOH7YueQCnu3CmHEb50+mUySzN98TGsdjDG+aiX9k1/sD17wsHw==')).decode())\nkey_found=0\n=== job status ===\n{\"detail\":\"Invalid or missing API key\"}\n=== gpu ===\n100 %, 28430 MiB, 32607 MiB\n=== newest outputs ===\ntotal 468860\ndrwxr-xr-x  3 root root     4096 Dec  4 13:57 .\n-rw-r--r--  1 root root  9253891 Dec  4 13:57 wg_20261204_135649_6f3188.mp4\n-rw-r--r--  1 root root 10787059 Dec  4 13:50 wg_20261204_134927_24dfdb.mp4\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-180358.log",
+    "duration_ms": 3852,
+    "success": true
+  }
+}
