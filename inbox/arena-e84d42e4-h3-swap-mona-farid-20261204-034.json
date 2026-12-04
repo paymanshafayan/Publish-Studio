@@ -1,0 +1,17 @@
+{
+  "type": "render",
+  "mode": "v2v",
+  "model": "minimax-h3",
+  "v2v_type": "swap",
+  "video": "/root/bridge-media/src-DgP-twlPPjY.mp4",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/msr-first-frame-mona-farid-20261204.png",
+  "images": [
+    "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/msr-first-frame-mona-farid-20261204.png",
+    "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+    "assets://farid/farid-character-sheet.jpg"
+  ],
+  "prompt": "Two-character identity replacement driven by the reference video. Keep the reference video as the complete motion, camera, timing and audio guide: same framing, same camera movement, same body motion, gestures and lip-sync timing, one continuous shot, no new cuts. Replace the woman with the woman whose identity comes from the references (Mona, long dark wavy hair, gold hoop earrings), and replace the man with the man whose identity comes from the references (Farid, short dark curly hair, dark suede jacket over a beige sweater). Keep each identity consistent and anchored to its own performer in every frame, including profile and wide shots; never mix or swap their faces, hair, clothing or body proportions. Preserve the original audio untouched. Photorealistic skin, hair and lighting matching the references. No text, no scene changes, no style drift.",
+  "resolution": "576x1024",
+  "length": 725,
+  "audio": true
+}
