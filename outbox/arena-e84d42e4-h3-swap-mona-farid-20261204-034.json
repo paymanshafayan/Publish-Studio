@@ -1,0 +1,8 @@
+{
+  "job_id": "arena-e84d42e4-h3-swap-mona-farid-20261204-034",
+  "updated_at": "2026-12-04T14:22:32+0000",
+  "status": "queued",
+  "render_job_id": "wg_20261204_142232_bce02c",
+  "queue_size": 1,
+  "ack_seconds": 0.58
+}
