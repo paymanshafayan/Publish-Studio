@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-h3-swap-mona-farid-20261204-034",
-  "updated_at": "2026-12-04T14:22:32+0000",
-  "status": "queued",
+  "updated_at": "2026-12-04T14:52:44+0000",
+  "status": "completed",
   "render_job_id": "wg_20261204_142232_bce02c",
-  "queue_size": 1,
-  "ack_seconds": 0.58
+  "render_seconds": 1808.23,
+  "size_bytes": 19758023,
+  "sha256": "a3a902c409f6890b4fa9b5331af4bb91a83a507075729db7fb0222fa304f5440",
+  "total_seconds": 1812.4,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-h3-swap-mona-farid-20261204-034",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-h3-swap-mona-farid-20261204-034/arena-e84d42e4-h3-swap-mona-farid-20261204-034.mp4"
 }
