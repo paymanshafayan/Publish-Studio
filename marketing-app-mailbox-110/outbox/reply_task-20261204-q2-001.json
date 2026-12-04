@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-q2-001",
+  "replyTo": "task-20261204-q2-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:33:18.580843+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJx9U21v0zAQ/p5fcbL40KI4b11QGykINKYxMaZpL4C0TpPr3FqzxA62M1a0H8+l6aBMQKTEzt3leTlfAtW0xnpw3aK1RqJzwdnlCZRgGWMBypUBVpYlfBd62cJXs3AgWgUUYoHsbA3cAeeNeOBeNQhZAvw9sC/87ekR/4DrAl6MpPAQW2N8bP1DnswSTggx3Td3uIbsdVzhfay7uobHR9gwfjw6Pz86ORwzWHnfuiKOayNFvTLOF1MCiDdq4o2aP76HFYoKuIQ0T5KN+h0LvU8Xb12iGzw4ku9r3f4VJ817SRq98+Thf3U7NMu2G6D1vaqU4K5R1KFvHdo1p1zZeVWrH8IroyN6DxtsjF1HnUNC4rfGNsKX0t2H2vToaHcpd3gIsUNqzHJgq8lILbaN/iz04WlsOt92/nmLvFB0apNgWPOno8HW8IVV1RKHfSqmmM0muRCymi6mVSIWcop7r+KhKOqJn53dvxFfPi8P+umq8BacW42ctKr1IfQTRJrLNEvGRQB0WRrE35MZ2U6Prhh9wkLGFQst2y/mlw6tm7di3Qg9jyg5V9UNVlmep7O+ztDj3Fsl/XuaH5rJ/RXKO6WXpTZP+X2jNUp/sRWQJRTrTbxJZ3vRbBLtTaM0y1kIg9Rr2vhK6XJH27uDTyeXx8chSNH6zuLN0P3ywnZI1vDh13ZLsl3HG6OtVdqPbESwFLsqJkmSXA8pdQubOFpbbOvYwdkZiXkKX/EsSQoq75tJf+84+AlMEjx+')).decode())\n=== wangp jobs api ===\n\n=== ports/processes ===\nState  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                \nLISTEN 0      2048       127.0.0.1:7866       0.0.0.0:*    users:((\"python\",pid=1523,fd=53))                     \nLISTEN 0      2048       127.0.0.1:7860       0.0.0.0:*    users:((\"python\",pid=1523,fd=55))                     \nLISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*    users:((\"systemd-resolve\",pid=1197,fd=15))            \nLISTEN 0      5            0.0.0.0:8787       0.0.0.0:*    users:((\"python3\",pid=1293,fd=3))                     \nLISTEN 0      5            0.0.0.0:8788       0.0.0.0:*    users:((\"python3\",pid=1328,fd=9))                     \nLISTEN 0      2048         0.0.0.0:443        0.0.0.0:*    users:((\"uvicorn\",pid=14307,fd=6))                    \nLISTEN 0      4096         0.0.0.0:22         0.0.0.0:*    users:((\"sshd\",pid=1963,fd=3),(\"systemd\",pid=1,fd=91))\nLISTEN 0      4096       127.0.0.1:20241      0.0.0.0:*    users:((\"cloudflared\",pid=1322,fd=11))                \nLISTEN 0      4096       127.0.0.1:20242      0.0.0.0:*    users:((\"cloudflared\",pid=1304,fd=9))                 \nLISTEN 0      4096       127.0.0.1:20243      0.0.0.0:*    users:((\"cloudflared\",pid=1323,fd=9))                 \nLISTEN 0      4096      127.0.0.54:53         0.0.0.0:*    users:((\"systemd-resolve\",pid=1197,fd=17))            \nLISTEN 0      2048           [::1]:7860          [::]:*    users:((\"python\",pid=1523,fd=54))                     \nLISTEN 0      4096            [::]:22            [::]:*    users:((\"sshd\",pid=1963,fd=4),(\"systemd\",pid=1,fd=92))\n=== gpu ===\n100 %, 28430 MiB\n=== queue/log ===\n-rw-r--r--  1 root root 10787059 Dec  4 13:50 wg_20261204_134927_24dfdb.mp4\n-rw-r--r--  1 root root 10378833 Dec  4 13:50 wg_20261204_134927_2f3605.mp4\n-rw-r--r--  1 root root  9253891 Dec  4 13:57 wg_20261204_135649_6f3188.mp4\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-180318.log",
+    "duration_ms": 4069,
+    "success": true
+  }
+}
