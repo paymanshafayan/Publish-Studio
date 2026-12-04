@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-q6-001",
+  "replyTo": "task-20261204-q6-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:53:02.371792+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxNU21P2zAQ/p5fcbJUCbY6by0bjZRpEkNDGkMTL9sHiirXOVJviZ2d7UIRP34OCaz5kLPveXzPvdiRajtDDqxfd2QkWhtd3lxACcQYiyrhELiH95OzYvK9mFxFKDcGWFmWYNUTgjYPEDYssk444BLYxMJkxyAhY1zyS+ivPxLjXeedTR7qVZ7mH7I8na+yeZ7P8tVaYprLuO3me5Hrzg9B9VZVSnDbKuD8r0fa8YCV3qlGPQmnjI7Dftpia2gXe4tV4N0baoUrpd1OtdmgqJD2Yq9JVTXCWGsiPTWDVmdB+Ed4hpqwA34KLFizGvjPPS9+Vyu38Wv2RtoO9hmk74vPePYx3dP6bTxp0UAfiI/CjbAOjgfJEZeu6Xu8x4ot0lbJ0HquDe9EjQRch2P5p6TCbaJ90+yrLtLoZVp4D9ZuDqwk1bkpONVi6H25SA+LCMJHYa7/Bx2T1we3LJxgU8YVmxI7KZY3QdsuO7FrhV7GAVyqaoVVfnSULXqeCb8rR0q6M2PdN9ydbFD+UboutXnFT4zWKN31qJ8dBV9/Hz5ni3m8mMXz4zjLgxOGTO/CwlVKl3u5fTn9eXFzfj4FKTrnCVfDJSqvyWOoDB/flqPIaA9fCu1IaXdAcQgbfLfFLE3TuwFS9/DiR6Ji5LHTy8uQzKv7lgd6Eeh9L8NjOIz+AV9wAho=')).decode())\n14:53:02\n=== size now ===\n19758023 2026-12-04 14:41:50.222262666 +0000\n=== gpu ===\n100 %, 28560 MiB\n=== bridge process/curl ===\nroot        1328  0.0  0.0 402340 36016 ?        Ssl  12:38   0:02 /usr/bin/python3 -u /root/repo-bridge/repo_bridge.py\n=== journal repo-bridge last 8 ===\nDec 04 13:50:28 vmi-piyL96a0YY934N8w python3[1328]: [13:50:28] outbox arena-e84d42e4-ltx-farid-20261204-032: completed\nDec 04 13:50:43 vmi-piyL96a0YY934N8w python3[1328]: [13:50:43] outbox arena-e84d42e4-ltx-mona-20261204-031: completed\nDec 04 13:56:49 vmi-piyL96a0YY934N8w python3[1328]: [13:56:49] job arena-e84d42e4-ltx-msr-mona-farid-20261204-033 picked up (0.59s after sync start)\nDec 04 13:56:51 vmi-piyL96a0YY934N8w python3[1328]: [13:56:51] outbox arena-e84d42e4-ltx-msr-mona-farid-20261204-033: queued\nDec 04 13:57:09 vmi-piyL96a0YY934N8w python3[1328]: [13:57:09] outbox arena-e84d42e4-ltx-msr-mona-farid-20261204-033: completed\nDec 04 14:22:32 vmi-piyL96a0YY934N8w python3[1328]: [14:22:32] job arena-e84d42e4-h3-swap-mona-farid-20261204-034 picked up (0.57s after sync start)\nDec 04 14:22:34 vmi-piyL96a0YY934N8w python3[1328]: [14:22:34] outbox arena-e84d42e4-h3-swap-mona-farid-20261204-034: queued\nDec 04 14:52:46 vmi-piyL96a0YY934N8w python3[1328]: [14:52:46] outbox arena-e84d42e4-h3-swap-mona-farid-20261204-034: completed\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-182302.log",
+    "duration_ms": 4348,
+    "success": true
+  }
+}
