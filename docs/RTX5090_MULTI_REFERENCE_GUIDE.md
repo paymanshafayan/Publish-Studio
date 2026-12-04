@@ -172,7 +172,9 @@ python rtx5090-api\fast_render.py --mode i2v --model minimax-h3 `
 | ۱ | `minimax-h3` — ۴ تصویر + ۱ ویدئو (۵ث) | `minimax_h3_ref2va_pruned` | ✅ `wg_20261204_125934_70d243` — ۱۰.۲ MB | ۳۷۱ث |
 | ۲ | `ltx-2.5` — ۴ تصویر (۱۲۱ فریم، ۷۰۴×۱۲۸۰) | `ltx2_25_22B_msr` | ✅ `wg_20261204_132525_cd9eeb` — ۹.۷ MB | ۳۹ث |
 
-`reference_plan` در هر دو جاب دقیق ثبت شد: `{variant: ref2va|msr-multi, images: 4, videos: 1|0, image_ref_mode: ...}`.
+| ۳ | `minimax-h3` — **آپلود چندبخشی** ۲ تصویر + ۱ ویدئو (`images=`/`videos=`) | `minimax_h3_ref2va_pruned` | ✅ `wg_20261204_133152_fde335` — ۱۰.۷ MB | ۳۵۱ث |
+
+`reference_plan` در هر سه جاب دقیق ثبت شد: `{variant: ref2va|msr-multi, images: 4, videos: 1|0, image_ref_mode: ...}`.
 
 ### دو اشکالی که فقط تست زنده لو داد (و اصلاح شد)
 
