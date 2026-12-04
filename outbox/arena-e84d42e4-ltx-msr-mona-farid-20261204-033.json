@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-ltx-msr-mona-farid-20261204-033",
-  "updated_at": "2026-12-04T13:56:49+0000",
-  "status": "queued",
+  "updated_at": "2026-12-04T13:57:07+0000",
+  "status": "completed",
   "render_job_id": "wg_20261204_135649_6f3188",
-  "queue_size": 1,
-  "ack_seconds": 0.59
+  "render_seconds": 14.74,
+  "size_bytes": 9253891,
+  "sha256": "46d926870168337514a8703ea19411a3c41470966b8210019678a1b839fee63a",
+  "total_seconds": 18.34,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-ltx-msr-mona-farid-20261204-033",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-ltx-msr-mona-farid-20261204-033/arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4"
 }
