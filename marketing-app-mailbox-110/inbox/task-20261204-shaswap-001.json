@@ -1,1 +1,0 @@
-{"v":1,"id":"task-20261204-shaswap-001","from":"8b09:3f77:54b1:b844","cmd":"os.run","args":{"command":"certutil -hashfile C:\\Jinus-Media\\arena-e84d42e4-h3-swap-mona-farid-20261204-034.mp4 SHA256"},"sig":"EjtZq/j+lg9m+ojm17OGq/Tmu+4IO3eV/62xpyEh8hKRIuqWqGDhaxDJ+QWG9pKjhgfmgEbxagfVHNfMT4lLZA==","note":"Verify sha256 of swap render"}
