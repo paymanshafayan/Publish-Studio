@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-sha-001",
+  "replyTo": "task-20261204-sha-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:00:20.057694+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ certutil -hashfile C:\\Jinus-Media\\arena-e84d42e4-ltx-mona-20261204-031.mp4 SHA256 && certutil -hashfile C:\\Jinus-Media\\arena-e84d42e4-ltx-farid-20261204-032.mp4 SHA256 && certutil -hashfile C:\\Jinus-Media\\arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4 SHA256\nSHA256 hash of C:\\Jinus-Media\\arena-e84d42e4-ltx-mona-20261204-031.mp4:\n0d530b7e58f5ed6676a249bf1b749a07c065e0a5df8e9e00096dd5315ded5037\nCertUtil: -hashfile command completed successfully.\nSHA256 hash of C:\\Jinus-Media\\arena-e84d42e4-ltx-farid-20261204-032.mp4:\n6c71e13ff6c289cb031b6a74f649b1ed8313c9b2697d45d97c3fca98ff1a048b\nCertUtil: -hashfile command completed successfully.\nSHA256 hash of C:\\Jinus-Media\\arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4:\n46d926870168337514a8703ea19411a3c41470966b8210019678a1b839fee63a\nCertUtil: -hashfile command completed successfully.\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-173020.log",
+    "duration_ms": 1069,
+    "success": true
+  }
+}
