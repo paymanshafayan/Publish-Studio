@@ -1,3 +1,5 @@
+# Python virtualenvs used for local image/PIL work
+.venv*/
 __pycache__/
 *.py[cod]
 *$py.class
