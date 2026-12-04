@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-jobs-001",
+  "replyTo": "task-20261204-jobs-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T12:54:36.494688+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxVU9tq20AQfddXDEtBVivJshND7CAoOIZCSx9y6YsdzEY7tje1dpfZdRpDP76ji2NXD3s5Z+bM6GgU6dpZCuAPL45shd5HVa2gBBJCRBtLoEAbGJK1YbghxDet0GbS6ezVvvjh5+EtKAtY7SyILMvgkxK34I5hZ80VZBWIqK/w6q1J/dFHruQ1l7R9W46ev8Q+yHDweUPHUaDjLAJ+VNkA+d5KNbAOzcAlSYTvFboAi3bT1oD0gF28I23CIF7c38cpJrdAUnuEh6MPWC/edYj6gNoq3JdxqvItnq5xkraH/+EG7Xo749095lZ6OV1vL2hdyy2unQw732SzVRdka9yJ/BBwe2nOMYQbJDQVizDeaPyRZuvOAe11zc6vtWpoJGLSBxr0AQxYYv3lbFwUz0kkQLRfRFmD8BeC1HvIrouo+boKN+D9buAr0i6kEHSN9hDK0U2RdK4SD8J5MnI6mMFScIpIRaZFSmI+Wz15JL9y8lhLs8qZXGm1RjWeTEbTJs7y8hBIV+Gb9eE7Huc7rH5rsy2NPfFzawxW4bFvYFww1kzc19H0Op9e5dc3+Wg8ESl0rT7zIShtyove7ha/fj79+JFCJV04EK5ZyLHWIx2QXw3fP459kX5PLsZH3M+5BuWErGAqHgKepI6inCty+HI2LVpjmyy9gRZn02cniYfHOx7CVqZjltmkKGac0VjN/1YS/QNUGRvs')).decode())\nRC 0\n--- /root/freevideo-api-jobs/wg_20261204_090040_13bf06/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= 81d99ac17fd549169407dffa45f2dec6 err= None\n--- /root/freevideo-api-jobs/wg_20261204_091017_dd2d15/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= d0f2180fc7f34c44a2c1a8b62cee0ccd err= None\n--- /root/freevideo-api-jobs/wg_20261204_092233_aaabfe/\nmodel= ltx-2.5 mode= i2v status= failed\nimgs= None vids= None\nplan= None wangp= None err= <urlopen error [Errno 111] Connection refused>\n--- /root/freevideo-api-jobs/wg_20261204_092242_909149/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= 14bd632c50c94ed3b6a762093dfd4d46 err= None\n--- /root/freevideo-api-jobs/wg_20261204_092436_f4ca62/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= f0ef19d0ed004b2e902721ec18f2a2b5 err= None\n--- /root/freevideo-api-jobs/wg_20261204_092541_9ac335/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= 6f95bdce62da47d5bf819778b948c751 err= None\n--- /root/freevideo-api-jobs/wg_20261204_092734_45b4cd/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= 345e8666dce243f5bcc29526044fb0a9 err= None\n--- /root/freevideo-api-jobs/wg_20261204_092933_450f9a/\nmodel= ltx-2.5 mode= i2v status= completed\nimgs= None vids= None\nplan= None wangp= dc8962c3270844ba82df26688ff59d9e err= None\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-162436.log",
+    "duration_ms": 4091,
+    "success": true
+  }
+}
