@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-q4-001",
+  "replyTo": "task-20261204-q4-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:45:28.802442+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyFUk1vEzEQve+vsHzKovV+JE1FIi1CChVIVFUFDRyaKjLeadZi1zZjO+2i/HhmSQg9IOGDZ/z8/GbmyYnuncXAfPzm0CrwPvm0vmE1Q855Yva60VL4XjMhfkTAQexcrGPQnf4pg7Ymp3PWQ29xyKOHhniPFnsZauX3mbEtyAaQTd8UDewLE7vuX6LK9i4GENI5XzvdZKPU9ij7f0V2YCPIxCzpPBOdDKxAa0PxVZr3t4WNgcT9C5bzTMZnAnYIjgl9xbgbQkvTvJo8SbNzBwRDRQ7t7OCfpEv5mbs/xrMWZSoGJlQlqssyGU1r4JF53068Qu1CxoLugXqoL8t0mTBaSPb+9TvHaCb3nF7wjAvNM+Sr5WbtAf3GyaGXZpPT5UY3W2im83m1GHmWts8BtQofrA8fYVi1oL5rs6uN/XO/ssaACnen+tWcsNGXt9XiIl/M8ovXeTUlkB07faAkNNrUL3p7d/XlZn19nTElXYgI26OZ9R1GoMng+Zyeipxi+ntQh9qECeYkS9j9clqW5UOajObQJ0uTX8dq1VU=')).decode())\n100 %, 20004 MiB\n1523, 19900 MiB\ntotal 507204\n-rw-r--r--  1 root root 19758023 Dec  4 14:41 wg_20261204_142232_bce02c.mp4\ndrwxr-xr-x  3 root root     4096 Dec  4 14:41 .\nroot        1321  0.0  0.0  73276 65708 ?        Ss   12:38   0:00 /root/WanGP/venv/bin/python /root/WanGP/wgp.py --profile 1 --server-port 7860 --auth --mcp-we\nroot        1523 51.0 88.0 536850960 77910200 ?  Sl   12:38  64:39 /root/WanGP/venv/bin/python /root/WanGP/wgp.py --profile 1 --server-port 7860 --auth --mcp-we\nroot       14307  0.0  0.0 441424 55204 ?        Ssl  13:24   0:04 /root/WanGP/venv/bin/python3 /root/WanGP/venv/bin/uvicorn api_server:app --host 0.0.0.0 --por\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-181528.log",
+    "duration_ms": 4477,
+    "success": true
+  }
+}
