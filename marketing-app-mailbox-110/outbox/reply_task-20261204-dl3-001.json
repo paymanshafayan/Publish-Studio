@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "id": "task-20261204-dl3-001",
+  "replyTo": "task-20261204-dl3-001",
+  "cmd": "media.download_github",
+  "ok": true,
+  "at": "2026-12-04T13:59:41.606621+00:00",
+  "result": {
+    "ok": true,
+    "success": true,
+    "filename": "arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4",
+    "path": "C:\\Jinus-Media\\arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4",
+    "preview_url": "/media/arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4",
+    "size_bytes": 9253891,
+    "size_mb": 8.83,
+    "download_mode": "github_api_authenticated",
+    "asset_id": 832400980,
+    "source_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-ltx-msr-mona-farid-20261204-033/arena-e84d42e4-ltx-msr-mona-farid-20261204-033.mp4",
+    "duration_ms": 18346,
+    "duration_sec": 5.042,
+    "width": 704,
+    "height": 1280,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  }
+}
