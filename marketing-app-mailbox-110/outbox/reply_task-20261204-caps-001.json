@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-caps-001",
+  "replyTo": "task-20261204-caps-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T12:45:44.286380+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxtk39v0zAQhv/PpziZijaodpxsHTQQGOoqDW1CU9chUDNVWeI1Zo1tbAdaUb47TptAkUgkx7ofz713p3i8UlJbMPWD0jJnxnh5VUACGiHkvb/5sLyafkl6g5VmCrC8gf7g3Zuks/vkRR8CLaUNtN2M6JjiTPGAuGPJxHfYgdWAC+inqO97LC8loCe2XTOR9H4+aym/UOtJkgTyTGUPfM0tZwacAXl5rdeAzRNgXGUbbHnFIKKALwF9xg6Br9g2hl4LQ1Baq0wcBGH0klD3hsGPTKxU8A95B2prSylOAFfw1UhBrJRriN4+D52vZFkB+Iwe6dKytp2iwywEoGNkuivYI6S7832kRv8Zy17H8lvNakbU1tU5gHgLSnddaqcgol6zhQZsTDkwuebKDqEZgYtMwoj6sQfu0W5hfzdIdC0GC+RS0BBhjoYaTeL0zjBtUpVtq0ykxDlTXixZEY1G4biJk+64tZrn9lIa64Y6KVn+xMUqEbLzT6QQLLfzVkBEna1p8zwcn5LxCTl9RcJohIZwkHrvLrbgIjnSdjH99PHu+nrYbNrWmi0dSDnWXNfMtcY2f65tkfbr7xtVmgs7QLOJq6GJZo4gclkw/3Xr0sRVdOGL+IxSen/I4o+wtzOt4w5xO7+YzmZ7zMGzwCNKY5fRjNr9A773G31z+94=')).decode())\nRC 0\nkeylen=46\n=== capabilities ===\n{\n    \"max_image_refs\": 4,\n    \"max_reference_videos\": 3,\n    \"accepted_job_fields\": {\n        \"images\": \"list of up to 4 paths (alias: image_refs)\",\n        \"image\": \"single path, legacy\",\n        \"videos\": \"list of up to 3 paths (alias: video_guides)\",\n        \"video\": \"single path, legacy\",\n        \"video_url\": \"Instagram/web URL, downloaded server-side with yt-dlp\"\n    },\n    \"models\": [\n        {\n            \"model\": \"ltx-2.5\",\n            \"checkpoint\": \"ltx2_25_22B_distilled\",\n            \"max_images\": 1,\n            \"max_videos\": 0,\n            \"multi_ref_checkpoint\": \"ltx2_25_22B_msr\",\n            \"multi_ref_max_images\": 4,\n            \"images_and_video_together\": false,\n            \"notes\": \"one image reference; use the MSR checkpoint for up to 4 images\"\n        },\n        {\n            \"model\": \"minimax-h3\",\n            \"checkpoint\": \"minimax_h3_ref2va_pruned\",\n            \"max_images\": 4,\n            \"max_videos\": 3,\n            \"multi_ref_checkpoint\": null,\n            \"multi_ref_max_images\": 4,\n            \"images_and_video_together\": true,\n            \"notes\": \"up to 9 images by model limit; the API caps at 4 by product rule\"\n        }\n    ]\n}\n=== routes ===\n438:@router.get(\"/capabilities\", dependencies=[Depends(verify_key)])\n439:async def get_capabilities():\n455:@router.get(\"/assets\", dependencies=[Depends(verify_key)])\n467:@router.post(\"/render\", dependencies=[Depends(verify_key)])\n585:@router.get(\"/queue\", dependencies=[Depends(verify_key)])\n597:@router.get(\"/jobs/{job_id}\", dependencies=[Depends(verify_key)])\n605:@router.get(\"/events/{job_id}\", dependencies=[Depends(verify_key)])\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-161544.log",
+    "duration_ms": 16233,
+    "success": true
+  }
+}
