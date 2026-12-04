@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-dl-002",
+  "replyTo": "task-20261204-dl-002",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:46:26.311915+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxNUm2LGjEQ/r6/YgitKLhvnsK5x7YF72ihxyGethQ9jjWbddNzkzAZtUJ/fEdd6eVDMq/PPPOQQDfOIoHfrR1aqbwPZosnyAGFEIEsIabGQacD2ECIFZRbUp5Ogeat1PjO59qLExxqLWuoqsapzV37QrhX6LU1MPjUSeEv1KooIUwDJWsLIs9zKIhU4wjWwJ4ISDfK7gjS2wRitJbin4X5Oo33yuzjtTbxkcJy6yCsQKwFhIziUUYfu+oP9bwAURM5n8Xx4XCItPFUbLBoImmb2MX3m2lIh+10+vtXLK6UqNBbpjRoOc0m+YfPIth6CLdFcJKjVBV4X3e9RO2oDy3F/CZJelkAfJCV+y9lhDvTXQpuEX0RatFHMclWC89KrFxxbAqziji50uWrKgejUTo+1Vm+ngm1pG/W03d1nNRKvmmzyY295ifWGCVp3hIYJBw7afQlHQ+j8U00vI3SwUj04UL1hQ0qtcnfcbt/+PG0eHzsgywc7VC9MpBjrDnuFK/GKl7Ndkj79s6LOtSGuqwRz8AIFSMYaUvVu2tTGPFELl9mwyRJXi5duoJzXCFmV4jn+f3DbHaGuWSW4ShJMu44Sc2fsRf8A8EK1j8=')).decode())\nRC 0\n/usr/bin/ffmpeg\nffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\n=== attempt b ===\n[Instagram] Setting up session\n[Instagram] Extracting URL: https://www.instagram.com/p/DgP-twlPPjY/\n[Instagram] DgP-twlPPjY: Checking post accessibility\nWARNING: [Instagram] DgP-twlPPjY: No CSRF token set by Instagram API\n[Instagram] DgP-twlPPjY: Downloading webpage\n[info] DgP-twlPPjY: Downloading 1 format(s): 3\n[download] Destination: src.mp4\n\n[download]   0.0% of    3.53MiB at  Unknown B/s ETA Unknown\n[download]   0.1% of    3.53MiB at  Unknown B/s ETA Unknown\n[download]   0.2% of    3.53MiB at  Unknown B/s ETA Unknown\n[download]   0.4% of    3.53MiB at    8.53MiB/s ETA 00:00  \n[download]   0.9% of    3.53MiB at    3.33MiB/s ETA 00:01\n[download]   1.7% of    3.53MiB at    4.31MiB/s ETA 00:00\n[download]   3.5% of    3.53MiB at    5.70MiB/s ETA 00:00\n[download]   7.1% of    3.53MiB at    8.64MiB/s ETA 00:00\n[download]  14.1% of    3.53MiB at   14.24MiB/s ETA 00:00\n[download]  28.3% of    3.53MiB at   22.78MiB/s ETA 00:00\n[download]  56.7% of    3.53MiB at   34.64MiB/s ETA 00:00\n[download] 100.0% of    3.53MiB at   12.46MiB/s ETA 00:00\n[download] 100% of    3.53MiB in 00:00:01 at 2.29MiB/s   \nRC=0\ntotal 3660\ndrwxr-xr-x  2 root root    4096 Dec  4 13:46 .\ndrwxrwxrwt 17 root root   36864 Dec  4 13:46 ..\n-rw-r--r--  1 root root 3698744 Dec  4 13:46 src.mp4\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-171626.log",
+    "duration_ms": 7945,
+    "success": true
+  }
+}
