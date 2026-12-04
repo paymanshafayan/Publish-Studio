@@ -1,0 +1,15 @@
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "ltx-2.5",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/ref-frame-DgP-twlPPjY-2s.jpg",
+  "images": [
+    "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/ref-frame-DgP-twlPPjY-2s.jpg",
+    "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+    "assets://farid/farid-character-sheet.jpg"
+  ],
+  "prompt": "Reference scene and the two people from the reference images: a cozy living room at Christmas, glowing tree lights, a plush teddy bear and a PlayStation 5 box near it. Mona (the dark-haired woman from the second reference) and Farid (the man in the dark jacket from the third reference) stand together warmly, talking and smiling naturally. Steady gentle camera push-in, warm cinematic lighting, natural voice and room ambience. Keep both faces and appearance exactly as in the references.",
+  "resolution": "704x1280",
+  "length": 121,
+  "audio": true
+}
