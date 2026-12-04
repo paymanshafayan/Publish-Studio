@@ -61,7 +61,10 @@ plan4 = refs.validate("ltx-2.5", "i2v", ["1.jpg", "2.jpg", "3.jpg", "4.jpg"], []
 check("four images -> MSR checkpoint", plan4["checkpoint"] == "ltx2_25_22B_msr", plan4)
 s4 = refs.apply({}, plan4, "i2v")
 check("MSR keeps all four refs", s4.get("image_refs") == ["1.jpg", "2.jpg", "3.jpg", "4.jpg"], s4)
-check("MSR uses KI reference mode", s4.get("video_prompt_type") == "KI", s4.get("video_prompt_type"))
+check("MSR defaults to I (all subjects)", s4.get("video_prompt_type") == "I", s4.get("video_prompt_type"))
+plan4b = refs.validate("ltx-2.5", "i2v", ["bg.jpg", "2.jpg", "3.jpg"], [], background_first=True)
+s4b = refs.apply({}, plan4b, "i2v")
+check("MSR honours background_first -> KI", s4b.get("video_prompt_type") == "KI", s4b.get("video_prompt_type"))
 check("MSR clears start frame", "image_start" not in s4, s4)
 
 expect_error("ltx-2.5 refuses a reference video",

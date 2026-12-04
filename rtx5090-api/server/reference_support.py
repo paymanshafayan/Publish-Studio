@@ -115,10 +115,23 @@ def normalize(job: Dict[str, Any]) -> Tuple[List[str], List[str]]:
     return images, videos
 
 
-def validate(model: str, mode: str, images: List[str], videos: List[str]) -> Dict[str, Any]:
-    """Check the request against the model and return the resolved plan."""
+def validate(
+    model: str,
+    mode: str,
+    images: List[str],
+    videos: List[str],
+    background_first: bool = False,
+) -> Dict[str, Any]:
+    """Check the request against the model and return the resolved plan.
+
+    ``background_first`` only matters for LTX-2.5 MSR: when it is true the first
+    image is announced to the model as the background (``KI``), which is the
+    WanGP default; otherwise every image is a subject (``I``). Rows of character
+    sheets want ``I`` so that picture 1 is not mistaken for scenery.
+    """
     cap = capabilities(model)
     key = model.lower()
+    msr_image_ref_mode = "KI" if background_first else "I"
 
     if len(images) > MAX_IMAGE_REFS:
         raise RefError(
@@ -147,7 +160,8 @@ def validate(model: str, mode: str, images: List[str], videos: List[str]) -> Dic
                     f"ltx-2.5 MSR accepts at most {cap['multi_ref_max_images']} images."
                 )
             return {"checkpoint": cap["multi_ref_model_type"], "variant": "msr-multi",
-                    "images": images, "videos": []}
+                    "images": images, "videos": [],
+                    "image_ref_mode": msr_image_ref_mode,}
         # v2v on ltx-2.5: the source video is the guide, the image is an extra ref
         if not images:
             raise RefError("ltx-2.5 v2v needs one reference image alongside the source video.")
@@ -215,10 +229,18 @@ def apply(settings: Dict[str, Any], plan: Dict[str, Any], mode: str) -> Dict[str
 
     if variant == "msr-multi":
         # LTX-2.5 MSR: reference images only, no start frame, no control video.
+        #
+        # The MSR chooser means (ltx2_handler.py, 2026-12):
+        #   "I"  -> "Up to 4 Subjects / Objects"      every picture is a subject
+        #   "KI" -> "Background + Up to 4 Subjects"   picture 1 is the background,
+        #                                             pictures 2..5 are subjects
+        # Sending a row of character sheets as "KI" makes the model treat sheet 1
+        # as the scenery. Default is "KI" only when the caller says picture 1 is a
+        # background; otherwise every reference is a subject ("I").
         settings.pop("image_start", None)
         settings.pop("image_prompt_type", None)
         settings["image_refs"] = images
-        settings["video_prompt_type"] = "KI"
+        settings["video_prompt_type"] = plan.get("image_ref_mode") or "I"
         settings["image_prompt_type"] = "TE"
         settings["remove_background_images_ref"] = 1
         return settings

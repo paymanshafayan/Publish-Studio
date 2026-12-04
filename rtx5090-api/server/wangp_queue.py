@@ -232,7 +232,13 @@ def _build_multi_ref_settings(
     canon = alias.get(model, model)
 
     try:
-        plan = refs.validate(canon, mode, images, videos)
+        plan = refs.validate(
+            canon,
+            mode,
+            images,
+            videos,
+            background_first=bool(job.get("background_first")),
+        )
     except refs.RefError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
@@ -266,6 +272,7 @@ def _build_multi_ref_settings(
         "checkpoint": plan["checkpoint"],
         "images": len(plan["images"]),
         "videos": len(plan["videos"]),
+        "image_ref_mode": plan.get("image_ref_mode") or "",
     }
     return settings
 
@@ -481,6 +488,7 @@ async def enqueue_render(
     video_url: Optional[str] = Form(default=None),
     image_paths: Optional[str] = Form(default=None, description="JSON array or comma-separated list of 1-4 reference images"),
     video_paths: Optional[str] = Form(default=None, description="JSON array or comma-separated list of up to 3 reference videos"),
+    background_first: bool = Form(False, description="LTX-2.5 MSR only: treat the first image as the background (KI) instead of a subject (I)"),
     image: Optional[UploadFile] = File(default=None),
     video: Optional[UploadFile] = File(default=None),
     images: Optional[List[UploadFile]] = File(default=None),
@@ -563,6 +571,7 @@ async def enqueue_render(
         "video_path": video_path,
         "video_paths": video_paths_out,
         "video_url": video_url or "",
+        "background_first": bool(background_first),
         "created_at": time.time(),
     }
     _events[job_id] = threading.Event()
