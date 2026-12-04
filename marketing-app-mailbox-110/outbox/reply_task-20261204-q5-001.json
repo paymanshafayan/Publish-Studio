@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-q5-001",
+  "replyTo": "task-20261204-q5-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:49:15.286590+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyVU01r20AQvetXDDqUBLT6WEvBNqgU0tBCQwhp0h7sIFarkbSttCv2w47BP77r2GlN6aU6aIc3Mzsz780GYpyUtmBcPWnF0Zjg4ekOStBhGAZmZyyO3A4gDGHcig2CxkmRWoumw9ig3giOQN8nDW4S6YYB9nuYDDD3AnvofPBrQnVMeIPI5njuoUfWAKHe4s4C4RnJ8jQYDJCBQaKVssl3Jj/dJ8rZyVmTbLuKpvQqo2leZTmlM1rVHFPK43HKg7b1U9R4KIBaKw3E9GpbobRaoIFW6ZHZsnGaWaHk0liNbCy5apBXdjdhtBWN7aMeRdfbSNZVq9noE4lqocGWucGWcltm/9+a5+hdFlgmBiDFKf2MyqOdsTnSxaxgjDfzet6krOZzzK+SE9+D6v7m+odyWrLhoBFx/xSHEKnIxDr0bEgozi8IDiL7ucCY/sJwLSYbgRUj+pHKRXq5DMB/2q/Dn/2ItZMXq9BnhFFIRBjp8Hq5fvLVzHpiu5HJdeyda9FU2NCiyBaHOOV/X70I3H5Wxn7B3XWP/KeQXSnVm/9aSYncPp7qZ4XHDjx9yBZ5vJjF+TzOqAfh2OmzN2wjZHnW28ebb3dPt7cRcDZZp7E6alM+aod+Mnz5bZ6KnM7L10EnLaS90LG/1mOrJS3S9PnoEi284n6rlqe48ObhwTfzBq/ILE2XPvzApX9Dl8EvPZwb9A==')).decode())\nactive\n-rw-r--r-- 1 root root 19758023 Dec  4 14:41 /root/WanGP/outputs/wg_20261204_142232_bce02c.mp4\ncodec_type=video\nwidth=576\nheight=1024\nnb_frames=362\ncodec_type=audio\nnb_frames=476\nduration=15.183000\nDec 04 13:56:49 vmi-piyL96a0YY934N8w python3[1328]: [13:56:49] job arena-e84d42e4-ltx-msr-mona-farid-20261204-033 picked up (0.59s after sync start)\nDec 04 13:56:51 vmi-piyL96a0YY934N8w python3[1328]: [13:56:51] outbox arena-e84d42e4-ltx-msr-mona-farid-20261204-033: queued\nDec 04 13:57:09 vmi-piyL96a0YY934N8w python3[1328]: [13:57:09] outbox arena-e84d42e4-ltx-msr-mona-farid-20261204-033: completed\nDec 04 14:22:32 vmi-piyL96a0YY934N8w python3[1328]: [14:22:32] job arena-e84d42e4-h3-swap-mona-farid-20261204-034 picked up (0.57s after sync start)\nDec 04 14:22:34 vmi-piyL96a0YY934N8w python3[1328]: [14:22:34] outbox arena-e84d42e4-h3-swap-mona-farid-20261204-034: queued\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-181915.log",
+    "duration_ms": 4707,
+    "success": true
+  }
+}
