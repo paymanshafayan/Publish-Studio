@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-sizes-001",
+  "replyTo": "task-20261204-sizes-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T12:52:04.077268+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJydUttqGzEQfd+vGETANlh7cewSr9lSagda4vTBdkLBTs1aO+sV9UrLSFsS6Md3fElTaJ8qkDTozDlnNFKg68aSB9fuGrIKnQtUXUAGJIQISkvQgjZQed+4NIqqdr/XZl/mCkNloxli85HnPc9ovvoqBxGhs4cfGNW5NtHBUu7OQDiSc62skffLhXxMtrsyeRe6vESPxlly/2vxT3F3sH6L9Q6LgqXcX2YTKCygqixIA+Kqu8sdmrxGuGp7IN+DmIBq6QDSfZ6DlHX+LL1m+Drm7FbAT9gTNiA1dL6xLat6eUCz91WHMZ9rpibHiEAW0NlQ5+hoMDh5iizLoCRE4ICtihJkBdEbMzj2vsASnKu6TpFufB+OBdjWZ8lN3EsD4EH8TG/vFlJrumvBFNEXUos+iWm6eXBIbtPkL3VuNiGDG11ssRiMRsn4mGd5WXrSyn+yzt/hy7RC9Z2blhn7ik+tMaj86lLAIOYzstZ/SMbDcHwdDm/CZDASfTiX+sSB575nf9Q2u3388jCf90HljW8JtyzUsNaKWuSr4fPv8GJy2Xunizakje+KxZQ9KCRkBaNsgb3JBaKQHTl9nQ7jOH46s3QJp3MkSl8llqvZ7WJxkjkjazmK45QZx1bzz+8FvwB4xv2N')).decode())\nRC 0\nLTX-2.5-Licon-MSR-V1_bf16.safetensors -> content-length: 1308756936\nLTX-2.5-Licon-MSR-V1_slot_embeddings_bf16.safetensors -> content-length: 84184\n=== free ===\n/dev/vda1       145G  139G  5.9G  96% /\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-162204.log",
+    "duration_ms": 5342,
+    "success": true
+  }
+}
