@@ -1,0 +1,10 @@
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "ltx-2.5",
+  "image": "/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/bridge-inputs/mona-triptych-ref-e84d42e4-20261203.png",
+  "prompt": "The woman in the reference stands calmly, gives a small confident nod toward the camera and a subtle natural smile. Steady camera, soft even light, her appearance and framing stay exactly as in the reference. Natural clear voice, subtle room ambience.",
+  "resolution": "704x1280",
+  "length": 121,
+  "audio": true
+}

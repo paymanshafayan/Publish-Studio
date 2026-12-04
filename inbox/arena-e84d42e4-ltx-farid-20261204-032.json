@@ -1,0 +1,10 @@
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "ltx-2.5",
+  "image": "assets://farid/farid-character-sheet.jpg",
+  "prompt": "The man in the reference faces the camera with a relaxed confident expression, slight head turn and a small nod. Steady camera, soft even light, his appearance and framing stay exactly as in the reference. Natural clear voice, subtle room ambience.",
+  "resolution": "704x1280",
+  "length": 121,
+  "audio": true
+}
