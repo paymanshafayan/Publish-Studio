@@ -138,3 +138,25 @@ python rtx5090-api\fast_render.py --mode i2v --model minimax-h3 `
 ## ۹. نکتهٔ عملیاتی: SCP
 
 `fast_render.py` فایل‌های محلی را خودش با SHA-256 آپلود می‌کند. اگر SSH روی شبکه سقوط می‌کند، همان‌طور که قبلاً دیدیم، مسیر جایگزین این است که فایل‌ها را در برنچ بگذارید و مسیر `/root/repo-bridge/repo-<hash>/...` را بدهید — پل خودش آن‌ها را می‌بیند و آپلود لازم نیست.
+
+---
+
+## ۱۰. سابقهٔ استقرار روی سرور (۲۰۲۶-۱۲-۰۴)
+
+| گام | نتیجه |
+|---|---|
+| ماژول‌ها | `wangp_queue.py` (md5 `b4ba00f2…`) و `reference_support.py` (md5 `5bbbfd3c…`) از کلون پل در `/root/repo-bridge/repo-1a8e2935…/rtx5090-api/server/` روی `/root/rtx5090-api/` نصب شدند. بکاپ‌ها: `wangp_queue.py.bak-20261204-1243` |
+| اتصال روتر | فایل زندهٔ `/root/rtx5090-api/api_server.py` از قبل خط ۷۱۱–۷۱۲ را داشت: `from wangp_queue import router as wangp_router` + `app.include_router(wangp_router)` — نیازی به پچ نبود |
+| ری‌استارت | `systemctl restart freevideo-api` → `active`؛ هیچ خطای بوت در journal |
+| `GET /wangp/capabilities` | بدون کلید: `401`؛ با `X-API-Key`: `200` و ماتریس کامل (max_image_refs=4، max_reference_videos=3، دو مدل) |
+| اعتبارسنجی سریع | `POST /wangp/render` با h3 + ۴ تصویر + ۱ ویدئو → `200` و job در صف؛ `reference_plan` = `{variant: ref2va, checkpoint: minimax_h3_ref2va_pruned, images: 4, videos: 1}` |
+
+### درسی که باید بماند
+
+* `shared/api.py` در WanGP خودش کمبود `I`/`KI` را وقتی `image_refs` هست استنتاج می‌کند:
+  `apply_media_flag_defaults()` اولین مقدار مجازِ دارای حرف `I` را به `video_prompt_type` اضافه می‌کند.
+  بنابراین برای h3 نوشتن `V-U` کافی است و لازم نیست دستی `I-V-U` بسازیم.
+* LTX-2.5 MSR در `defaults/ltx2_25_22B_msr.json` این‌ها را لازم دارد: LoRA
+  `LTX-2.5-Licon-MSR-V1_bf16.safetensors` (≈۱.۳ GB) و
+  `LTX-2.5-Licon-MSR-V1_slot_embeddings_bf16.safetensors` (≈۸۴ KB). اگر روی سرور دانلود نشده
+  باشند، اولین جاب MSR آن‌ها را از HuggingFace می‌گیرد — پس اولین اجرا کندتر است.
