@@ -158,7 +158,7 @@ git show origin/arena/e84d42e4-publish-studio:outbox/<job_id>.json
 }
 ```
 
-۳. پس از `completed`، فیلد `download_url` لینک Release است. ویدیو با `curl -L` روی سندباکس/لوکال دانلود و `sha256` با پاسخ پل تطبیق داده می‌شود.
+۳. پس از `completed`، فیلد `download_url` لینک Release است. **از سندباکس فایل Release دانلود نمی‌شود** (`release-assets.githubusercontent.com` قطع است؛ هم `curl` و هم `gh release download` با `SSL_ERROR_SYSCALL` شکست می‌خورند). روش کار: از ژینوس ویندوز از `media.download_github` (حالت `github_api_authenticated`، بدون نیاز به توکن در چت) استفاده کنید؛ فایل در `C:\Jinus-Media\` می‌نشیند و با `size_bytes` پاسخ پل و سپس با `certutil -hashfile … SHA256` در برابر `sha256` تطبیق داده می‌شود. نمونهٔ تأییدشده: ۲۰۲۶-۱۲-۰۴ هر سه رندر LTX (مونا، فرید، MSR مونا+فرید) با این مسیر دانلود و sha256 تطبیق داده شد.
 
 **`assets://` در پل هم کار می‌کند** (روی `/root/Assets` سرور resolve می‌شود) و راحت‌تر از مسیر کلون است، چون به hash برنچ وابسته نیست. مسیر مطلق کلون (`/root/repo-bridge/repo-<hash>/bridge-inputs/…`) فقط وقتی لازم است که فایل در `Assets` سرور نباشد و بخواهید همراه مخزن منتقل شود.
 
