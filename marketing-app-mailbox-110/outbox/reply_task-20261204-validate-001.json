@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-validate-001",
+  "replyTo": "task-20261204-validate-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:12:31.358158+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-164231.log",
+    "duration_ms": 61,
+    "success": true
+  }
+}
