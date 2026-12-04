@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-poll-006",
+  "replyTo": "task-20261204-poll-006",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:06:44.619644+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxtVGtv2zoM/e5fQQgDHA+W7ThJt2TzvRu64m7YMBRd90IzGKqtOmptSZeS22bYjx+duGs+zAb04CEPRerYgeqsQQ+uv7RoKulcUHU1FICMseD16bvy/cn34smkQWmBm1MIJ/++LB7sUfI0hBSN8Sn6+0W2zLiwKk1oKKW+hV/gEXgN4ZqFUVD12AJ3N8B5J+65V52EWQb8LbBvnCj5e7ldwZORnMHGe+tWaTrNnyUZvdP0TujGptfm0qV3TZln+dE0z+blNF8sZ/PyWVbn8xkltVu/MXoGvAIWjAVeO6Njt3VBXQzLpDWintA+cb5WOgosKu0nofPC964I4zpp5J99GMWhbIV1sn6ERkPpZGV0vfMxvX/EaWN7X1rhNwPm1E95wEu78nLr5Z4bkSDncfLAjWgwjKKL1SzLfkQBC2S1McCKooDG9kAzewH6VtVKcNcpaun/vcQtJ7DoZGdwm/R0uLj3qlU/hVdU8hDI+ZXBTviicrexNhspaokH5LsOQ2sa8EK1Y55r06MWbeXp+vrRhWs4IjZtuBWNxOGqhwB+dEDWOYQ7qZqNdyNT64C3YpTMV6H/O01bg8Klrb/PU8j/SWt5m+q+bYlwrzkFraIG/zW2urHepQeurjU+GJRbyytwbjNxFSrrYxjENtzOdJFFqwDoQRL5o+oT7PXkglEIixlXLEZ2vFp/dhLd2optJ/Q6IXCt6lLW+WIxXQ5+hoZPHlXl3xrnSb7HG1ndKN0U2jzgx0ZrWfnz8QB5RrahhFfT5TxZzpL584T0y2LYH/UHLQZFFgdne3Py5ePnDx9iqIT1PcpyL63iHHtJpcn7P8sxyThHu0L3ymZnx5QDE5TEoCtTy+jFCOHwDZD7xWqR7dQ2RKkr2NlJiasHik/nb07OznY0e+SCU8SKIoZW038jCn4DrhhgAg==')).decode())\nRC 1\nstatus= completed elapsed= 370.72 out= /root/WanGP/outputs/wg_20261204_125934_70d243.mp4 size= 10181002 err= None\n=== gpu ===\n740 MiB, 0 %\n=== wangp log tail ===\nDec 04 13:05:44 vmi-piyL96a0YY934N8w python[1523]: [Kernels] Video RMSNorm + RoPE: WanGP Triton (fast).\nDec 04 13:05:44 vmi-piyL96a0YY934N8w python[1523]: [Kernels] SnakeBeta + Resampling: WanGP Triton (fast).\nDec 04 13:05:44 vmi-piyL96a0YY934N8w python[1523]: Video file saved to Path: outputs/wg_20261204_125934_70d243.mp4\nDec 04 13:05:44 vmi-piyL96a0YY934N8w python[1523]: Audio notification fallback: /proc/asound/cards is missing (no ALSA devices); using terminal beep.\nDec 04 13:05:44 vmi-piyL96a0YY934N8w python[1523]: [143B blob data]\nDec 04 13:05:44 vmi-piyL96a0YY934N8w python[1523]: WARNING:wangp.mcp.timing:request=29c83377ac0d method=POST arrived_at=1796389524.561 response_start_ms=20218.462843999987 total_ms=20218.8\n=== msr weights ===\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-163644.log",
+    "duration_ms": 4058,
+    "success": true
+  }
+}
