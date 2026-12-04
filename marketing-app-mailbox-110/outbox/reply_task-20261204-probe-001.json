@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-probe-001",
+  "replyTo": "task-20261204-probe-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:47:15.528707+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyNU21P20AM/p5fYeUDtFLeyooEnSJtKmhDQ6gqsGmiqLpenOaAe5HvQld+/ZymsE3iw/LBufixH9vPOZHSzlIA364cWYneR/PbKyiB4jiO9GOlCFIHOVkb8hWpao2pxkoJODgAyUDQLq+eAvqQe5KZduN3gjsoPVvP0rB5ms0efnZhUV1zxRVC+gxIZLmOb+xmiSaQQg+1JS1CWbUkgrIm8eoFJz4QCl1KW6Fchq3DZKOq0CQNqnUTElrWJDQuOQUTs+q/PKS2hgpr0T6F0mzK0f92iLKxEJdlCcJ7DB6UFmuESmkP7I2jnueHMF9m+TOa53ylTO62obEGUglxVJPVMLu4hL3MFx1BxKNBDcrA4LBn+Lyjz2vBHfU2lY0gIQMSq4IYsge3Pkz+DdfWiJ1JV+JFGftuznASAT9Kl7vamXVoBvXwIzhSJgzqhKGs03YYxVF35ywUeN8MvCTlQgJBabRtKEcnxZ6LeD3+7EtGrRncxZwSJ3Gq4oTi6WRx65H8womtFmaRMbhQ1RKro+Pj0WkXZ9lc80XL8NX68A230wblozLr0thXfGqNQRlu9g0cFezr5v80Oh1npx+y8Uk2OjqOE+hbvedDqJQp/+rt7Pz71e3lZQJSuNASLpnIMdcNtcij4a+3477I/j3cDdpLFM+nXIMyQmYw3eq9qUcZV+Twu8mHoiju+yxVw87PSz15pbi+OTufz3c0PXKXjotiwhmd1PzHDaPfErEv4A==')).decode())\nRC 0\ncodec_type=video\nwidth=720\nheight=1280\nr_frame_rate=25/1\nnb_frames=725\ncodec_type=audio\nr_frame_rate=0/0\nnb_frames=683\nduration=29.118708\nsize=3698744\n=== assets image dims ===\n/root/Assets/farid/farid-character-sheet.jpg (1024, 935)\n/root/Assets/mona/mona-bazino-character-sheet.jpg (1024, 935)\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-171715.log",
+    "duration_ms": 4211,
+    "success": true
+  }
+}
