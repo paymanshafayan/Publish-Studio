@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-cmp-001",
+  "replyTo": "task-20261204-cmp-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T14:06:43.670465+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyVUlFv0zAQfs+vOFl7aCUnTdK0tEWWkDoEEtNUsRWE1ilK43NjWOzo7FDKr59DO+ARXnznu/vO33fnSLedJQ+u33dka3Qu+ri9BQHEGIuUJVCgDUzIWj/Zk5YHjFuUupo4quPrwyb2x6fN5uuXpO2KS9nnyrzbTGzvu967yfFQ5mk+z/K0KLNpscxflXkhldz/F0JN5+nsHxGzebEs52qaLRYD4jVIGwFg3VhgQgi4UhAMCzGlgug9QvwdkCiIjV1jjyUaTxodBPlt5YXsqfLaGu70T1w5T1i1orYS69KfOuRHLX3DG9SHxnMqFVUtlgGC3OzPN8dfekBsFUhUVf/khTmKDNiVYpG0BqNh4iEFzjUjV5PuPAevWwwqRbZIx6vAGIDCcv5sK6HejB5YgDDOYs04sfVqt3VIbtdVp7YyuyQkd1qWKPPZLFsOdTYcd0Fj7d9b5z/gad1g/U2bgzD2Jb+2xmDt7y8E8jTEhtG/yZZFspwmxSLJ8hnjcKb6GBwvtRF/cbt+++l2e3PDoa463xOW532Je+oxSMMfv93LIxc7/iW0I238iJLQNsQeVkWapo/jaJhO+KLj6BnM1+QG')).decode())\n=== /root/bridge-media/src-DgP-twlPPjY.mp4 ===\ncodec_type=video\nwidth=720\nheight=1280\nr_frame_rate=25/1\nduration=29.000000\nnb_frames=725\ncodec_type=audio\nr_frame_rate=0/0\nduration=29.118708\nnb_frames=683\nduration=29.118708\nsize=3698744\n=== /root/WanGP/outputs/wg_20261204_134927_24dfdb.mp4 ===\ncodec_type=video\nwidth=768\nheight=1152\nr_frame_rate=24/1\nduration=5.041667\nnb_frames=121\ncodec_type=audio\nr_frame_rate=0/0\nduration=5.041000\nnb_frames=238\nduration=5.041667\nsize=10787059\n=== /root/WanGP/outputs/wg_20261204_134927_2f3605.mp4 ===\ncodec_type=video\nwidth=1024\nheight=896\nr_frame_rate=24/1\nduration=5.041667\nnb_frames=121\ncodec_type=audio\nr_frame_rate=0/0\nduration=5.041000\nnb_frames=238\nduration=5.041667\nsize=10378833\n=== /root/WanGP/outputs/wg_20261204_135649_6f3188.mp4 ===\ncodec_type=video\nwidth=704\nheight=1280\nr_frame_rate=24/1\nduration=5.041667\nnb_frames=121\ncodec_type=audio\nr_frame_rate=0/0\nduration=5.041000\nnb_frames=238\nduration=5.041667\nsize=9253891\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-173643.log",
+    "duration_ms": 4379,
+    "success": true
+  }
+}
