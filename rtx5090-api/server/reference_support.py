@@ -241,7 +241,10 @@ def apply(settings: Dict[str, Any], plan: Dict[str, Any], mode: str) -> Dict[str
         settings.pop("image_prompt_type", None)
         settings["image_refs"] = images
         settings["video_prompt_type"] = plan.get("image_ref_mode") or "I"
-        settings["image_prompt_type"] = "TE"
+        # "T" = text-driven clip (no start frame). The "E" in WanGP's "TE"
+        # is the end-image checkbox, and MSR has no end frame: sending "TE"
+        # fails at generation with "You must provide an End Image".
+        settings["image_prompt_type"] = "T"
         settings["remove_background_images_ref"] = 1
         return settings
 

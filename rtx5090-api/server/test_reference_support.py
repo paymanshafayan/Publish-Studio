@@ -66,6 +66,7 @@ plan4b = refs.validate("ltx-2.5", "i2v", ["bg.jpg", "2.jpg", "3.jpg"], [], backg
 s4b = refs.apply({}, plan4b, "i2v")
 check("MSR honours background_first -> KI", s4b.get("video_prompt_type") == "KI", s4b.get("video_prompt_type"))
 check("MSR clears start frame", "image_start" not in s4, s4)
+check("MSR keeps image prompt type T", s4.get("image_prompt_type") == "T", s4.get("image_prompt_type"))
 
 expect_error("ltx-2.5 refuses a reference video",
              lambda: refs.validate("ltx-2.5", "i2v", ["1.jpg"], ["v.mp4"]))
