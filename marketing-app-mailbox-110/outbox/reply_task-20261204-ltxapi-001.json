@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-ltxapi-001",
+  "replyTo": "task-20261204-ltxapi-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:26:05.333288+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJylVWFv4kYQ/e5fMVoRGbfY2ATuLqRWm0tyTXpJLgpQXUUQcuwBNjG72901B1V+fMd2IOjU3JcKCXbnzcy+NzO7OHyppLZgigelZYrGOHejG4hBM8ack9vL6efzv+JGc65RgS9vwW3++ku8tXvBTy60tZS2re26Fx6FfqJ4O6CvKYoVPIPV4GfgMtdzLq9/j90xq91PjEFr2hpnpq14GgWPas5a/w12fgQe/gjsVuDEdW5IQpZYhJ8PLg6uDwae82U0JFta6Bx88wS+v0zWvuVLhHch+BfAvvqk0v+Mmz40XvQy8L/C7ZfBEBbWKtNvt6PO+yCkT9T+loi5ooNFhhruHfA/AVvKDGPeWbHdLo9zu/Y7Qa82aTQyLyyXIn4fdtdR50NYAyueoZzmKOZ2EUediG1TUpOWysYXMs8AV6g3IAWCnIFdIMxkoamTSuUcM6AiIPGhngKuk9TmG0gMzPkKRQAnYLiY5wipFJaLQhYGTC6/gSrMwueC8iUWnhCVgSTP69QrbvgDxVQwnapLrdvzgh1HvkzmOFWJXZi4QV1nnoPpQgIbjD5eXw6hQbVnzh+XZ9QAtbELKQ7BT8u4ahQfjRQtszHHSnNhm+U2yGWSmSYZg0TPV+No4o3dR/kw5Zk78RiwKqXnzKQGXtJrNA3+DRF0Q+8YMukAiSMtEIW0HLzV+U7v7c6/1XFiYdoNEuOVmf+PomCOtukam9jCuF6lalCKAqirpyT1ocGJ1ICRkc9gXLowuqwspanI0WLGYALPz3vILOF5ZT4ueyYocJuvzE43dJ+v8x1hJ4t3ZCuuxmZceE6tw/10eXNyBTXj2G1l3ynYuqk8Ea/wbiynpX3PTRb21Ys2qrDVELleyzX8H9w7gXbTh41FU2KYJ8pg9gq/GKYGabizfSaoNbkZq5tbV62lJodxvxuGE89hVX0eNCZPtJpxJ6Pr5ZRPYYYzMGbRNKnmyragHJiS8bsw9PpVlKZyvz6jgS5Ec8wohB4nn7OWZqf9+5FBbe5Vslkm4j4g8J5nU8w6vV50VPpJ+hpYzVN7IY2lETxdYPpENzUWcoufSiEwtcMXAp2QbOXj91t01A2ODoPuhyDq9FgLaqoTWpRdi/e4nZ3/eTO6umpBmihbaJzW5Y6HukCShuvd8uWQl1+vEloXk92d0hk60EgZREqPG121GtLlnJD7uN8Lq7KWUTSvlZ1K3t+mGAzPzu/uqjQ1Mvapnn2KKEtNf0Se8y+gwBN7')).decode())\nRC 0\nSUBMIT {\"job_id\":\"wg_20261204_132525_cd9eeb\",\"status\":\"queued\",\"queue_size\":1,\"image_path\":null,\"image_paths\":[\"/root/Assets/refs/pic1.jpg\",\"/root/Assets/refs/pic2.jpg\",\"/root/Assets/refs/pic3.jpg\",\"/root/Assets/refs/pic4.jpg\"],\"video_path\":null,\"video_paths\":[],\"events_url\":\"/wangp/events/wg_20261204_132525_cd9eeb\",\"status_url\":\"/wangp/jobs/wg_20261204_132525_cd9eeb\"}\npoll 1: running\npoll 2: running\npoll 3: running\npoll 4: completed\nFINAL status= completed\nplan= {'variant': 'msr-multi', 'checkpoint': 'ltx2_25_22B_msr', 'images': 4, 'videos': 0, 'image_ref_mode': 'I'}\nout= /root/WanGP/outputs/wg_20261204_132525_cd9eeb.mp4 size= 9748042 elapsed= 38.87\nerr= None\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-165605.log",
+    "duration_ms": 44157,
+    "success": true
+  }
+}
