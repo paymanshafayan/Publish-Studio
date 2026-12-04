@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-inet-001",
+  "replyTo": "task-20261204-inet-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:44:48.301408+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxdU1tv2jAUfudXHOVhAonEISVTAGUX0WqbVlWIwqYJqso4B+ItsS3bgSLtx88hoYPmITk657uci9LhpZLagqk2SkuGxnTmywdIQXue10GWS/DSNIWj9bNCgdJoUNiP4HLeBIiW0pKfVHyZkT2KPdlwQVqo7+9RGy4FRB/eDeAv5Egz8KMJHHLO8rNiXbzw4cJYutO0BI2U5XTDC26PrR2rdAG++ea0S/riW14iRDHk1iozJuRwOASv/IDJkihyu5v59lDMZr9/ketG4gtXagxaA1uqeUZKKWhrWBjwC9qO+fkEIg3oOldT3shH4YU+K6TADDaOuUM3o6rs21VeWWlU0m/QTTygCUajm5hSliWbJAvphiU4fE8akH+SNFctdOoDZrgFY/KuYZor24d6ZbKy6SAJe+MOuEe7W/8/fqAr0V15juL1PZ97fe1Nx+ulcZdcK3osqVgHrrjm2TNmURwPRjVOutej1ZzZr9LY73ic5sj+cLFLhTzXp1IIZHbRNhCFLlfP+mkwGgajm2CYBIMo9vrQtPrkAptxkV70dnv342F5f98HRpWtND47ITd2utAVutHw5TVsTdpv7zSo0lzYrjefOg8daHQKgskMe5O2pAPn6OCr8TAMw6eGxbdwyqPW47PE4+L2bj4/yTSVle8YY8eoV+1+n17nH27qEdg=')).decode())\nRC 0\n=== yt-dlp present? ===\n2026.11.23\n/usr/local/bin/yt-dlp\n=== instagram reachability ===\nHTTP/2 200 \nvary: Accept-Encoding\nset-cookie: csrftoken=nl6l0NV6g9CY7LkcAzaS5m; expires=Sat, 08-Jan-2028 13:44:48 GMT; Max-Age=34560000; path=/; domain=.instagram.com; secure\naccept-ch-lifetime: 4838400\naccept-ch: viewport-width,dpr,Sec-CH-Prefers-Color-Scheme,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Model\n=== assets farid/mona ===\n/root/Assets/farid/:\ntotal 1180\ndrwxr-xr-x  2 root root   4096 Nov 29 09:28 .\ndrwxr-xr-x 11 root root   4096 Dec  4 13:02 ..\n-rw-r--r--  1 root root   4355 Nov 29 09:28 CHARACTER_PROMPT.md\n-rw-r--r--  1 root root   2633 Nov 29 09:28 character_spec.json\n-rw-r--r--  1 root root 393817 Nov 29 09:28 farid-character-sheet.jpg\n-rw-r--r--  1 root root 183736 Nov 29 09:28 voice_ref_en.mp3\n-rw-r--r--  1 root root 354890 Nov 29 09:28 voice_ref_fa.mp3\n-rw-r--r--  1 root root 248937 Nov 29 09:28 voice_ref_tr.mp3\n\n/root/Assets/mona/:\ntotal 4532\ndrwxr-xr-x  2 root root    4096 Nov 29 09:28 .\ndrwxr-xr-x 11 root root    4096 Dec  4 13:02 ..\n-rw-r--r--  1 root root    4635 Nov 29 09:28 CHARACTER_PROMPT.md\n-rw-r--r--  1 root root    3133 Nov 29 09:28 character_spec.json\n-rw-r--r--  1 root root  514752 Nov 29 09:28 mona-bazino-character-sheet.jpg\n-rw-r--r--  1 root root 1735881 Nov 29 09:28 mona-faceref-closeup-01-NEEDS-FIX.png\n-rw-r--r--  1 root root  160364 Nov 29 09:28 voice_ref_en.mp3\n=== cloned bridge input present? ===\ntotal 4232\ndrwxr-xr-x  2 root root    4096 Dec  3 09:48 .\ndrwxr-xr-x 25 root root    4096 Dec  4 12:38 ..\n-rw-r--r--  1 root root  146094 Dec  3 08:55 ig-dgx-fix-clips.enc\n-rw-r--r--  1 root root  125860 Dec  3 08:55 ig-dgx-repair.enc\n-rw-r--r--  1 root root  296143 Dec  3 08:55 ig-dgx-sync-phrases.enc\n-rw-r--r--  1 root root  320797 Dec  3 08:55 ig-dgx-voice.enc\n-rw-r--r--  1 root root 1903324 Nov 30 09:17 mona-phone-reference-e84d42e4.png\n-rw-r--r--  1 root root 1409913 Dec  3 09:02 mona-triptych-ref-e84d42e4-20261203.png\n-rw-r--r--  1 root root       0 Dec  3 09:25 ref-DgP-twlPPjY.mp4\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-171448.log",
+    "duration_ms": 4712,
+    "success": true
+  }
+}
