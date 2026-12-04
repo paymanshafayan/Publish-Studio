@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-inspect-001",
+  "replyTo": "task-20261204-inspect-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T12:41:27.487092+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eNp9VG1vm0gQ/u5fgfjUqo6FwdyZSpbOrBO8NvElfgG8TVWxLMEbXsWbvdH9+A5p7Gt91fEBzewMzzw7zww8LfKylqqGFmUehFXVo3+MpIkko9R58a1xhF8U42FjmjY3rSB1EidNYuKOI2IlAs+6GF7S+X1ku6cDRoagqqHYChHEdVzfXSdUjKP7l1FLLEe1VX1IrWP0jMycuHcxRopYPRbJXj20GGHjYatEj3wU7T2z8LRVEmQkCbgpqOYoxMMRUxPhu3p2rku0RRKgaU35lMP5C507MXGM9/xF8DxnB5qyo6fdDYnnJN78BLwAM3Waveo8B5pzDCxDMIQjW1u0VHts19kiIQ4pgG9rq3dH3zFeAUuF+k0wj//vLqf76dVdxCjqvqGuETP3lARi2p1zlJ5eMRpW+820DVKjZcj4ubftkuvHcDMVD9yIibdvaeZU9Ap7jaBP2QJ4sgRbq4qq+jV+fNGj65M1rs/5Z3/J/6PNkrirnIopBxwD3+4aPL/o8MrcReyDDr4LtdVTS9Nd9JYXFSnVcESQWYAW5zsJ4pmt7S5As3VGNu/+Jm//FmZMhXm+T21vpjFB+E9sdbwx2KDJPBrez+Kj7YIGm4sGLeZXfZlVMItGQ67maA1zxFy9YOi9J9lKDzSYR3elUGS+7L3HiHRae+9av9W5wkbmGFsMeE8je7eLcOyMoD9bZt0Bv5NHtUXZzeMadoF0uNpCf751GpYm0He9Jq6uQG9+5QUzAefqr1r9bm+MhGbk1RbXc5BP5F4cCljSUkafn3ZVWFZPhS9SP3saVNXhibNvIVN1fWjIvSBl3TaHwSGXZOmT1G33J7D+kahfheDcsB/2Qe6VkPnvj2BQNtmHLzIAyn35hst9qAlGDt6mLnlQz/OqXoYCHcIg5lk0ybrQWxzlWRYG9ZanYd7Uk6Eu93vSbx65zPP6r6ExGhjaYDQeDFXIlIDyV3j7Rd2U4TcAKABjWzZhX6rD08U8g6tKX6pqxrPJT9xnt85qZ9sfe0XJs/qDvEYAXA7KEDCzIGfhOVIO4FvAuWRutrPb9fotGyJhWX650RXl89ePve8ClbNp')).decode())\nRC 2\n=== A. FreeVideo dir ===\n=== B. api_server router wiring ===\n=== C. py modules ===\n=== D. bridge clones ===\n/root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/\n=== E. server subdir in clone ===\n-- /root/repo-bridge/repo-1a8e2935aacd8b8d0abc8e46/\napi_server.py\nfreevideo-api.service\nreference_support.py\nrepo-bridge.service\nrepo_bridge.py\ntest_reference_support.py\nwangp_queue.py\n=== F. unit ===\nWorkingDirectory=/root/rtx5090-api\nEnvironmentFile=/root/rtx5090-api/.api_env\nEnvironment=PYTHONPATH=/root/rtx5090-api\nExecStart=/root/WanGP/venv/bin/uvicorn api_server:app --host 0.0.0.0 --port 443 --ssl-keyfile /root/rtx5090-api/ssl/freevideo.key --ssl-certfile /root/rtx5090-api/ssl/freevideo.crt --timeout-keep-alive 900\n=== G. envs ===\n\nSTDERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-161127.log",
+    "duration_ms": 10088,
+    "success": true
+  }
+}
