@@ -118,3 +118,102 @@ python rtx5090-api\fast_render.py --mode i2v --model ltx-2.5 --image "C:\img.jpg
   ```bash
   systemctl status wangp.service freevideo-api.service cloudflared-tunnel.service cloudflared-wangp-web.service cloudflared-wangp-mcp.service
   ```
+
+---
+
+## ۶. چند تصویر مرجع و ویدیوی مرجع (`--images` / `--videos`)
+
+از ۲۰۲۶-۱۲-۰۴ صف سرور تا **۴ تصویر مرجع** و **۳ ویدیوی مرجع** می‌پذیرد. تصمیم‌گیری دربارهٔ اینکه کدام چک‌پوینت استفاده شود، فقط در [`reference_support.py`](../rtx5090-api/server/reference_support.py) انجام می‌شود.
+
+```powershell
+# ۴ تصویر مرجع — به‌طور خودکار چک‌پوینت MSR انتخاب می‌شود:
+python rtx5090-api\fast_render.py --mode i2v --model ltx-2.5 `
+  --images "C:\img\a.jpg" --images "C:\img\b.jpg" --images "C:\img\c.jpg" --images "C:\img\d.jpg" `
+  --length 121 --resolution 704x1280 --prompt "..."
+
+# تصویر + ویدیو با هم (فقط minimax-h3):
+python rtx5090-api\fast_render.py --mode i2v --model minimax-h3 `
+  --images "C:\img\a.jpg" --images "C:\img\b.jpg" --videos "C:\video\motion.mp4" `
+  --length 97 --prompt "..."
+```
+
+| مدل | تصویر | ویدیو | هر دو با هم |
+|---|---|---|---|
+| `ltx-2.5` تک‌تصویر | ۱ | ✗ | ✗ |
+| `ltx-2.5` چندتصویر (خودکار `ltx2_25_22B_msr`) | ۴ | ✗ | ✗ |
+| `minimax-h3` (`minimax_h3_ref2va_pruned`) | ۴ (سقف مدل ۹) | ۳ | ✅ |
+
+ترکیب ناممکن با **۴۰۰ در لحظهٔ ارسال** رد می‌شود، نه با افتادن بی‌صدا روی یک مرجع. متن کامل: [`RTX5090_MULTI_REFERENCE_GUIDE.md`](RTX5090_MULTI_REFERENCE_GUIDE.md).
+
+### دو نکتهٔ ظریف که فقط در تست زنده لو رفت
+
+1. **`image_prompt_type` برای MSR باید `T` باشد، نه `TE`.** WanGP حرف `E` را «فریم پایانی» می‌خواند و با `You must provide an End Image` جاب را رد می‌کند؛ MSR فریم پایانی ندارد.
+2. **در MSR، `KI` یعنی «تصویر ۱ بک‌گراند است»** و `I` یعنی «همهٔ تصاویر سوژه‌اند». پیش‌فرض `I` است؛ اگر عمداً اولین تصویر بک‌گراند است، فیلد `background_first=true` را به `/wangp/render` بدهید.
+
+### درهم‌آمیزی حروف ویدیوی مرجع در H3
+
+`V-U` = یک، `V+-U` = دو، `V+*-U` = سه ویدیوی مرجع. لازم نیست حرف `I`/`KI` را خودتان به رشته اضافه کنید: `shared/api.py` در WanGP وقتی `image_refs` وجود دارد، حالت مرجع تصویر را خودش استنتاج و به `video_prompt_type` اضافه می‌کند.
+
+---
+
+## ۷. استقرار تغییرات روی سرور (روال تأییدشده)
+
+مسیر زنده روی سرور **`/root/rtx5090-api/`** است (نه `/root/FreeVideo/`). فایل زندهٔ `api_server.py` از قبل خط‌های زیر را دارد و نیازی به دست‌زدن به آن نیست:
+
+```python
+from wangp_queue import router as wangp_router
+app.include_router(wangp_router)
+```
+
+روال استاندارد (از مسیر ژینوس `os.run` یا SSH):
+
+```bash
+CL=/root/repo-bridge/repo-<branch-hash>      # hash = ۲۴ نویسهٔ اول SHA-256 نام برنچ
+DST=/root/rtx5090-api
+git -C $CL fetch --all -q && git -C $CL reset --hard origin/<branch> -q
+md5sum $CL/rtx5090-api/server/wangp_queue.py $CL/rtx5090-api/server/reference_support.py
+cp $DST/wangp_queue.py $DST/wangp_queue.py.bak-$(date +%Y%m%d-%H%M)      # بکاپ
+cp $CL/rtx5090-api/server/wangp_queue.py $CL/rtx5090-api/server/reference_support.py $DST/
+/root/WanGP/venv/bin/python -m py_compile $DST/wangp_queue.py $DST/reference_support.py
+systemctl restart freevideo-api && sleep 6 && systemctl is-active freevideo-api
+curl -sk -H "X-API-Key: $API_KEY" https://127.0.0.1/wangp/capabilities
+```
+
+قواعد عملی:
+
+- **همیشه md5 مبدأ و مقصد را تطبیق دهید**؛ `cp` موفق به‌تنهایی یعنی نصب نسخهٔ جدید.
+- **همیشه بکاپ بگیرید**؛ `freevideo-api` در بوت مستقیماً از `/root/rtx5090-api/` می‌خواند.
+- تغییر فایل در گیت به‌تنهایی سرویس زنده را عوض نمی‌کند؛ نصب + ری‌استارت لازم است.
+- برای تأیید، `GET /wangp/capabilities` بدون کلید `401` و با کلید `200` می‌دهد.
+
+### عیب‌یابی «Output MP4 not found after job completion»
+
+اگر جاب در کمتر از یک ثانیه `failed` شد، تنظیمات پیش از رندر رد شده‌اند. پیام واقعی را با `wangp_validate` یا `wangp_generate` مستقیم روی MCP بگیرید:
+
+```bash
+curl -s -X POST http://127.0.0.1:7866/mcp -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"wangp_generate","arguments":{"settings":{...},"wait":true,"timeout_s":300}}}'
+```
+
+`wangp_validate` فقط «معتبر بودن ساختاری» را می‌گوید؛ خطاهای زمان اجرا (مثل `You must provide an End Image`) را نمی‌گیرد.
+
+---
+
+## ۸. زمان‌های اندازه‌گیری‌شده (تست زندهٔ ۲۰۲۶-۱۲-۰۴)
+
+| کار | چک‌پوینت | فریم/ابعاد | زمان رندر | حجم |
+|---|---|---|---|---|
+| `minimax-h3` — ۴ تصویر + ۱ ویدئو | `minimax_h3_ref2va_pruned` | ۹۷ / ۷۰۴×۱۲۸۰ | ۳۷۱ث | ۱۰.۲ MB |
+| `minimax-h3` — آپلود ۲ تصویر + ۱ ویدئو | `minimax_h3_ref2va_pruned` | ۹۷ / ۷۰۴×۱۲۸۰ | ۳۵۱ث | ۱۰.۷ MB |
+| `ltx-2.5` — ۴ تصویر (MSR) | `ltx2_25_22B_msr` | ۱۲۱ / ۷۰۴×۱۲۸۰ | ۳۹ث | ۹.۷ MB |
+
+این اعداد ضمانت سرعت دفعات بعد نیستند. اولین جاب MSR ممکن است LoRA و slot embedding های MSR را از HuggingFace دانلود کند (≈۱.۳ GB + ۸۴ KB) و کندتر باشد.
+
+---
+
+## ۹. دسترسی و شبکه (وضعیت ۲۰۲۶-۱۲-۰۴)
+
+- آدرس تونل‌های trycloudflare با هر ری‌استارت عوض می‌شوند؛ آدرس زنده را از `status` پل یا از سرویس `cloudflared-*` بگیرید.
+- در جریان کار ۲۰۲۶-۱۲-۰۴، **پورت ۲۲ سرور برای سندباکس آرنا بسته شد**؛ همهٔ دستورها از مسیر ژینوس (`os.run` → SSH از ویندوز مالک) اجرا شدند. اگر SSH مستقیم از سندباکس جواب نداد، مسیر ژینوس را امتحان کنید و موفقیت را حدس نزنید.
+- فضای دیسک سرور در آن تاریخ **۹۶٪ پر (≈۵.۸ GB آزاد)** بود؛ پیش از دانلود وزن‌های جدید (مثلاً MSR) این را در نظر بگیرید.
