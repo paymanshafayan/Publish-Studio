@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-frames-001",
+  "replyTo": "task-20261204-frames-001",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:02:48.172601+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxtU9tu2kAQfd+vGFlIsVu82MYgILLUikRtVFRFhLQPECHHHjvb4N3N7pKWfn3H4KSV0oe9zeXMmTM2E41WxoHd32ujCrSWFU0JGRjP81jzWAoDoYaBUcoNPlqLzg4MVpaJLGKVMuBASIj4CGJaCa0hH51DqRiAyHq+L97HQUCPqmo01hAeINypeofPuAM0hhBCa6HnIBRdle+5/HQ9UHun91TsZ71NomQcJ1G6jaZJOhxvq7TIxwlvdAphZfIG7ewZYgif6Bi+pTrQougJ/kPXrFQS2c4Shfw/cUwf3IOSQwgL8FhlVAPXVwvoFLpq8hpZ96h36v7YftW2b8mEpd8aebv5Z2/B37UEzoJgRlqQNE12xONKo/Sr4By0EdL5VZ9c3IrfGDCPtSMosQJrH3xbGKFdH5xokLTJ4knUYRma1t/xcbOX/tqjFK/vhcLrG28+29xaNHaj80OTyw0n50aUWyyT0SietnGKthtnROE+K+u+4GH+gMWjkHUm1Yt/rqTEwq06AklEtrbND/E05dMhTyc8TkZeH05U7+jiSiGzf7hdXH77ertY9KHItdsb3J6mnK3MHqk1/PV67Yp0Z3Bs9CSRt5xTDcMNEoIsVImv6hlOFSl8PUujKLo7ZYkKjnb62GYvEDeri8vl8ghz8qzDSRTNKKOVmn6AgP0BLS/7nw==')).decode())\nRC 1\ntotal 288\ndrwxr-xr-x  2 root root  4096 Dec  4 13:02 .\ndrwxr-xr-x 11 root root  4096 Dec  4 13:02 ..\n-rw-r--r--  1 root root 64975 Dec  4 13:02 pic1.jpg\n-rw-r--r--  1 root root 66672 Dec  4 13:02 pic2.jpg\n-rw-r--r--  1 root root 73380 Dec  4 13:02 pic3.jpg\n-rw-r--r--  1 root root 76263 Dec  4 13:02 pic4.jpg\n\nSTDERR Traceback (most recent call last):\n  File \"<string>\", line 2, in <module>\nModuleNotFoundError: No module named 'PIL'\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-163248.log",
+    "duration_ms": 5400,
+    "success": true
+  }
+}
