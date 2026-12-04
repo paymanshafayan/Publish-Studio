@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-poll-004",
+  "replyTo": "task-20261204-poll-004",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:03:35.632958+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxtVGtv2zoM/e5fQQgDHA+W7ThJt2TzvRu64m7YMBRd90IzGKqtOmptSZeS22bYjx+duGs+zAb04CEPRerYgeqsQQ+uv7RoKulcUHU1FICMseD16bvy/cn34smkQWmBm1MIJ/++LB7sUfI0hBSN8Sn6+0W2zLiwKk1oKKW+hV/gEXgN4ZqFUVD12AJ3N8B5J+65V52EWQb8LbBvnCj5e7ldwZORnMHGe+tWaTrNnyUZvdP0TujGptfm0qV3TZln+dE0z+blNF8sZ/PyWVbn8xkltVu/MXoGvAIWjAVeO6Njt3VBXQzLpDWintA+cb5WOgosKu0nofPC964I4zpp5J99GMWhbIV1sn6ERkPpZGV0vfMxvX/EaWN7X1rhNwPm1E95wEu78nLr5Z4bkSDncfLAjWgwjKKL1SzLfkQBC2S1McCKooDG9kAzewH6VtVKcNcpaun/vcQtJ7DoZGdwm/R0uLj3qlU/hVdU8hDI+ZXBTviicrexNhspaokH5LsOQ2sa8EK1Y55r06MWbeXp+vrRhWs4IjZtuBWNxOGqhwB+dEDWOYQ7qZqNdyNT64C3YpTMV6H/O01bg8Klrb/PU8j/SWt5m+q+bYlwrzkFraIG/zW2urHepQeurjU+GJRbyytwbjNxFSrrYxjENtzOdJFFqwDoQRL5o+oT7PXkglEIixlXLEZ2vFp/dhLd2optJ/Q6IXCt6lLW+WIxXQ5+hoZPHlXl3xrnSb7HG1ndKN0U2jzgx0ZrWfnz8QB5RrahhFfT5TxZzpL584T0y2LYH/UHLQZFFgdne3Py5ePnDx9iqIT1PcpyL63iHHtJpcn7P8sxyThHu0L3ymZnx5QDE5TEoCtTy+jFCOHwDZD7xWqR7dQ2RKkr2NlJiasHik/nb07OznY0e+SCU8SKIoZW038jCn4DrhhgAg==')).decode())\nRC 1\nstatus= running elapsed= None out= None size= None err= None\n=== gpu ===\n23920 MiB, 100 %\n=== wangp log tail ===\nDec 04 13:02:29 vmi-piyL96a0YY934N8w python[1523]: [208B blob data]\nDec 04 13:02:29 vmi-piyL96a0YY934N8w python[1523]: WARNING:wangp.mcp.timing:request=b86aac4d5388 method=POST arrived_at=1796389324.528 response_start_ms=25002.94485099994 total_ms=25003.3\nDec 04 13:02:54 vmi-piyL96a0YY934N8w python[1523]: [210B blob data]\nDec 04 13:02:54 vmi-piyL96a0YY934N8w python[1523]: WARNING:wangp.mcp.timing:request=781a14ffaff9 method=POST arrived_at=1796389349.532 response_start_ms=25002.930698 total_ms=25003.2\nDec 04 13:03:19 vmi-piyL96a0YY934N8w python[1523]: [212B blob data]\nDec 04 13:03:19 vmi-piyL96a0YY934N8w python[1523]: WARNING:wangp.mcp.timing:request=8155cff3c84d method=POST arrived_at=1796389374.536 response_start_ms=25002.84666899984 total_ms=25003.2\n=== msr weights ===\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-163335.log",
+    "duration_ms": 3851,
+    "success": true
+  }
+}
