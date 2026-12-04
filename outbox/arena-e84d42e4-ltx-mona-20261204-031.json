@@ -1,8 +1,12 @@
 {
   "job_id": "arena-e84d42e4-ltx-mona-20261204-031",
-  "updated_at": "2026-12-04T13:49:27+0000",
-  "status": "queued",
+  "updated_at": "2026-12-04T13:50:41+0000",
+  "status": "completed",
   "render_job_id": "wg_20261204_134927_24dfdb",
-  "queue_size": 1,
-  "ack_seconds": 0.64
+  "render_seconds": 14.32,
+  "size_bytes": 10787059,
+  "sha256": "0d530b7e58f5ed6676a249bf1b749a07c065e0a5df8e9e00096dd5315ded5037",
+  "total_seconds": 75.37,
+  "release_url": "https://github.com/paymanshafayan/Publish-Studio/releases/tag/job-arena-e84d42e4-ltx-mona-20261204-031",
+  "download_url": "https://github.com/paymanshafayan/Publish-Studio/releases/download/job-arena-e84d42e4-ltx-mona-20261204-031/arena-e84d42e4-ltx-mona-20261204-031.mp4"
 }
