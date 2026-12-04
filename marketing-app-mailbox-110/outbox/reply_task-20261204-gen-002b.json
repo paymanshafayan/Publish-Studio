@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261204-gen-002b",
+  "replyTo": "task-20261204-gen-002b",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-04T13:20:57.598030+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJx9VWtvm0gU/Z5fYflD1UqpyyOkpaus1mADY2MnxglgmmplZgiMPTzKwzZof/zewUnbbKu1hGzPXO6ce865dy5oWuRlPaiasChzHFXVxXy6GdwMyqH++fGhisrqsdi26TZ7HFVV8kjJ3xGRFEVUhxc4JRA4jHCSD/SU1dhUW6Jr37CkNrauiTg9VVsPNTh1T8RzO6IfY2KyOljl88B0U2SKO6wnQiipFcQnkK+Db2HriSyUXeHu/uG40PfXOh3HSNeOG59VoWTs0USIt9nyEFJlTzzxiNvkI0qLLpSUFpsLektRa+/G1NZnRaCj68X6SEPPFbamuke7nBJTPYTW4rCRjCrUUXXO//xkHIdR4xZdR+2s2QAWtCueMc44RhFyNcSCc1KjDeSl+rTeN4Gn7ELJYXN9P+/zWDOG12MVWW4bmqdiQ5U28A0x8JeCzWDPdxmWVzlKE4FY42u7/XRa7HCz0K+O9m56vexiaUnVeiPzOrT9xneSO19LIu902HirV5i3ppsAny3uxI9oD7xkDguzVe1a7Bis0TVKjSPmGCQDuAVtJM7VFedH20hLhq0VcAa1WRrotUxAI+BWfdFRCPxEsCVXghoFG/CDnkm4nqnzVd6fTyQmbH+rt8LXDth0m3nPx7P+niqSifhd5/kaOG+19jbOf+hgOVdE5/z1+ZJAjws7ddhGUvfBOi6ePZGGMopDkzXBWitCqgmRtWqwDHX4DmBRGG7j4lVek4HvTkWYPkCck+DM6c74YxqYhrC5h1j64rmfHsBPuJb02d8p18Hp5n0uN1zuCvLCB+AViD9rkNnz3ISmmgTWIidWIkDMHLe8rgp8MjviVK3P/I/p2lSrQNcYSd02WmsHwBiH0gY4SxgygwPxUYxlt9cy8Fb8nDTwZyxMQcNWY5Fp7Ih5UpBpdMgkBeRpbKppyFoCRlIBR+BRBXhXROC9g/UqlHGMLbfb6iLwB54YQw0ZaAV+J75TcJ9wbMtuLESTaXs7GZ9jUtDQ0kRiqOnWOwEGo+69dq6JBi7UJc+e3HN/UZKyPej+FIIXAtnJoQ/jxT06nXOxeuMR5sszFmS8f7UQUbWFnhNsweiw5Aq4VdvACzpb1opNN222mZYheqS2PDuE8uqw8pdd4Duw3+cAz7HdgirfsInB5+gAmA5EVzUsL0FH2AfuIOdx6y06Oy2OQYuq/z9zdT6TCa/qwRac72uCLzsKNh/OOq7PNYO/k0ByfxvzwgvgqEM5YL40SzZSnQFOMUydp+d3u54TCrxOpn18mLm1L4HfwSN85gDPHTHBEy2Pic8xHvSId3oiL/2vzypixa3fIRGedsW4Ngh0LFQ9Wx35PO37cq30PclnGKbg0X4+x5RIBmimPQGeBvwG8+GBz6SPKONcOtxbHdcTt0fwDkm2Pvez9oAzl9k6cPXS84baxy0n6Pj0ahYIAviq0DOtBW8Kc31m3E+N1YPgTkHj+MzJKv8PxppMxtVivYf3ljteA6ZKFvgwU7l/ZbciwHEkCzA3CCNQB/R7S7wl700WTL/PSWpbNcyyAnzLGqInz/3tiKBZN7eWO6gVauxj1cWahbc7JC4mGu/3m8E/g3BbRddXg/dk8OfgQ50WH+Iok0ZFO3jzZlC0dZJn8qv14UUJ1+aPC3dUNtnbL0O4XYeXw/d0eAkXMPzI4d+6Limurbyq51GrJxHe0yy+yfhWv6/nWRbh+p6mUd7UN5ICa2We13+J6tVIlUdXn0YiXxzAtfX18mLw66eqCX/zJzR36G56ydejsvx1vY5O9c192UTw8/lUVRDeXRQlzeq3Q0eHw8pRGdVNmeGcRO/+GJy3ytH5qC+frwRB+Pp9fbi+n0wdp3/tfOiX9yJEfP767uJf0ZbkWw==')).decode())\nRC 0\nELAPSED 160.3\n{\n \"job_id\": \"cc57b72a6fc64c908bfd1143a3bc79c7\",\n \"workspace_id\": \"4eecb8847ed943eb83605f3bc2b96059\",\n \"agent_context\": \"6ac673013de746f79a146fbfe869c4c3\",\n \"done\": true,\n \"result\": {\n  \"success\": true,\n  \"cancelled\": false,\n  \"errors\": [],\n  \"total_tasks\": 1,\n  \"successful_tasks\": 1,\n  \"failed_tasks\": 0,\n  \"artifacts\": [],\n  \"gallery_items\": [\n   {\n    \"media_id\": \"visual:6e679430a13c\",\n    \"media_type\": \"video\",\n    \"description\": \"Hold every one of the four supplied references exactly as given. A single continuous slow push-in.\",\n    \"role\": \"final\",\n    \"task_id\": \"api_804fa27fe579430d_1\",\n    \"resolution\": \"704x1280\",\n    \"frame_count\": 121,\n    \"fps\": 24,\n    \"duration_seconds\": 5.042,\n    \"path\": \"/root/WanGP/outputs/probe_msr_T.mp4\"\n   }\n  ]\n },\n \"elapsed_seconds\": 160.2,\n \"status\": \"done\"\n}\n\nSTDERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261204-165057.log",
+    "duration_ms": 164007,
+    "success": true
+  }
+}
