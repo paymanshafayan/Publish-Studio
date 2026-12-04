@@ -12,6 +12,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, UploadFile
+
+import reference_support as refs
 from fastapi.responses import StreamingResponse
 
 API_KEY = os.environ.get("FREEVIDEO_API_KEY", "").strip()
@@ -119,6 +121,20 @@ def _build_wangp_settings(job: Dict[str, Any]) -> Dict[str, Any]:
     audio = job.get("audio", True)
     out_name = job["job_id"]
 
+    # Multi-reference path: any job that carries more than one image reference,
+    # or an image together with a reference video, is built by reference_support
+    # so the model limits stay in one place.
+    ref_images = job.get("image_paths") or ([image_path] if image_path else [])
+    ref_videos = job.get("video_paths") or []
+    extra_refs = len(ref_images) > 1 or (ref_images and ref_videos)
+
+    if extra_refs:
+        settings = _build_multi_ref_settings(
+            job, mode, model, prompt, res, ref_images, ref_videos, out_name
+        )
+        if settings is not None:
+            return settings
+
     if model in ("ltx-2.5", "ltx25", "ltx2_25_22b_distilled"):
         settings: Dict[str, Any] = {
             "model_type": "ltx2_25_22B_distilled",
@@ -190,6 +206,68 @@ def _build_wangp_settings(job: Dict[str, Any]) -> Dict[str, Any]:
             raise ValueError(f"Unsupported mode: {mode}")
 
     raise ValueError(f"Unsupported model: {model}. Use 'ltx-2.5' or 'minimax-h3'.")
+
+
+def _build_multi_ref_settings(
+    job: Dict[str, Any],
+    mode: str,
+    model: str,
+    prompt: str,
+    res: str,
+    images: List[str],
+    videos: List[str],
+    out_name: str,
+) -> Optional[Dict[str, Any]]:
+    """Build settings for 2-4 image references and/or image+video references.
+
+    Returns ``None`` when the request turns out to be a plain single-image job
+    that the legacy branches already handle correctly.
+
+    Raises ``HTTPException(400)`` with the precise reason when the selected
+    model cannot express the requested combination — better an explicit error
+    than a silent downgrade to one reference.
+    """
+    alias = {"ltx25": "ltx-2.5", "ltx2_25_22b_distilled": "ltx-2.5",
+             "minimax_h3": "minimax-h3", "h3": "minimax-h3"}
+    canon = alias.get(model, model)
+
+    try:
+        plan = refs.validate(canon, mode, images, videos)
+    except refs.RefError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    if plan["variant"] in ("distilled-single",):
+        return None
+
+    bridge_note = refs.references_prompt_block(plan["images"], plan["videos"])
+    full_prompt = f"{bridge_note}\n\n{prompt}".strip() if bridge_note else prompt
+
+    settings: Dict[str, Any] = {
+        "prompt": full_prompt,
+        "resolution": res,
+        "output_filename": out_name,
+    }
+    if job.get("steps"):
+        settings["num_inference_steps"] = int(job["steps"])
+    if job.get("video_length"):
+        settings["video_length"] = int(job["video_length"])
+    else:
+        settings["video_length"] = 121 if mode == "i2v" else 243
+
+    refs.apply(settings, plan, mode)
+    settings.setdefault("num_inference_steps", int(job.get("steps") or 8))
+
+    if job.get("audio") is False:
+        settings.setdefault("audio_prompt_type", "no_audio")
+
+    # Record how the job was resolved so outbox answers stay auditable.
+    job["reference_plan"] = {
+        "variant": plan["variant"],
+        "checkpoint": plan["checkpoint"],
+        "images": len(plan["images"]),
+        "videos": len(plan["videos"]),
+    }
+    return settings
 
 
 def _worker_loop() -> None:
@@ -308,6 +386,39 @@ def _resolve_media_path(raw: Optional[str]) -> Optional[str]:
     return str(cand)
 
 
+def _canonical_model(model: str) -> str:
+    return {"ltx25": "ltx-2.5", "ltx2_25_22b_distilled": "ltx-2.5",
+            "minimax_h3": "minimax-h3", "h3": "minimax-h3"}.get(model.lower(), model.lower())
+
+
+def _validate_reference_request(
+    model: str, mode: str, images: List[str], videos: List[str]
+) -> None:
+    """Reject impossible reference combinations with a 400 at submit time."""
+    if not images and not videos:
+        return
+    try:
+        refs.validate(_canonical_model(model), mode.lower(), images, videos)
+    except refs.RefError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+def _parse_ref_list(raw: Optional[str]) -> List[str]:
+    """Accept a JSON array or a comma-separated string of reference paths."""
+    if not raw or not str(raw).strip():
+        return []
+    text = str(raw).strip()
+    if text.startswith("["):
+        try:
+            data = json.loads(text)
+        except json.JSONDecodeError as exc:
+            raise HTTPException(status_code=400, detail=f"image_paths/video_paths is not valid JSON: {exc}")
+        if not isinstance(data, list):
+            raise HTTPException(status_code=400, detail="image_paths/video_paths must be a JSON array")
+        return [str(item).strip() for item in data if str(item).strip()]
+    return [part.strip() for part in text.split(",") if part.strip()]
+
+
 def _download_video_url(url: str, dest_mp4: Path) -> str:
     yt_dlp = shutil.which("yt-dlp") or "/root/WanGP/venv/bin/yt-dlp"
     cmd = [
@@ -322,6 +433,23 @@ def _download_video_url(url: str, dest_mp4: Path) -> str:
     if res.returncode != 0 or not dest_mp4.is_file():
         raise RuntimeError(f"yt-dlp failed for {url}: {res.stderr.strip() or res.stdout.strip()}")
     return str(dest_mp4)
+
+
+@router.get("/capabilities", dependencies=[Depends(verify_key)])
+async def get_capabilities():
+    """What each model can accept in terms of reference images and videos."""
+    return {
+        "max_image_refs": refs.MAX_IMAGE_REFS,
+        "max_reference_videos": refs.MAX_REF_VIDEOS,
+        "accepted_job_fields": {
+            "images": "list of up to 4 paths (alias: image_refs)",
+            "image": "single path, legacy",
+            "videos": "list of up to 3 paths (alias: video_guides)",
+            "video": "single path, legacy",
+            "video_url": "Instagram/web URL, downloaded server-side with yt-dlp",
+        },
+        "models": refs.describe(),
+    }
 
 
 @router.get("/assets", dependencies=[Depends(verify_key)])
@@ -351,20 +479,51 @@ async def enqueue_render(
     image_path: Optional[str] = Form(default=None),
     video_path: Optional[str] = Form(default=None),
     video_url: Optional[str] = Form(default=None),
+    image_paths: Optional[str] = Form(default=None, description="JSON array or comma-separated list of 1-4 reference images"),
+    video_paths: Optional[str] = Form(default=None, description="JSON array or comma-separated list of up to 3 reference videos"),
     image: Optional[UploadFile] = File(default=None),
     video: Optional[UploadFile] = File(default=None),
+    images: Optional[List[UploadFile]] = File(default=None),
+    videos: Optional[List[UploadFile]] = File(default=None),
 ):
     job_id = "wg_" + time.strftime("%Y%m%d_%H%M%S") + "_" + uuid.uuid4().hex[:6]
     job_dir = JOBS_ROOT / job_id
     job_dir.mkdir(parents=True, exist_ok=True)
 
-    if image is not None:
+    image_paths_out: List[str] = []
+
+    # 1) multi-file uploads
+    for idx, up in enumerate(images or [], start=1):
+        ext = os.path.splitext(up.filename or "")[1] or ".jpg"
+        saved = TMP_DIR / f"{job_id}_ref{idx}{ext}"
+        saved.write_bytes(await up.read())
+        image_paths_out.append(str(saved))
+
+    # 2) a single uploaded file (legacy)
+    if not image_paths_out and image is not None:
         ext = os.path.splitext(image.filename or "")[1] or ".jpg"
         saved_img = TMP_DIR / f"{job_id}_ref{ext}"
         saved_img.write_bytes(await image.read())
         image_path = str(saved_img)
+
+    # 3) paths handed in as form fields
+    if not image_paths_out:
+        declared = _parse_ref_list(image_paths)
+        if declared:
+            image_paths_out = [_resolve_media_path(p) for p in declared]
+        elif image_path:
+            resolved = _resolve_media_path(image_path)
+            image_path = resolved
+            image_paths_out = [resolved] if resolved else []
     else:
-        image_path = _resolve_media_path(image_path)
+        image_path = image_paths_out[0]
+
+    video_paths_out: List[str] = []
+    for idx, up in enumerate(videos or [], start=1):
+        ext = os.path.splitext(up.filename or "")[1] or ".mp4"
+        saved = TMP_DIR / f"{job_id}_refvid{idx}{ext}"
+        saved.write_bytes(await up.read())
+        video_paths_out.append(str(saved))
 
     if video is not None:
         ext = os.path.splitext(video.filename or "")[1] or ".mp4"
@@ -375,7 +534,16 @@ async def enqueue_render(
         saved_vid = TMP_DIR / f"{job_id}_url.mp4"
         video_path = await asyncio.to_thread(_download_video_url, video_url.strip(), saved_vid)
     else:
+        declared_videos = _parse_ref_list(video_paths)
+        if declared_videos:
+            video_paths_out.extend(_resolve_media_path(p) for p in declared_videos)
         video_path = _resolve_media_path(video_path)
+
+    if video_path and video_path not in video_paths_out:
+        video_paths_out.insert(0, video_path)
+
+    # Fail fast: reject reference counts the model cannot express, before queueing.
+    _validate_reference_request(model, mode, image_paths_out, video_paths_out)
 
     job_data: Dict[str, Any] = {
         "job_id": job_id,
@@ -391,7 +559,9 @@ async def enqueue_render(
         "audio": audio,
         "webhook_url": webhook_url or "",
         "image_path": image_path,
+        "image_paths": image_paths_out,
         "video_path": video_path,
+        "video_paths": video_paths_out,
         "video_url": video_url or "",
         "created_at": time.time(),
     }
@@ -404,7 +574,9 @@ async def enqueue_render(
         "status": "queued",
         "queue_size": _job_queue.qsize(),
         "image_path": image_path,
+        "image_paths": image_paths_out,
         "video_path": video_path,
+        "video_paths": video_paths_out,
         "events_url": f"/wangp/events/{job_id}",
         "status_url": f"/wangp/jobs/{job_id}",
     }

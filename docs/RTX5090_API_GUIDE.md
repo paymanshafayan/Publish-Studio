@@ -72,10 +72,13 @@ python rtx5090-api\fast_render.py --mode i2v --model ltx-2.5 --image "C:\img.jpg
 
 | متد و مسیر | کاربرد |
 | :--- | :--- |
-| `POST /wangp/render` | ثبت درخواست `i2v` یا `v2v` (`ltx-2.5` یا `minimax-h3`) در صف FIFO با پشتیبانی از آپلود فایل، `webhook_url` و بازگرداندن فوری `job_id` |
+| `POST /wangp/render` | ثبت درخواست `i2v` یا `v2v` (`ltx-2.5` یا `minimax-h3`) در صف FIFO با پشتیبانی از آپلود فایل، **تا ۴ تصویر مرجع**، **تا ۳ ویدیوی مرجع**، `webhook_url` و بازگرداندن فوری `job_id` |
+| `GET /wangp/capabilities` | جدول توانایی مدل‌ها: چند تصویر، چند ویدیو، و اینکه آیا تصویر و ویدیو با هم ممکن است |
 | `GET /wangp/queue` | مشاهده کار در حال اجرا (`current_job_id`)، تعداد کارهای منتظر (`pending_count`) و ۲۰ کار اخیر |
 | `GET /wangp/jobs/{job_id}` | دریافت وضعیت لحظه‌ای و مسیر دانلود (`download_path`) یک جاب مشخص |
 | `GET /wangp/events/{job_id}` | استریم لحظه‌ای `Server-Sent Events (SSE)` برای بیدار شدن آنی به محض پایان رندر (`event: done`) |
+
+برای چند مرجع و ویدیوی مرجع به [`RTX5090_MULTI_REFERENCE_GUIDE.md`](RTX5090_MULTI_REFERENCE_GUIDE.md) رجوع کنید.
 
 ---
 

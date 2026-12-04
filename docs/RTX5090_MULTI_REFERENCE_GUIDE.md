@@ -1,0 +1,140 @@
+# چند تصویر مرجع و ویدیوی مرجع — راهنمای کامل (۲۰۲۶-۱۲-۰۴)
+
+> **دامنه:** `/wangp/render` روی سرور RTX 5090، پل مخزن (`repo_bridge.py`) و کلاینت `fast_render.py`.
+> **کد تصمیم‌گیرنده:** [`reference_support.py`](../rtx5090-api/server/reference_support.py) — تنها جایی که نگاشت مراجع به مدل انجام می‌شود.
+> **تست‌های آفلاین:** `python rtx5090-api/server/test_reference_support.py`
+
+---
+
+## ۱. خلاصهٔ یک‌خطی
+
+از این پس هر جاب می‌تواند **تا ۴ تصویر مرجع** و **تا ۳ ویدیوی مرجع** بگیرد — با این شرط که مدل انتخابی از عهدهٔ آن برآید. ترکیب‌های غیرممکن با **خطای صریح ۴۰۰ در لحظهٔ ارسال** رد می‌شوند، نه اینکه بی‌صدا به یک مرجع تقلیل پیدا کنند.
+
+---
+
+## ۲. ماتریس توانایی مدل‌ها
+
+| مدل | چک‌پوینت | تصویر مرجع | ویدیوی مرجع | تصویر + ویدیو با هم |
+|---|---|---|---|---|
+| `ltx-2.5` (تک‌تصویر) | `ltx2_25_22B_distilled` | **۱** | ✗ | ✗ |
+| `ltx-2.5` (چندتصویر، خودکار) | `ltx2_25_22B_msr` | **۴** | ✗ | ✗ |
+| `minimax-h3` | `minimax_h3_ref2va_pruned` | **۴** (سقف خود مدل ۹) | **۳** | ✅ |
+
+**نکتهٔ صادقانه:** «۴ تصویر **همراه با** ویدیو» فقط با `minimax-h3` ممکن است. LTX-2.5 از طریق چک‌پوینت MSR چهار تصویر می‌گیرد ولی هیچ ورودی ویدیوی مرجعی در این API ندارد. این محدودیت مدل است، نه محدودیت کد ما — و در `reference_support.py` به‌صراحت مستند شده.
+
+---
+
+## ۳. شکل‌های پذیرفته‌شدهٔ فیلدها
+
+| کلید | نوع | توضیح |
+|---|---|---|
+| `image` | رشته | یک مرجع (سازگار با گذشته) |
+| `images` | آرایه | تا ۴ مرجع، **ترتیب مهم است** |
+| `image_refs` | آرایه | معادل WanGP، پذیرفته می‌شود |
+| `video` | رشته | یک ویدیوی مرجع (سازگار با گذشته) |
+| `videos` | آرایه | تا ۳ ویدیوی مرجع |
+| `video_guides` | آرایه | معادل WanGP |
+| `video_url` | رشته | لینک اینستاگرام/وب؛ سرور با yt-dlp دانلود می‌کند |
+
+اگر هم `image` و هم `images` بدهید، `image` اول فهرست می‌نشیند و تکراری‌ها حذف می‌شوند.
+
+---
+
+## ۴. نمونه: جاب پل با چهار تصویر و یک ویدیو
+
+```json
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "minimax-h3",
+  "images": [
+    "/root/repo-bridge/repo-<hash>/bridge-inputs/mona.png",
+    "/root/repo-bridge/repo-<hash>/bridge-inputs/farid.png",
+    "assets://animated-family/backgrounds/living-room.jpg",
+    "assets://animated-family/props/gift-box.png"
+  ],
+  "videos": ["/root/repo-bridge/repo-<hash>/bridge-inputs/motion-ref.mp4"],
+  "prompt": "The two subjects from <Picture 1> and <Picture 2> react to the wrapped gift; <Video 1> supplies the camera move and pacing. Steady handheld feel, natural room tone.",
+  "resolution": "576x1024",
+  "length": 121,
+  "audio": true
+}
+```
+
+**پرامپت:** پروژه توضیح ظاهری کاراکتر را ممنوع کرده است. کتابخانهٔ `references_prompt_block()` فقط شماره‌گذاری می‌کند (`<Picture 1>`، `<Video 1>`) و هیچ ویژگی ظاهری را بازگو نمی‌کند — عمداً. تست `test_reference_support.py` بخش ۵ همین را تضمین می‌کند.
+
+---
+
+## ۵. نمونه: چهار تصویر با LTX-2.5
+
+```json
+{
+  "type": "render",
+  "mode": "i2v",
+  "model": "ltx-2.5",
+  "images": ["ref1.png", "ref2.png", "ref3.png", "ref4.png"],
+  "prompt": "...",
+  "resolution": "576x1024",
+  "length": 121
+}
+```
+
+به‌طور خودکار روی چک‌پوینت `ltx2_25_22B_msr` می‌رود، `video_prompt_type = "KI"` و `remove_background_images_ref = 1` می‌گیرد. با MSR، مرجع اول **پس‌زمینه** و بقیه سوژه‌ها هستند (یا با حالت `I` تا ۴ سوژه/شیء). مدل MSR باید روی سرور موجود باشد؛ اولین اجرا آن را دانلود می‌کند (لورا + slot embeddings).
+
+---
+
+## ۶. خطاهای صریح (۴۰۰ در لحظهٔ ارسال)
+
+| درخواست | پاسخ |
+|---|---|
+| ۵ تصویر | `At most 4 reference images are allowed (got 5).` |
+| ۴ ویدیو | `At most 3 reference videos are allowed (got 4).` |
+| `ltx-2.5` + ویدیوی مرجع | `ltx-2.5 takes no reference video through this API…` |
+| `ltx-2.5` v2v با ۲ تصویر | `ltx-2.5 v2v accepts only one reference image…` |
+| `minimax-h3` بدون هیچ مرجع | `minimax-h3 needs at least one image or reference video.` |
+
+---
+
+## ۷. اندپوینت جدید: `GET /wangp/capabilities`
+
+پاسخ نمونه:
+
+```json
+{
+  "max_image_refs": 4,
+  "max_reference_videos": 3,
+  "accepted_job_fields": { "...": "..." },
+  "models": [
+    {"model": "ltx-2.5", "checkpoint": "ltx2_25_22B_distilled",
+     "max_images": 1, "multi_ref_checkpoint": "ltx2_25_22B_msr",
+     "multi_ref_max_images": 4, "images_and_video_together": false}
+  ]
+}
+```
+
+قبل از هر جاب جدید، این را صدا بزنید تا مطمئن شوید سرور واقعاً نسخهٔ جدید را اجرا می‌کند.
+
+---
+
+## ۸. کلاینت ویندوز
+
+```powershell
+# چهار تصویر
+python rtx5090-api\fast_render.py --mode i2v --model ltx-2.5 `
+  --images C:\refs\a.png C:\refs\b.png C:\refs\c.png C:\refs\d.png `
+  --length 121 --prompt "..."
+
+# دو تصویر + یک ویدیوی مرجع
+python rtx5090-api\fast_render.py --mode i2v --model minimax-h3 `
+  --images C:\refs\mona.png C:\refs\farid.png `
+  --videos C:\refs\motion.mp4 `
+  --length 121 --prompt "..."
+```
+
+`--image` و `--video` تک‌مقداری سر جای خود می‌مانند؛ `--images`/`--videos` با هم قابل ترکیب‌اند.
+
+---
+
+## ۹. نکتهٔ عملیاتی: SCP
+
+`fast_render.py` فایل‌های محلی را خودش با SHA-256 آپلود می‌کند. اگر SSH روی شبکه سقوط می‌کند، همان‌طور که قبلاً دیدیم، مسیر جایگزین این است که فایل‌ها را در برنچ بگذارید و مسیر `/root/repo-bridge/repo-<hash>/...` را بدهید — پل خودش آن‌ها را می‌بیند و آپلود لازم نیست.

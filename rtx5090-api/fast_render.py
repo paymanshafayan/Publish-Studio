@@ -131,7 +131,18 @@ def main() -> int:
     )
     parser.add_argument("--prompt", required=True, help="Generation prompt")
     parser.add_argument("--image", help="Local image path, assets://..., Assets/..., or server /tmp/... path")
+    parser.add_argument(
+        "--images",
+        nargs="+",
+        help="Up to 4 reference images (repeat --images or pass several paths). "
+             "Order matters: <Picture 1>, <Picture 2>, ...",
+    )
     parser.add_argument("--video", help="Local video path, Instagram/web URL, assets://..., or /tmp/... path")
+    parser.add_argument(
+        "--videos",
+        nargs="+",
+        help="Up to 3 reference videos (minimax-h3 only).",
+    )
     parser.add_argument("--video-url", help="Instagram or web video URL to download directly on server")
     parser.add_argument("--resolution", default="704x1280", help="Output WxH (default 704x1280)")
     parser.add_argument("--length", type=int, help="Video length in frames (e.g. 81, 121, 243)")
@@ -155,8 +166,31 @@ def main() -> int:
         video_url = video_arg.strip()
         video_arg = None
 
-    image_remote = _prepare_media(args.image, "fast_img", tunnel_url, api_key, use_proxy)
-    video_remote = _prepare_media(video_arg, "fast_vid", tunnel_url, api_key, use_proxy)
+    # ---- reference images: --images wins, then --image
+    image_list = list(args.images or [])
+    if args.image and args.image not in image_list:
+        image_list.insert(0, args.image)
+    if len(image_list) > 4:
+        print(f"ERROR: at most 4 reference images are allowed (got {len(image_list)})", file=sys.stderr)
+        return 1
+
+    video_list = list(args.videos or [])
+    if video_arg and video_arg not in video_list:
+        video_list.insert(0, video_arg)
+    if len(video_list) > 3:
+        print(f"ERROR: at most 3 reference videos are allowed (got {len(video_list)})", file=sys.stderr)
+        return 1
+
+    image_remotes = [
+        _prepare_media(p, f"fast_img{i}" if i else "fast_img", tunnel_url, api_key, use_proxy)
+        for i, p in enumerate(image_list)
+    ]
+    video_remotes = [
+        _prepare_media(p, f"fast_vid{i}" if i else "fast_vid", tunnel_url, api_key, use_proxy)
+        for i, p in enumerate(video_list)
+    ]
+    image_remote = image_remotes[0] if image_remotes else None
+    video_remote = video_remotes[0] if video_remotes else None
 
     form_data = {
         "mode": args.mode,
@@ -176,8 +210,12 @@ def main() -> int:
         form_data["webhook_url"] = args.webhook_url
     if image_remote:
         form_data["image_path"] = image_remote
+    if len(image_remotes) > 1:
+        form_data["image_paths"] = json.dumps(image_remotes)
     if video_remote:
         form_data["video_path"] = video_remote
+    if len(video_remotes) > 1:
+        form_data["video_paths"] = json.dumps(video_remotes)
     if video_url:
         form_data["video_url"] = video_url
 

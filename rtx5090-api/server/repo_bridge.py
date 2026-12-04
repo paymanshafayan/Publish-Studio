@@ -229,6 +229,45 @@ RENDER_FIELDS = {
 }
 
 
+MAX_IMAGE_REFS = 4
+MAX_REF_VIDEOS = 3
+
+
+def collect_references(job: dict) -> tuple[list[str], list[str]]:
+    """Ordered reference images and videos from any accepted job spelling."""
+    images: list[str] = []
+    for key in ("image", "image_ref", "image_start"):
+        val = job.get(key)
+        if isinstance(val, str) and val.strip():
+            images.append(val.strip())
+            break
+    for key in ("images", "image_refs"):
+        val = job.get(key)
+        if isinstance(val, list):
+            images.extend(str(v).strip() for v in val if str(v).strip())
+            break
+
+    videos: list[str] = []
+    for key in ("video", "video_guide"):
+        val = job.get(key)
+        if isinstance(val, str) and val.strip():
+            videos.append(val.strip())
+            break
+    for key in ("videos", "video_guides", "reference_videos"):
+        val = job.get(key)
+        if isinstance(val, list):
+            videos.extend(str(v).strip() for v in val if str(v).strip())
+            break
+
+    images = list(dict.fromkeys(images))
+    videos = list(dict.fromkeys(videos))
+    if len(images) > MAX_IMAGE_REFS:
+        raise ValueError(f"at most {MAX_IMAGE_REFS} reference images are allowed (got {len(images)})")
+    if len(videos) > MAX_REF_VIDEOS:
+        raise ValueError(f"at most {MAX_REF_VIDEOS} reference videos are allowed (got {len(videos)})")
+    return images, videos
+
+
 def run_render(job_id: str, job: dict, t0: float) -> None:
     mode = job.get("mode")
     model = job.get("model", "ltx-2.5")
@@ -246,16 +285,25 @@ def run_render(job_id: str, job: dict, t0: float) -> None:
     for src, dst in (("length", "video_length"), ("steps", "steps"), ("strength", "strength")):
         if job.get(src) is not None:
             form[dst] = str(job[src])
-    if job.get("image"):
-        form["image_path"] = str(job["image"])
-    if job.get("video"):
-        form["video_path"] = str(job["video"])
+
+    images, videos = collect_references(job)
+    if images:
+        form["image_path"] = images[0]
+        if len(images) > 1:
+            form["image_paths"] = json.dumps(images)
+    if videos:
+        form["video_path"] = videos[0]
+        if len(videos) > 1:
+            form["video_paths"] = json.dumps(videos)
     if job.get("video_url"):
         form["video_url"] = str(job["video_url"])
     res = api("POST", "/wangp/render", form)
     rid = res["job_id"]
-    write_outbox(job_id, {"status": "queued", "render_job_id": rid, "queue_size": res.get("queue_size"),
-                          "ack_seconds": round(time.time() - t0, 2)})
+    ack = {"status": "queued", "render_job_id": rid, "queue_size": res.get("queue_size"),
+           "ack_seconds": round(time.time() - t0, 2)}
+    if len(images) > 1 or len(videos) > 1:
+        ack["references"] = {"images": len(images), "videos": len(videos)}
+    write_outbox(job_id, ack)
     done = wait_done(rid)
     if done.get("status") != "completed":
         write_outbox(job_id, {"status": "failed", "render_job_id": rid, "error": str(done.get("error"))})

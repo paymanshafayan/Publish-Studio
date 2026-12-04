@@ -90,7 +90,7 @@ def load_or_create_api_key() -> str:
 def build_tar_gz(api_key: str) -> bytes:
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
-        for fname in ("api_server.py", "freevideo-api.service"):
+        for fname in ("api_server.py", "wangp_queue.py", "reference_support.py", "freevideo-api.service"):
             fpath = SERVER_DIR / fname
             tar.add(fpath, arcname=fname)
         env_bytes = f"FREEVIDEO_API_KEY={api_key}\n".encode("utf-8")
@@ -120,6 +120,8 @@ def main() -> None:
         "mkdir -p /root/FreeVideo /root/FreeVideo/ssl /root/freevideo-api-jobs && "
         f"tar -xzf {remote_tar} -C /tmp && "
         "mv /tmp/api_server.py /root/FreeVideo/api_server.py && "
+        "([ -f /tmp/wangp_queue.py ] && mv /tmp/wangp_queue.py /root/FreeVideo/wangp_queue.py || true) && "
+        "([ -f /tmp/reference_support.py ] && mv /tmp/reference_support.py /root/FreeVideo/reference_support.py || true) && "
         "mv /tmp/.api_env /root/FreeVideo/.api_env && "
         "mv /tmp/freevideo-api.service /etc/systemd/system/freevideo-api.service && "
         f"rm -f {remote_tar} && "

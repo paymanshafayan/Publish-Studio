@@ -11,3 +11,4 @@ Thumbs.db
 .arena-mailbox/
 *.recovery.json
 .recovery-tmp.json
+.venv-test/
