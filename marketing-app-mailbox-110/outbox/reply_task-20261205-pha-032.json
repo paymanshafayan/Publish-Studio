@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-032",
+  "replyTo": "task-20261205-pha-032",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T12:08:10.742243+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyVkV9r2zAUxd/9KS6CxjGLHdlrBvHIYHPN2q0lxc3+wDSMImm1hi0JSV6bffppxKTQh8HedM+953LuT5EcjLYe3Lg3VjPhXMQGDhuIGQdUlYQE+adg3hHyVnl5b+kv6Q/wjv6WShNyO+576br0zo9cagSzGZiD77QC6x9XeI1TaiQhU9GGomW9FMpn5gBpyvWD6jXl6Q/ZC1harf3yC1Xvb5d69Gb0bvlw3xa4eJUXeNXmeb5erdt9wSim2WDOw4Ywd8z5QarRpTeCS0rIP10IijezHGYgWKeh/nq1q7YX9easbpptc11/rq/P4sgGBk9QMjuqeQCzANeJvt/s7CgWwKjxoxXtMeskevF4espBhN7mJcZJZKxUfo6aCi3AZlYEp2Kai1Nn+2lXIngRms7zYPuWFhjj8vtp4OKqqS7r6mMZNjyLhiboKQOCpi/V7vXRGA9/obRc2jJeBDkz1HeZdEGY2/gZuzhJCEL/c2cy5U2iP9jXwvQ=')).decode())\nRC 0\nOUT:Traceback (most recent call last):\n  File \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\", line 557, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\", line 515, in main\n    download_file_fast(args.download_file, Path(args.out), args.base_url, args.api_key, use_proxy=args.use_proxy)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\", line 345, in download_file_fast\n    raise RuntimeError(f\"Download error {resp.status_code}: {resp.text[:800]}\")\nRuntimeError: Download error 403: {\"detail\":\"Path outside allowed roots: /root/WanGP/outputs/wg_20261205_111959_b2ca0a.mp4\"}\nEXITCODE=0\n\nDIRCHECK: media_dir: True\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-153810.log",
+    "duration_ms": 2961,
+    "success": true
+  }
+}
