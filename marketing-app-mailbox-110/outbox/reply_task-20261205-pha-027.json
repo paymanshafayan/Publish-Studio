@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-027",
+  "replyTo": "task-20261205-pha-027",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T12:04:04.503139+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyt08FOwzAMBuB7nsLKqRW02oUDkzgwKiSQBkjVTgRNWZoyozaJYhetPD3RBJynEZ98sD77P1jgGHxk8CSMdh3BDbwKSBXl3VKF6D+sYVK3jvE96k/kGVb6C51XL9NuQNpXLU8dehX5cLW4XlQ64G+/Tf3WDGgd12GWl6e550H/ueYR3URVm+Lv/CGDtLYd6vOdJlOsDdlIKuh51C4f1HgzjWkm42350/6J4Uek08U30fsIBtDB8SOWxx0houOikPfPm6cGJGCfXqYOmvc1Uo+DLUwJdiALcv3QtgCyhAswpfgG+IEl5w==')).decode())\nFOUND C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\projects\\Antigravity Bazino\\rtx5090-api\\rtx5090_api_client.py\nFOUND C:\\projects\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\Jinus-Sandbox\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\Jinus-Media\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  D:\\projects\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\Users\\payman\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\Users\\payman\\Documents\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\Users\\payman\\projects\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\nMISS  C:\\Users\\payman\\projects\\publish-studio\\rtx5090-api\\rtx5090_api_client.py\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-153404.log",
+    "duration_ms": 1555,
+    "success": true
+  }
+}
