@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-017",
+  "replyTo": "task-20261205-pha-017",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T11:31:21.461940+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxtVNuSojoUfe+vsHyZtqrb4iJ9hp7qqiNpQRR0ROXWTk1BQkMkQIaLCl9/gu3cqg4PEtfe2Vl77UXucEaLsh5UTUjLAkZVdWftV4OXwZC2dVLk4uARDg7DW1YYVNHT5Et0ieD9x3ocPk1QBAsU3X8CGamhJrcIKDzMLlXg6A3M7Aty7A6BcwzFVWUA5QcU5EbX1E6fFctQtDn9lYtDUSEhjrEhLk6huDnB3JqsdlPJBHwCtfRkZOo5sGUS5h5ebqXWd9R0CdJlINhSv3+XyY2/oVko6nGokcbfKjTEygm5mwaKShW4FuMjEdjGdB0XsQ6mMez4K2bkKw5m5NzX63FdI5kOdFnH1xod49r4YIo3trJwuVp1tnocOJMYthIP5wqB+HfNj/01ibZTWZ+bt7M3hX7ksPE6o06noj/OY3GrDdxpsWj1nPXVofmCQhBj9p+uWwUz/ZLgTI9oHsdft0oHhXPjiQviuRZxBYv4mcqHc+vdY5oizZ4gEPf7+vzGExLiCfV7oMkd0qQkdPaylakVFPb/6NqKi4Ak+O6C+jl5Dx059Xf8tf6Gs7e2Kq93nKSCfEHgtRe7DbUL9TDT3lV5311xBmEx1yZQZP1lCYfmSrfGn0/mTheN47QxweSyPm44s5VFz5FyCOQfobDoDBHlbqefzaN3MY9T3u1mF3OX8mtbxma2SkxthplPin7GjF/31a2wA3hlP0vrbT/vIy19l8jLDeVgnj4B3OuupL0PtliqQkFNYZv8jwelHjtBzW6W876vc4w0UvuOzKNXrjOZR3/p+Mr3GlKD9e85m4LNJvWd1cnX9mx988lcaZl/uOW8LtdYSY0MEQSScrlVrj4M2qt/Qp3Nm82Lh61e6Zl1QsIHR1dUEqQxzwPGJV+cIGbxHCVhhs6uQE8ekakPemzB5mwzz0tH35bPIfOjjs/Yz0gTuCumE5u/u8Guy1GQ2RNPsM/sG1QjbUXg3KKhMIk914z9XfE3b7BQ90TvtSbLTfHyaTS+fcqj0WE4vEPR+6CqkvsKlpjWD4MaZ1HR1C9P3Oj5bsCekt0Tvy+Ocdnk929DtmP4MHzEw4dyCJ4P+yoqqwMN2izID2MWPGD0PWISSLzc5xXsZ1uXGNbzoqqXUQuSCKY4j1/y4mccFHkewXp3O5+XGFYWRf0vL0/GsjiefB7zAgMHH0y/sUWNcP7yB7fXmb3aG8bDAAa0bsroOytEWa1d2USss+jya3k75PYeXRulJc7r+3LMyjLs7VngOO7bRwi/D654VJbPt7zhzLIYmZ/w26PIcc8svdeSXa6ju/8A6mfUcA==')).decode())\n{'status': 'running', 'download_path': None, 'error': None, 'wangp_job_id': '3e1af93e547646febf13fbeffad518d3', 'reference_plan': {'variant': 'ref2va', 'checkpoint': 'minimax_h3_ref2va_pruned', 'images': 1, 'videos': 1, 'image_ref_mode': 'KI'}, 'finished_at': None}\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-150121.log",
+    "duration_ms": 13661,
+    "success": true
+  }
+}
