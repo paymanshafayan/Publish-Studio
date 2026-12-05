@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-009",
+  "replyTo": "task-20261205-pha-009",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T11:04:11.203013+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJydVO9P2zAQ/Z6/4pQPCKQ4SRtAUCn7IUBDGqCqA6aJIsuNL41HYlu204LEH8/Rlq0f0KYtH+LLO9+78/NTItVZ4wL4fmadqdD7aHJzBSW4OI4jWQNrIINnqPoArBqwwzzCqjEQl2UJSvsg2hYlNAV4DEBgHLUeWCsgc8aE7LvQX8ZZ9WCDzy6VVpfikZ0XbIL18PYzs67XKLkT+uGIKx2OeGX0wpmQelFjQO2N839mEr1Uhi8E8toWw7/UdVTXiUfeFFshXyiJa4p/GOF9qlZQReC99ZVo0fFC8lk9ONzm2tLPm95VCKv+72g3c0rOkXUolci8q9jpfMzCsh2Pf/5IO7sPww+ZxEWm+7aFnR2oa7rCGQJbADpnHDCPLVaB++BQdB4Wo5ywxiw5DekUelhnyqWSoUkaVPMmJI7XTnRItxIw0bP1l09kT4AyGpipQWIt+jaUelkO/mPaLQ2WQsPcAhlBKz3/uJbBzh1aYKKGeDm3qX16poUc5hboYnJjg0ICK6KVR7EG75tdXzllQwJBdWj6UB7me6MI6HHk5t/2TqnT7l1MFXESMxUnLj4ZTW+I20+teOqEnqaUnCrJUQ4PDgbHr/sMvb6RZFU4Nz58xaeTBqsHGrjU5i1/YrQmta83/QcHhL0q82lwvJ8eF+n+UToYEgjrSe8pCFLpcmu207Pbq5uLiwQqYUPvkBORJa5r1yOdDB9/hZsmm3VvdVDryL+7LiVawu5Gw2Ge369TqoYVTr4YbfbFZ5MJDfMG37Eiz0e0/VVL+gXsRS+102RP')).decode())\nFilesystem      Size  Used Avail Use% Mounted on\n/dev/vda1       145G  123G   22G  86% /\n=== installed h3 set ===\n-rw-r--r-- 1 root root 21057674788 Dec  5 11:03 /root/WanGP/ckpts/MiniMax-H3-Ref2VA-pruned_rank8_int8_convrot.safetensors\n-rw-r--r-- 1 root root   605429308 Dec  5 10:59 /root/WanGP/ckpts/MiniMax-H3-audio_vae_fp32.safetensors\n-rw-r--r-- 1 root root   690592992 Dec  5 11:01 /root/WanGP/ckpts/minimax_h3/minimax_h3_latent_upscaler_3d_bf16.safetensors\n-rw-r--r-- 1 root root  2811065256 Dec  5 11:02 /root/WanGP/ckpts/minimax_h3/minimax_h3_video_vae_int8_convrot.safetensors\n=== source video ===\n-rw-r--r-- 1 root root 3698744 Dec  4 13:47 /root/bridge-media/src-DgP-twlPPjY.mp4\nwidth=720\nheight=1280\nr_frame_rate=25/1\nduration=29.000000\nnb_frames=725\n=== wan gp running? ===\n1289 /root/WanGP/venv/bin/python /root/WanGP/wgp.py --profile 1 --server-port 7860 --auth --mcp-webui --mcp-host 127.0.0.1 --mcp-port 7866 --mcp-allow-read-file-system --output-dir /root/WanGP/outputs\n1512 /root/WanGP/venv/bin/python /root/WanGP/wgp.py --profile 1 --server-port 7860 --auth --mcp-webui --mcp-host 127.0.0.1 --mcp-port 7866 --mcp-allow-read-file-system --output-dir /root/WanGP/outputs\n28808 bash -c  df -h / | cut -c1-60 echo \"=== installed h3 set ===\" ls -la /root/WanGP/ckpts/MiniMax-H3-Ref2VA-pruned_rank8_int8_convrot.safetensors /root/WanGP/ckpts/MiniMax-H3-audio_vae_fp32.safetensors /root/WanGP/ckpts/minimax_h3/minimax_h3_video_vae_int8_convrot.safetensors /root/WanGP/ckpts/minimax_h3/minimax_h3_latent_upscaler_3d_bf16.safetensors echo \"=== source video ===\" ls -la /root/bridge-media/src-DgP-twlPPjY.mp4 2>/dev/null && ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,nb_frames,duration -of default=nw=1 /root/bridge-media/src-DgP-twlPPjY.mp4 2>/dev/null echo \"=== wan gp running? ===\" pgrep -af \"wgp.py|wgp server\" | head -3 \n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-143411.log",
+    "duration_ms": 4250,
+    "success": true
+  }
+}
