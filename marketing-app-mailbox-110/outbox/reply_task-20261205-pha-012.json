@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-012",
+  "replyTo": "task-20261205-pha-012",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T11:18:39.561703+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJydUm1r2zAQ/u5fIfRhJMPyS5qUxZAyaAIdK1lJX2Akoaj2OdFmS+Ikp82/39l1s37axmKQjrvnHt3z5AJVW4Oe7SrzFDLXPFk0OTgX7JV3bMbW26A0yKz0TGm2Rn6ZxR/pQ/8ySaaJkFbFpXT+EUEXgJE98pCdUH/GBezdD/n8n5jn/8G8+CvzNutaWqllK7S1I2qPASkfZic+VVJdm86M1qGsOyNpLVENymFgUWk/4Fdf7m4zmrdzkZq6GyoHjC+/LRd8GKzul2Qvcs6DyjFRSRajMT5GsEY8oSp20MXxayyUto13ce1QlAqdFyXKGkRttBSlJIwYJaPzdJSMI6t3PVnfW0OhZOwwF/PdjfDP1c3Nj+9RbcdsdPEhDSDfG8aFEMwdckY3D9zReahzXzHlhMy9OgArEeCgCjCtgSyvTFOUlUQohG+0hipotRRQMuf2A5ejsj5kXtVgGj87T3oXkVT/XrMIGz1Yc+rgIReKh+3qbO4doNtYeayl3kRU3KjiEYrRZJJOW5yh49ajyv2Vcf4rHC/3kP9UejfT5q1+aWim3N/176cTyrWefE6n42h6Fo0/RemIkux10i0FvlB69m62+eJheX99HbJcWt8gPBIR/QmzO2yAlMHLKewf6e9hJ7TfhNvF6mGxumh3N6IXqLzO0kmSbF9RtBtdHhCzt5bFavUGp/RanCVJRvDWVtqaYfAL5hkpvA==')).decode())\nHITS: ['C:/Jinus-Sandbox\\\\publish-studio-main\\\\rtx5090-api\\\\fast_render.py', 'C:/Jinus-Sandbox\\\\publish-studio-repo\\\\rtx5090-api\\\\fast_render.py', 'C:/projects\\\\Antigravity Bazino\\\\Publish-Studio\\\\rtx5090-api\\\\fast_render.py']\nSERVER> ls: cannot access '/root/repo-bridge/repo/bridge-inputs/msr-first-frame-mona-farid-20261204.png': No such file or directory\n-rw-r--r-- 1 root root 3698744 Dec  4 13:47 /root/bridge-media/src-DgP-twlPPjY.mp4\n--- svc ---\nactive\nactive\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-144839.log",
+    "duration_ms": 279532,
+    "success": true
+  }
+}
