@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "task-20261205-df-002",
+  "replyTo": "task-20261205-df-002",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-05T10:15:35.854909+00:00",
+  "result": {
+    "ok": false,
+    "success": false,
+    "error": "sender_not_authorized: unapproved_agent:b429:170b:6bb4:63ed"
+  }
+}
