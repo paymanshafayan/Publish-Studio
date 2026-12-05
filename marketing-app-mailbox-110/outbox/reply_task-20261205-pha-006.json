@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-006",
+  "replyTo": "task-20261205-pha-006",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-05T10:59:47.636119+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyNUl1v2jAUfc+vuPLDAlI+SACpIGWaBmiVBmxiZXsAFJnEIVaNbdkOLVJ//G4KdJX6Mkv+0LnXx+eea48ftTIObLPXRhXMWm+1XkIGhhDiOX5kEBulXPyHym8/4xOTp3jPZazPrlYSwgKIVxl1hLo5HLg8VLRged3s4cYrqba1cnmpnqRQtPQ0kn9AO4ZplfMy86eM6a84FzjjBZd8QZ/D+74fgFAFFXnJTea/l1Q8amcxTIVQT7mmzjEjbbbx/10OaVNylZ8oyyvdTyNLK+aYtMpYf9f1tOHSdfzpPJ/+WM4AKeoMCXUAlWhsnT2YhnU9AunnTwm8gKNcQHjnCQuhoPBBS/xfDyNbXLJTLBshvNbrklVgbd2xheHaBdB6rxqXpYNed+wBDtM699anyDSysyF4hQQk5CQwZDLeri0zdqvp+UjlNsLglpc5K9PhMBm1eQqXX87wwt0r676z86RmxSM2LpPqFp8oKVnhHq4CkiFibZFfktEgGvWjwV2UpAjCReoOD67kMnunbTr7vVzP5wEUVLvGsByJNHK1VmJp7PnteH3kundfC700xERIi9hmnKS93u4S4hW84syY8TWPzFYrFHODN2G/1xtjemsm/uWu9xcYz/ZH')).decode())\n\nFetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]\nFetching 1 files: 100%|██████████| 1/1 [00:04<00:00,  4.65s/it]\nFetching 1 files: 100%|██████████| 1/1 [00:04<00:00,  4.65s/it]\nDL_DONE path= /root/WanGP/ckpts\n-rw-r--r-- 1 root root 605429308 Dec  5 10:59 /root/WanGP/ckpts/MiniMax-H3-audio_vae_fp32.safetensors\n\nERR \nreal\t0m5.118s\nuser\t0m1.254s\nsys\t0m1.357s\n\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261205-142947.log",
+    "duration_ms": 8890,
+    "success": true
+  }
+}
