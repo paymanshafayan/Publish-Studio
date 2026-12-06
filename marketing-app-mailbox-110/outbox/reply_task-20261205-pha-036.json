@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-036",
+  "replyTo": "task-20261205-pha-036",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-06T06:59:52.625907+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJzFVN9v2jAQfs9f4eWhBQ2HJC3VQELaltKOraWIH5smUkUmccFdYlu2s5Jqf/wuEErZmFbtZTyAfd/d+e6+77BYJoUySOdzqURMtW4gRRtIwK8utBUMURfNbK2XdsPGzG4oO+iEU02VDiUpMsJDB8CQJRFN/FbLa5d+Ar7GRrHYfBDafKJFsKTxN8YXXS62eCA4p7GZsIyK3HS9FtiUEOat1z512ifO6RvH80tjLFGzBJpfCL8cNsFZ5kY3HxaR7/pnnu+2Is/z2q12NPdj4hInk6eoaTL5F5ejI5RqhFPyAmf71lIwiN2UHJXzWjBsoJhIkysabcrqTlQO0zN09XSs+jtz65ZUjJuaHQyjUWDDnB1FIZbHIqHPwZvpZI1qk0Dkc6Q3Gm0RqtQM+67bua1b7G4vF3rVRW7HQvABCh26Yqbm163JdBAF1+f/nc97AXWSNDYpwjmKU5EndylRNMEmhxRgxVxgSRZUoR9ooahEWPTQ8dIYqTvN5ozgRxe38e3rMHSMKnYZ4B6L7BiiDGGQhyOvJM77nblqFv9EXxm74c87RGAJVwx6TxRmUIKijqZExcuasg/08ksrZSf7OYBlLgzKNsxWrw1uInhw0LtCFzfTwbld36f9pG7BUOHxzFkokcsatAHFldWUvH9kPNf4miaMhH/Uf0XLeg2srYBkYZaClwXayqxabtvFRLKwOkdwjuKUUW4cWYCXjfGcaIpzlcINEq5NiXjgqSAJvmMpLb1esIjrQJgHHKCR9S2HxEDuqijJ9g+s6Zroh6S77hmQe9CpDt9xwxaKfGemQO/JI+MiHObzlOklHps8YSDqF8vjxN3p4/yqkod/SB6AVurwK2Zn2Gtt9njnUi26/7Tp+x6fe6P+xdeOXf5PO5KYpbOgRrNHWoPcdQRK2dqZLme7MdNUU2Rf98fj/uASlPITFgTjvA==')).decode())\nCP_RC 0\nCP_OUT -rw-r--r-- 1 root root 10030130 Dec  6 06:59 /tmp/wg_20261205_111959_b2ca0a.mp4\n\nCP_ERR \nTUN_RC 0\nTUN_OUT https://procurement-meaningful-personals-virginia.trycloudflare.com\n\nDL_RC 0\nDL_OUT Saved C:\\Jinus-Media\\wg_20261205_111959_b2ca0a-tunnel.mp4 (10,030,130 bytes | job= | sha256=OK)\nDownload completed in 8.61s\n\nDL_ERR \nVERIFY: 10030130\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261206-102952.log",
+    "duration_ms": 15809,
+    "success": true
+  }
+}
