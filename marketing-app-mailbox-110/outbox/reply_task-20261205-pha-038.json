@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-038",
+  "replyTo": "task-20261205-pha-038",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-06T07:29:46.962993+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJx1kE9rwkAQxe/7KYY9VKX5Y9SUKqS0hIKll5LYkxGJydQsNbthdgMV+uG70WoLrZdleb83j5nHRN0oMqDbTUOqQK1Zms4hgiXXuuIOdwV3iMez7FUj6azJ93UuM8/CTJRrLEdhGEw7n7JPakgUZq60ecZ9XGHxLuQ2kurEYyUlFmYhalStiYLQaqSUuQ+mE2869ia3XjAK+YqlcfL0srBrEOecYVEp6EVRBH7n9h+0RqP9WskcrNpjOw3uLv9LfRjdXQWX5t9yEuXlgAO+kLCxaItujaX4b4Xf+JgAn1BhXoI7HrLuJLK3/XTuUSv7Xe/XsDyevnKgyBvTEq5tU40ta0EtOmDw4/z9bvFmOGANCWn6PIm5A+QR2kFZqBJPhDxtSms+Ox+T5GC1MhIt7VrD2WrAvgDKUKVX')).decode())\nRC 0\n=== /root/Assets/mona ===\ntotal 4532\ndrwxr-xr-x  2 root root    4096 Nov 29 09:28 .\ndrwxr-xr-x 11 root root    4096 Dec  4 13:02 ..\n-rw-r--r--  1 root root    4635 Nov 29 09:28 CHARACTER_PROMPT.md\n-rw-r--r--  1 root root    3133 Nov 29 09:28 character_spec.json\n-rw-r--r--  1 root root  514752 Nov 29 09:28 mona-bazino-character-sheet.jpg\n-rw-r--r--  1 root root 1735881 Nov 29 09:28 mona-faceref-closeup-01-NEEDS-FIX.png\n-rw-r--r--  1 root root  160364 Nov 29 09:28 voice_ref_en.mp3\n-rw-r--r--  1 root root  266444 Nov 29 09:28 voice_ref_fa.mp3\n-rw-r--r--  1 root root 1764078 Nov 29 09:28 voice_ref_original.wav\n-rw-r--r--  1 root root  167564 Nov 29 09:28 voice_ref_tr.mp3\n=== /root/Assets/farid ===\ntotal 1180\ndrwxr-xr-x  2 root root   4096 Nov 29 09:28 .\ndrwxr-xr-x 11 root root   4096 Dec  4 13:02 ..\n-rw-r--r--  1 root root   4355 Nov 29 09:28 CHARACTER_PROMPT.md\n-rw-r--r--  1 root root   2633 Nov 29 09:28 character_spec.json\n-rw-r--r--  1 root root 393817 Nov 29 09:28 farid-character-sheet.jpg\n-rw-r--r--  1 root root 183736 Nov 29 09:28 voice_ref_en.mp3\n-rw-r--r--  1 root root 354890 Nov 29 09:28 voice_ref_fa.mp3\n-rw-r--r--  1 root root 248937 Nov 29 09:28 voice_ref_tr.mp3\n=== /root/bridge-media ===\ntotal 3980\ndrwxr-xr-x  2 root root    4096 Dec  4 14:18 .\ndrwx------ 15 root root    4096 Dec  5 10:06 ..\n-rw-r--r--  1 root root   47304 Dec  4 14:18 farid-512.b64\n-rw-r--r--  1 root root   35477 Dec  4 14:18 farid-512.jpg\n-rw-r--r--  1 root root  155776 Dec  4 14:18 ff-full.b64\n-rw-r--r--  1 root root       0 Dec  4 14:18 first-frame-full.b64\n-rw-r--r--  1 root root  116832 Dec  4 14:18 ref-first-frame.jpg\n-rw-r--r--  1 root root 3698744 Dec  4 13:47 src-DgP-twlPPjY.mp4\n\nERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261206-105946.log",
+    "duration_ms": 3528,
+    "success": true
+  }
+}
