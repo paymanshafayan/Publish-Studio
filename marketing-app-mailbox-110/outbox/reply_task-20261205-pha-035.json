@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-035",
+  "replyTo": "task-20261205-pha-035",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-06T06:59:01.803760+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyNVNtum0AQfecrVrzEVr0YiB3Vriy1dZw2beJUvlSqTITWsIFNYXe1l8ZE/fgOBMdym0rhwczOmcvOmYMdVkqhDNJ2K5VIqNY9pGgPCXjrSjur9TyeXp+jCdq4Wuduz8XM7Sl3Oo7WmiodSVKVhEcegBFLY5qGw2EwquME/CyNYon5LLT5SqtpTpOfjGcTLvb4VHBOE7NiJRXWTIIh+JQQ5n0wGnijU2/w1gvC2nkvrOKkSEyBsEVJIWx6VxBFU2wslAAv5gJLklGFfqNMUYmwmKGT3Bipx/3+huBHH4/w7Zso8oyqDhXgnIjyBLIMYVCHo+AdKjTCBUF9U8r+QxaHfngWhP4wDoJgNBzF2zAhPvFKOXBvHQXkHOjzlOWdlrUeSog0VtEYhpMw30pZ4NbQ3bPZDn7mdx2pGDcdt85dTF1Yg6coJPNEpPQIvVmvGlibFHKPoNlisYeoUhsc+v74tuuUcEVFPU2JSvKOcl9g5S9Sak6OmrA7xIVB5dhB8LQt5zcxdJ3PrtDFzXp+7nYbEHTj0R0znbDrwHagd+llSljZgSnh8vVlagF9YdxqfE1TRqL/ktzut+Ha2StRViYXvL6fq8xu6I98TCSLWjsGO04KRrnxZAVRLsZboim2qoATFGxcqXjghSApvmMFraNese0mEfgAAwZpThYKw+53VS2F8F8tPOngIZ00MwNyD4LX0QduWKbIL2Yq9JE8Mi6ib3ZbMJ3jpbEpg6/j1eo59Q/yOb9q1RO+JB9AW/WE7WY3OBg+ieQQ0qoofJbRccT32eLy4sfYrf8lPElM7mXUaPZIO1C7i0Apez/TNbdPblpoitzry+Xycv4JlPIH2G9r+g==')).decode())\nTUN_RC 2\nTUN_OUT https://procurement-meaningful-personals-virginia.trycloudflare.com\n\nTUN_ERR ls: cannot access '/tmp/wg_20261205_111959_b2ca0a.mp4': No such file or directory\n\nDL_RC 1\nDL_OUT \nDL_ERR in main\n    download_file_fast(args.download_file, Path(args.out), args.base_url, args.api_key, use_proxy=args.use_proxy)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\\rtx5090_api_client.py\", line 345, in download_file_fast\n    raise RuntimeError(f\"Download error {resp.status_code}: {resp.text[:800]}\")\nRuntimeError: Download error 404: {\"detail\":\"File not found\"}\n\nVERIFY: MISSING\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261206-102901.log",
+    "duration_ms": 13491,
+    "success": true
+  }
+}
