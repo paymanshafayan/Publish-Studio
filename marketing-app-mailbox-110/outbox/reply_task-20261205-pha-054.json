@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-054",
+  "replyTo": "task-20261205-pha-054",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-10T10:31:27.454282+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxFkEFPAjEQhe/7KyY9CJvsLitqoiSQKHgxIRrAkzVk2Z1AzW7bTKcG/PUOKHpq+94386ZjOu+IIcSNJ1djCBmw6TCZzmcwhl7gSlylYNAZC4MZqOlIa0E/sOag9b1ls6Xq0/ABHqovY53WL3HTmrDLlxwbI2/i/U15V+aVNwrqroFBDcofeOcs5BGCNzb6tZcgi7S+FrTwB5jAMelJvJDPsTGV1j/kCWjdFoaTi0vVSzwZy30lA49UBnKkCcno/z8qKNq+6BmEHbbteEURM6grz5Fw7SL7yL8i4/7vKlsQb3xVpueIxVQCqCCUQlu7Rij1/Lo6iYEboUV4XCzOAhK95cOyHL2nybFdEVpE379Nk28hunsu')).decode())\nCMD: start \"\" /min /D \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\" cmd /c \"python -u spinup_partner_4090.py > C:\\Jinus-Media\\spinup4090.log 2>&1\"\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxFkEFPAjEQhe/7KyY9CJvsLitqoiSQKHgxIRrAkzVk2Z1AzW7bTKcG/PUOKHpq+94386ZjOu+IIcSNJ1djCBmw6TCZzmcwhl7gSlylYNAZC4MZqOlIa0E/sOag9b1ls6Xq0/ABHqovY53WL3HTmrDLlxwbI2/i/U15V+aVNwrqroFBDcofeOcs5BGCNzb6tZcgi7S+FrTwB5jAMelJvJDPsTGV1j/kCWjdFoaTi0vVSzwZy30lA49UBnKkCcno/z8qKNq+6BmEHbbteEURM6grz5Fw7SL7yL8i4/7vKlsQb3xVpueIxVQCqCCUQlu7Rij1/Lo6iYEboUV4XCzOAhK95cOyHL2nybFdEVpE379Nk28hunsu')).decode())\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 4, in <module>\n  File \"C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\subprocess.py\", line 557, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\subprocess.py\", line 1221, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\subprocess.py\", line 1664, in _communicate\n    raise TimeoutExpired(self.args, orig_timeout)\nsubprocess.TimeoutExpired: Command 'start \"\" /min /D \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\" cmd /c \"python -u spinup_partner_4090.py > C:\\Jinus-Media\\spinup4090.log 2>&1\"' timed out after 30 seconds\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261210-140127.log",
+    "duration_ms": 36698,
+    "success": false
+  }
+}
