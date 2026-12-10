@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-056",
+  "replyTo": "task-20261205-pha-056",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-10T10:33:24.439948+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJzNVE1v2kAQvftXrFaKZEvYOLQ5FIkDoeRDEZBiUkUKCG3tATaxve7uOiKJ+O+dXRtKPpXeygGvZ+bNvDczXp4VQmpyq0TeIBJ+l6C0cuLFknSsMUgFS5QrCshdSXvtaSHFLcRaTbu55kvJ7rl+IMfskedieln+Srla+ZEuEy6mUq+Pwm+hzwo+DRTPihQKkcxjkS/4MjDZqRdIYInreQ4GYUksfEPxOC9lSmeBVFrywqVN6jkK3VuCQQRKcZG7nsMXBhQsQbsUua0fqNd2CP5UYF45GNwTXWld0HaVvwqbNYi1qhfmjbOyiGu/ezU58yeji/5wG2KY3UGFvVIg/e4Sco1eOhCPPE1Z8ygI6cbhOZLELMryWtAnBG6axsryGFQTu6Rpg6xQO0jVWTWI5hmIUndaoWc7g8oWQpI14Tmx2SpRheQ5Cj0fRpPusNcnPOkcKIJpdanMaVmU5oFhMZhDEuM/JQfEXVct4gn1GqR+qXB7BoQPRAIp9YgpXkNq2gMm7wBpP228V9E4Ba62ge7bQCyT8Fh7BFIFryvuSFjylyDPRCmfEbEOE7gtIPlyjP1n6XemWYwnqAE7ijnL4D16b6KfcaQUF1PLh6r3mZXxwVSrgM8N1ySMv+LXgfluMmJmnZlZ10WQMDVeamz4EbjZi3Y1DDfC8oTUHmmlRPVEOx3KYs3vgdqYLfzzDcuJS68ifzD0w0Ms1uv6P479sEW92f4eGorz0clJfxzNz4fzqDe67LdRe4q3hVXnVUp38qzxpn00q1q6l0osFiDrfX5zi3Ew6m67zdn+Nr/szV/TdpVOi9LuzT+2YZfHlI74I5pqQfeH4QeT+4leP7oetPwvrdPj/3yGhux7MzQyUTGsYyg06dsHXruEKQLPLqRBd3zRn8z74zEiwXP+AAXg/gw=')).decode())\nINSTANCE id=223245 status=running gpu=Tesla V100-SXM2-32GB price=None dc=US-MN-01\nINSTANCE id=223216 status=running gpu=RTX 4090 price=None dc=US-MN-01\nINSTANCE id=223174 status=running gpu=Tesla V100-SXM2-32GB price=None dc=US-MN-01\n4090_OFFERS_IN_SCOPE: 0\nV100_OFFERS_IN_SCOPE: 34\n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261210-140324.log",
+    "duration_ms": 3682,
+    "success": true
+  }
+}
