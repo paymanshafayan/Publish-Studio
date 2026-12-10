@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-044",
+  "replyTo": "task-20261205-pha-044",
+  "cmd": "os.run",
+  "ok": false,
+  "at": "2026-12-10T10:23:21.409616+00:00",
+  "result": {
+    "ok": false,
+    "exit_code": 1,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJydUtFuEzEQfM9XWKdKl6jx6WgpEkF5CElVglJySg71gUORGy+J4WJb6zXt8fXdXEqKAFGJN+/O7nhmbLPzDkmEeOvRrSGEviCzg874eiKGAtM09e4OMGyhroX84Ap0X0wNQo7dbqesFsmJ58ElKSRZHCiEb2jrrJAj3MQdWJqZQCIN3tjoV54nLeDqZf46z3yTCnnj8Juxm4lBWJPDRqTjQcVyvnIZqpEls0H13VAj3qofxrqqiLe1CVu5pKiNq5DuL5hMKm+YbQG6JWJJVivU80g+Usv5ngUEec0DqjqoaUXUbvOXvUtEh/9aA8S9eGO1u1tSw6G8M1oD+y5UCOUW4xtxg4ZAPkropsV0MkjFqTjx2VT3Ek63g5zeU/oZRtvl7PuiTXxYYoS+WCtPEWHlWp7HJsH98cgvxtjwVd7reDSWuslinPQFZgi8aNdOwxGZfyxbKJDmnWP7crH42WZjn+R5ng8+9zp76izUAL774oJLZeo/BeOzn+QKiAtL/Bmef4lyf8lZnqT/l8L5Uwqz+VU5ms4G7Gyv/HfPDLPtX9HW+tnB+gOplQ6E')).decode())\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    exec(__import__('zlib').decompress(__import__('base64').b64decode('eJydUtFuEzEQfM9XWKdKl6jx6WgpEkF5CElVglJySg71gUORGy+J4WJb6zXt8fXdXEqKAFGJN+/O7nhmbLPzDkmEeOvRrSGEviCzg874eiKGAtM09e4OMGyhroX84Ap0X0wNQo7dbqesFsmJ58ElKSRZHCiEb2jrrJAj3MQdWJqZQCIN3tjoV54nLeDqZf46z3yTCnnj8Juxm4lBWJPDRqTjQcVyvnIZqpEls0H13VAj3qofxrqqiLe1CVu5pKiNq5DuL5hMKm+YbQG6JWJJVivU80g+Usv5ngUEec0DqjqoaUXUbvOXvUtEh/9aA8S9eGO1u1tSw6G8M1oD+y5UCOUW4xtxg4ZAPkropsV0MkjFqTjx2VT3Ek63g5zeU/oZRtvl7PuiTXxYYoS+WCtPEWHlWp7HJsH98cgvxtjwVd7reDSWuslinPQFZgi8aNdOwxGZfyxbKJDmnWP7crH42WZjn+R5ng8+9zp76izUAL774oJLZeo/BeOzn+QKiAtL/Bmef4lyf8lZnqT/l8L5Uwqz+VU5ms4G7Gyv/HfPDLPtX9HW+tnB+gOplQ6E')).decode())\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 8\n    tail = subprocess.run(r'powershell -NoProfile -Command \"Get-Content 'C:\\Jinus-Media\\spinup4090.log' -Tail 20\"', shell=True, capture_output=True, text=True, timeout=30)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\n",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261210-135321.log",
+    "duration_ms": 1274,
+    "success": false
+  }
+}
