@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-045",
+  "replyTo": "task-20261205-pha-045",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-10T10:23:46.980745+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyNkE1PwkAQhu/9FZNeFpJuU0VNhHAwFQwGhBQSD2JIaUdZ0+5uZqcREn+8KwJ65DKf78ybPKq2hhhcs7ZkCnQuSCf30AcSQljzieQ2WFUgn8yMzJuqEGRq6jrXJYQPyL7RjJpBpN3lo9KNkxMsVb501jf2KrlN4sq8C5CLXFXQSUAOiAzdFayMhrl/qLna/XzxeuyBkFIOssxH0YMzDZDoaHBxfY7BLJum838Wqh5px7kuEJ6V7lyuZr8sQA5VxUiwDHVeY1/YHW+MjnGLYhnCF8yxwoLldP3hExyuRmV0QDRWGr1qaKjOWY6V49BjDcjz/QMeU6NbHnoEe9T9BTUYQZFbbghXpmHb8GHIuD2Vqka/698k7cCS0twKszSMgGJCf6gLU+JxQ7Hj0otPSg94L/Vjz+5FdpKk+9oOvgGl+q+6')).decode())\nRC 0\n---ERR---\n---PROCS---\n\n\nProcessId   : 6172\nCommandLine : C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\python.exe \n              C:\\projects\\jinus-v1.1.0\\release\\win-unpacked\\resources\\app\\server\\main.py\n\nProcessId   : 2436\nCommandLine : python \"C:\\projects\\Antigravity Bazino\\Publish-Studio\\rtx5090-api\\spinup_strata_v100.py\"\n\nProcessId   : 7264\nCommandLine : \"C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\" \"C:\\projects\\Antigravity \n              Bazino\\Publish-Studio\\rtx5090-api\\spinup_strata_v100.py\"\n\nProcessId   : 5436\nCommandLine : python  -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJyNkE1PwkAQhu/9FZNeFpJuU0V\n              NhHAwFQwGhBQSD2JIaUdZ0+5uZqcREn+8KwJ65DKf78ybPKq2hhhcs7ZkCnQuSCf30AcSQljzieQ2WFUgn8yMzJuqEGRq6jrXJYQPyL7R\n              jJpBpN3lo9KNkxMsVb501jf2KrlN4sq8C5CLXFXQSUAOiAzdFayMhrl/qLna/XzxeuyBkFIOssxH0YMzDZDoaHBxfY7BLJum838Wqh5px\n              7kuEJ6V7lyuZr8sQA5VxUiwDHVeY1/YHW+MjnGLYhnCF8yxwoLldP3hExyuRmV0QDRWGr1qaKjOWY6V49BjDcjz/QMeU6NbHnoEe9T9BT\n              UYQZFbbghXpmHb8GHIuD2Vqka/698k7cCS0twKszSMgGJCf6gLU+JxQ7Hj0otPSg94L/Vjz+5FdpKk+9oOvgGl+q+6')).decode())\n\nProcessId   : 7992\nCommandLine : \"C:\\Users\\payman\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\"  -c exec(__import__('zlib').decompre\n              ss(__import__('base64').b64decode('eJyNkE1PwkAQhu/9FZNeFpJuU0VNhHAwFQwGhBQSD2JIaUdZ0+5uZqcREn+8KwJ65DKf78\n              ybPKq2hhhcs7ZkCnQuSCf30AcSQljzieQ2WFUgn8yMzJuqEGRq6jrXJYQPyL7RjJpBpN3lo9KNkxMsVb501jf2KrlN4sq8C5CLXFXQSUA\n              OiAzdFayMhrl/qLna/XzxeuyBkFIOssxH0YMzDZDoaHBxfY7BLJum838Wqh5px7kuEJ6V7lyuZr8sQA5VxUiwDHVeY1/YHW+MjnGLYhnC\n              F8yxwoLldP3hExyuRmV0QDRWGr1qaKjOWY6V49BjDcjz/QMeU6NbHnoEe9T9BTUYQZFbbghXpmHb8GHIuD2Vqka/698k7cCS0twKszSMg\n              GJCf6gLU+JxQ7Hj0otPSg94L/Vjz+5FdpKk+9oOvgGl+q+6')).decode())\n\n\n\n\nERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261210-135346.log",
+    "duration_ms": 2645,
+    "success": true
+  }
+}
