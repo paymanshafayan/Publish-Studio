@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "id": "task-20261205-pha-055",
+  "replyTo": "task-20261205-pha-055",
+  "cmd": "os.run",
+  "ok": true,
+  "at": "2026-12-10T10:32:54.785238+00:00",
+  "result": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "$ python -c exec(__import__('zlib').decompress(__import__('base64').b64decode('eJxNkN1qwkAQhe99iiEUopANQUuhihcltWLRKip4YSTEZFq3JLvL7IS21L5719/2ZpmdOd+Z3SMro4nB1ltDOkdrG/HkEfqw9oz+QLI7LEsv8MSLnpF+lSUeLrGuqkwVrhwii1hWI2U5UznCSqpOO52drGAPqx0Siun2HXOGb7hJwzM7lgpBVBnnO/Ctkao2qcmIFZIPP45cYOmYC3p2HBXBf34PT5qchxhLyz3whRDj6dCdfg+OL9OKUTH4cTdJnt0OKyZYyCxJThtvo/soLPWbD2KZyRI6EYgBkaaHnKVWsHD/VVx+HXycHr1Ng1w2f2GFVKumCyyAPDNcE6a6ZlNzf0k1BsD4eS1lhW7Wv4taDUNScdObx14AFBI6UOW6wMuEQsuFE1+Vg/n8KHVtJFqLdhR1N63GLwb3lo0=')).decode())\nRC 0\n\n\nProcessId   : 400\nCommandLine : powershell -NoProfile -Command \"Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match \n              'spinup_partner' } | Select-Object ProcessId,CommandLine | Format-List; '---LOG---'; Get-Content \n              'C:\\Jinus-Media\\spinup4090.log' -Tail 30 -ErrorAction SilentlyContinue\"\n\n\n\n---LOG---\n[1/4] Offer: id=574 Tesla V100-SXM2-32GB @ $0.2/h (US-MN-01)\n[2/4] Created instance id=223245. Waiting for running + SSH...\n^C\n\nERR \n",
+    "stderr": "",
+    "log": "C:\\projects\\jinus-v1.1.0\\mailbox110\\outbox\\osrun-20261210-140254.log",
+    "duration_ms": 1755,
+    "success": true
+  }
+}
