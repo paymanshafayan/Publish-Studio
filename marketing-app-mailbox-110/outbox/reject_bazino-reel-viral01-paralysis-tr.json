@@ -1,0 +1,12 @@
+{
+  "kind": "queue-card-rejected",
+  "cardId": "bazino-reel-viral01-paralysis-tr",
+  "issues": [
+    "زمان انتشار «2026-12-01T17:10:00+02:00» با افق +03:00 نیست (GUIDE §2)",
+    "فایل video «viral01_paralysis_reel.mp4» در publish-queue/media موجود نیست (GUIDE §1)"
+  ],
+  "notes": "",
+  "guide": "JINUS_QUEUE_CARD_GUIDE v2026-10-02",
+  "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-reel-viral01-paralysis-tr.json",
+  "at": "2026-12-21T11:55:50.742109+00:00"
+}
