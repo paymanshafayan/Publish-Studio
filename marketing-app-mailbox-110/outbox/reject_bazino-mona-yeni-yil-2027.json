@@ -1,0 +1,12 @@
+{
+  "kind": "queue-card-rejected",
+  "cardId": "bazino-mona-yeni-yil-2027",
+  "issues": [
+    "زمان انتشار «2026-12-01T18:00:00+02:00» با افق +03:00 نیست (GUIDE §2)",
+    "فایل video «BAZINO_Mona_2027.mp4» در publish-queue/media موجود نیست (GUIDE §1)"
+  ],
+  "notes": "",
+  "guide": "JINUS_QUEUE_CARD_GUIDE v2026-10-02",
+  "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-mona-yeni-yil-2027.json",
+  "at": "2026-12-21T11:55:18.415316+00:00"
+}
