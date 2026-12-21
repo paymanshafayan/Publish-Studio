@@ -1,0 +1,12 @@
+{
+  "kind": "queue-card-rejected",
+  "cardId": "reel-gta6-key-cloner-tr",
+  "issues": [
+    "platforms باید آرایهٔ آبجکت {platform, accountId} باشد، نه رشته (GUIDE §3)",
+    "فایل video «instagram_DgXqLayBsH1_tr_dubbed_bazino.mp4» در publish-queue/media موجود نیست (GUIDE §1)"
+  ],
+  "notes": "",
+  "guide": "JINUS_QUEUE_CARD_GUIDE v2026-10-02",
+  "remotePath": "marketing-app-mailbox-110/publish-queue/ready/reel-gta6-key-cloner-tr.json",
+  "at": "2026-12-21T11:55:56.086608+00:00"
+}
