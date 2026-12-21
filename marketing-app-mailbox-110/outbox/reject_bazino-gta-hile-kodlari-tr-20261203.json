@@ -1,0 +1,20 @@
+{
+  "kind": "queue-card-rejected",
+  "cardId": "bazino-gta-hile-kodlari-tr-20261203",
+  "issues": [
+    "platforms باید آرایهٔ آبجکت {platform, accountId} باشد، نه رشته (GUIDE §3)",
+    "فایل image «slide-01-cover.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-02-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-03-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-04-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-05-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-06-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-07-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-08-codes.jpg» در publish-queue/media موجود نیست (GUIDE §1)",
+    "فایل image «slide-09-closing.jpg» در publish-queue/media موجود نیست (GUIDE §1)"
+  ],
+  "notes": "",
+  "guide": "JINUS_QUEUE_CARD_GUIDE v2026-10-02",
+  "remotePath": "marketing-app-mailbox-110/publish-queue/ready/bazino-gta-hile-kodlari-tr-20261203.json",
+  "at": "2026-12-21T11:55:08.142313+00:00"
+}
